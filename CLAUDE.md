@@ -7,9 +7,10 @@ The owner is a beginner. Claude does all edits and pushes straight to `main`. No
 ## Files
 
 - `_tools/shows.json`: the only data file. Every page is generated from it. Never edit the generated HTML by hand.
-- `_tools/build.py`: builds `index.html`, `how-to-book.html`, `404.html`, `shows/*.html`, `sitemap.xml`, `robots.txt`. It stamps today's KST date and leaves out shows whose last date has passed.
+- `_tools/build.py`: builds every page in every language: English at the root (`index.html`, `how-to-book.html`, `feedback.html`, `404.html`, `shows/*.html`, `shows/*.ics`), other languages under `/<lang>/` (now `vi/` Vietnamese and `id/` Indonesian), plus `sitemap.xml` with hreflang and `robots.txt`. It stamps today's KST date and leaves out shows whose last date has passed. Needs Python 3.12+.
+- `_tools/i18n.json`: all fixed interface text per language. Adding a language = add a block here (copy `en`), add `_tools/guide_body.<lang>.html`, and add `tr.<lang>` to every show and venue.
+- `_tools/guide_body.html` / `guide_body.<lang>.html`: booking guide body per language.
 - `_tools/validate.py`: checks `shows.json`. Run it before every build.
-- `_tools/guide_body.html`: body of the booking guide page.
 - `_tools/check_links.py`: checks every link and source URL. The cloud sandbox blocks most outside sites, so it runs for real in GitHub Actions (`.github/workflows/check-links.yml`, daily 07:05 KST) and opens an issue titled "Broken links found by daily check" when a link returns 404/410.
 - Visitors send feedback on `feedback.html` (linked from every show page and the footer). It embeds the Google Form in `site.feedback_form`; with no form set it falls back to GitHub issues. Form answers go to a Google Sheet published as CSV at `site.feedback_csv`. `site.feedback_seen` holds the timestamp of the newest answer already handled.
 - Affiliate links live in `site.affiliates` (Travelpayouts short links, made by the owner in the Travelpayouts dashboard). A venue can name its nearby hotel key in `hotel`. Empty links are hidden. Never change or invent affiliate links.
@@ -35,6 +36,9 @@ The owner is a beginner. Claude does all edits and pushes straight to `main`. No
 | `alert` | optional `{"text": "...", "until": "2026-12-18T20:00:00+09:00"}` for a ticket sale that has not opened yet. It shows in "Ticket sales opening soon" until `until`. End `text` with the sale time that equals `until`, because the page converts that time to the visitor's time zone right after the text |
 | `sources` | URLs where every fact above was checked. Required |
 | `checked` | `YYYY-MM-DD` date the facts were last checked |
+| `tr` | translations, one block per non-English language in `i18n.json`: `{"vi": {"lineup", "buy", "tips": [...], "prices": [[label, value]...], "sale": [[label, value]...], "links": [label per link], "alert": text if there is an alert}, "id": {...}}`. Same rows as English. Dates inside text use the local style (vi `17/12/2026`, id `17 Des 2026`). Artist names, show titles, venue names, prices in ₩ and KST times stay as in English. `validate.py` fails if any translation is missing |
+
+Venues also need `tr.<lang>.subway`.
 
 ## Daily update routine
 
@@ -45,9 +49,10 @@ Runs every morning (KST). Do the steps in order.
 2. **Verify before adding.** Add a show only when the date, venue and ticket site are confirmed by an official ticket page, the agency or a news article. Every fact needs a URL in `sources`. If prices or times are unknown, write `Not announced yet` or leave the time `""`. Never guess.
 3. **Re-check existing shows.** Every show must be re-checked at least every 3 days (look at `checked`), and every day if a ticket sale opens within 7 days. Open its ticket link and main source with WebFetch: if a link is dead or moved, find the new official page or remove the link. Prefer official ticket pages; if a fact comes only from a blog, confirm it with a second source or remove it. For each upcoming show, update ticket sale dates, `alert`, prices, sold-out news or changes. Remove an `alert` once its sale has opened. Update `checked`.
 4. **Clean up.** Delete shows whose last date is more than 7 days ago. If a show is cancelled, delete it and say so in the log.
-5. **Validate and build.** `python3 _tools/validate.py && python3 _tools/build.py`. Fix every problem it reports.
-6. **Log.** Add an entry at the top of `_tools/update-log.md`: date, shows added, updated, removed, with one line each.
-7. **Commit and push** to `main` with a message like `Daily update YYYY-MM-DD: +2 shows, 3 updated`. If nothing changed except the date, still push so the "Last checked" date stays fresh.
-8. **Check the live site** 2 minutes later: fetch https://kshowgo.github.io and one new or changed show page and confirm the change is there.
+5. **Translate.** For every show you added or changed, write or update its `tr` blocks for every language in natural, friendly language (not word-for-word). Keep facts identical to English.
+6. **Validate and build.** `python3 _tools/validate.py && python3 _tools/build.py`. Fix every problem it reports.
+7. **Log.** Add an entry at the top of `_tools/update-log.md`: date, shows added, updated, removed, with one line each.
+8. **Commit and push** to `main` with a message like `Daily update YYYY-MM-DD: +2 shows, 3 updated`. If nothing changed except the date, still push so the "Last checked" date stays fresh.
+9. **Check the live site** 2 minutes later: fetch https://kshowgo.github.io, one new or changed show page, and the same page under /vi/ and /id/ and confirm the change is there.
 
-Keep the site in plain, friendly English. Do not copy article text; write facts in your own words.
+Keep the site in plain, friendly English (and natural Vietnamese and Indonesian). Do not copy article text; write facts in your own words.

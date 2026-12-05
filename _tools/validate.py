@@ -56,6 +56,28 @@ for i, s in enumerate(d["shows"]):
         except Exception:
             errs.append(f"{tag}: alert.until must be like 2026-12-18T20:00:00+09:00")
 
+# Translations: every show and venue needs every language in _tools/i18n.json
+LANGS = list(json.load(open(os.path.join(ROOT, "_tools", "i18n.json"), encoding="utf-8")))[1:]
+for k, v in d["venues"].items():
+    for lang in LANGS:
+        if not v.get("tr", {}).get(lang, {}).get("subway"):
+            errs.append(f"venue {k}: missing tr.{lang}.subway")
+for s in d["shows"]:
+    tag = s.get("slug")
+    for lang in LANGS:
+        t = s.get("tr", {}).get(lang)
+        if not t:
+            errs.append(f"{tag}: missing translation tr.{lang}"); continue
+        for f in ("lineup", "buy", "tips", "prices", "sale"):
+            if not t.get(f):
+                errs.append(f"{tag}: missing tr.{lang}.{f}")
+        if len(t.get("prices", [])) != len(s["prices"]) or len(t.get("sale", [])) != len(s["sale"]):
+            errs.append(f"{tag}: tr.{lang} prices/sale must have the same rows as English")
+        if s["links"] and len(t.get("links", [])) != len(s["links"]):
+            errs.append(f"{tag}: tr.{lang}.links must have one label per link")
+        if s.get("alert") and not t.get("alert"):
+            errs.append(f"{tag}: missing tr.{lang}.alert")
+
 if errs:
     print("Problems found:")
     print("\n".join(" - " + e for e in errs))

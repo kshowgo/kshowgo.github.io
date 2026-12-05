@@ -1,6 +1,8 @@
 # Update log
 
 ## 2026-12-06
+- Added Vietnamese (/vi/) and Indonesian (/id/) versions of every page, language switcher, hreflang sitemap.
+- Added trip planning box with affiliate links (Klook, Kiwitaxi).
 - Ticket buttons now go to each show's own booking page (Jaurim, Sung Si-kyung, Simon Dominic on NOL World; SBS package on Trazy).
 - Added artist search, calendar buttons (Google + .ics) and mobile layout fixes.
 

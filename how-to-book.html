@@ -6,6 +6,10 @@
 <title>How to Buy K-pop Concert Tickets in Korea as a Foreigner (2026 Guide) | KShowGo</title>
 <meta name="description" content="Step-by-step guide for foreign fans: NOL World, Melon Ticket Global, YES24 and Ticketlink, fan club presales, overseas card payment and ID checks.">
 <link rel="canonical" href="https://kshowgo.github.io/how-to-book.html">
+<link rel="alternate" hreflang="en" href="https://kshowgo.github.io/how-to-book.html">
+<link rel="alternate" hreflang="vi" href="https://kshowgo.github.io/vi/how-to-book.html">
+<link rel="alternate" hreflang="id" href="https://kshowgo.github.io/id/how-to-book.html">
+<link rel="alternate" hreflang="x-default" href="https://kshowgo.github.io/how-to-book.html">
 <meta name="google-site-verification" content="lmD1fnL3wIDsoVG2M-ZFnbKnfzyLweIdo41wqbzH2kQ">
 <script nowprocket data-noptimize="1" data-cfasync="false" data-wpfc-render="false" seraph-accel-crit="1" data-no-defer="1" data-cmp-ab="2">
   (function () {
@@ -19,18 +23,20 @@
 <meta property="og:title" content="How to Buy K-pop Concert Tickets in Korea as a Foreigner (2026 Guide) | KShowGo">
 <meta property="og:description" content="Step-by-step guide for foreign fans: NOL World, Melon Ticket Global, YES24 and Ticketlink, fan club presales, overseas card payment and ID checks.">
 <meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
 <meta property="og:url" content="https://kshowgo.github.io/how-to-book.html">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@400;600;700&display=swap">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="/style.css">
 </head>
 <body>
 <nav aria-label="Main">
-  <a class="logo" href="index.html">KShowGo</a>
-  <a href="index.html#concerts">Concerts</a>
-  <a href="how-to-book.html">How to book</a>
-  <a href="how-to-book.html#faq">FAQ</a>
+  <a class="logo" href="/">KShowGo</a>
+  <a href="/#concerts">Concerts</a>
+  <a href="/how-to-book.html">How to book</a>
+  <a href="/how-to-book.html#faq">FAQ</a>
 </nav>
+<div class="langbar" role="navigation" aria-label="Language"><span>Language:</span><a href="/how-to-book.html" hreflang="en" lang="en" aria-current="true">English</a><a href="/vi/how-to-book.html" hreflang="vi" lang="vi">Tiếng Việt</a><a href="/id/how-to-book.html" hreflang="id" lang="id">Bahasa Indonesia</a></div>
 <header class="hero band small">
   <div class="wrap">
     <h1>How to buy K-pop concert tickets in Korea as a foreigner</h1>
@@ -72,26 +78,28 @@
 <footer class="band">
   <div class="wrap">
     <p>KShowGo is an independent fan guide. It is not linked to any artist, agency, broadcaster or ticket site. Some links to travel sites may be affiliate links: if you book through them we may earn a small commission, at no extra cost to you. Details can change at any time, so always check the official notice before you book or travel.</p>
-    <p>Last checked: Sun, Dec 6, 2026 · <a href="feedback.html">Feedback or report a mistake</a></p>
+    <p>Last checked: Sun, Dec 6, 2026 · <a href="/feedback.html">Feedback or report a mistake</a></p>
   </div>
 </footer>
 <script>
 {
+  const L = {"ended": "Ended", "your_time": "(that is {t} in your time zone)", "fb_from": "You came from the page for: {p}. Please mention it in the form."};
   const now = new Date();
   for (const el of document.querySelectorAll("[data-end]")) {
     const end = new Date(el.dataset.end + "T23:59:59+09:00");
-    if (end < now) { el.classList.add("past"); const t = el.querySelector(".tag"); if (t) t.textContent = "Ended"; }
+    if (end < now) { el.classList.add("past"); const t = el.querySelector(".tag"); if (t) t.textContent = L.ended; }
   }
   for (const el of document.querySelectorAll("[data-until]")) {
     if (new Date(el.dataset.until) < now) el.remove();
   }
   for (const el of document.querySelectorAll(".lt[data-at]")) {
-    const t = new Date(el.dataset.at);
     try {
-      const f = t.toLocaleString(undefined, {weekday: "short", month: "short", day: "numeric", hour: "numeric", minute: "2-digit", timeZoneName: "short"});
-      el.textContent = "(that is " + f + " in your time zone)";
+      const f = new Date(el.dataset.at).toLocaleString(document.documentElement.lang, {weekday: "short", month: "short", day: "numeric", hour: "numeric", minute: "2-digit", timeZoneName: "short"});
+      el.textContent = L.your_time.replace("{t}", f);
     } catch (e) {}
   }
+  const fb = document.getElementById("about"), h = decodeURIComponent(location.hash.slice(1));
+  if (fb && h) { fb.textContent = L.fb_from.replace("{p}", h.replace(/-/g, " ")); fb.hidden = false; }
   const tabs = document.getElementById("tabs"), q = document.getElementById("q"), none = document.getElementById("none");
   let k = "all";
   const filter = () => {

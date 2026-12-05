@@ -1,28 +1,30 @@
 #!/usr/bin/env python3
-"""KShowGo site builder.
+"""KShowGo site builder (multi-language).
 
 How to update the site:
-  1. Edit _tools/shows.json (add, remove or change shows).
-  2. Run:  python3 _tools/build.py
-  3. Upload / push the whole folder. All pages, the sitemap and robots.txt are rebuilt.
+  1. Edit _tools/shows.json (add, remove or change shows, with translations in "tr").
+  2. Run:  python3 _tools/validate.py && python3 _tools/build.py
+  3. Push. All pages in every language, the sitemap and robots.txt are rebuilt.
+Fixed interface text lives in _tools/i18n.json. The booking guide is _tools/guide_body.html (English)
+and _tools/guide_body.<lang>.html for other languages.
 Only the Python standard library is used.
 """
-import json, os, html, datetime
+import json, os, html, datetime, shutil
 from urllib.parse import quote, urlparse
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = json.load(open(os.path.join(ROOT, "_tools", "shows.json"), encoding="utf-8"))
+I18N = json.load(open(os.path.join(ROOT, "_tools", "i18n.json"), encoding="utf-8"))
+LANGS = list(I18N)  # first one ("en") lives at the site root, others under /<lang>/
 SITE, VENUES, ALL_SHOWS = DATA["site"], DATA["venues"], DATA["shows"]
 KST = datetime.timezone(datetime.timedelta(hours=9))
-TODAY = datetime.datetime.now(KST).date()
+NOW = datetime.datetime.now(KST)
+TODAY = NOW.date()
 SITE["updated"] = TODAY.isoformat()
 # Shows whose last date is before today (KST) are left out of the list and the sitemap.
-SHOWS = [s for s in ALL_SHOWS if datetime.date.fromisoformat(s["times"][-1][0]) >= TODAY]
+SHOWS = sorted([s for s in ALL_SHOWS if datetime.date.fromisoformat(s["times"][-1][0]) >= TODAY], key=lambda s: s["times"][0][0])
 BASE = SITE["url"].rstrip("/")
 E = lambda s: html.escape(str(s), quote=True)
-MON = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
-DOW = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"]
-FULLMON = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"]
 
 
 def d(s):
@@ -31,6 +33,11 @@ def d(s):
 
 def host(u):
     return urlparse(u).netloc.removeprefix("www.")
+
+
+def pre(lang):
+    """URL prefix for a language: '/' for English, '/vi/' etc. for others."""
+    return "/" if lang == LANGS[0] else f"/{lang}/"
 
 
 # Travelpayouts site script (ownership check + Drive). Official loader from the Travelpayouts dashboard.
@@ -42,18 +49,85 @@ if SITE.get("travelpayouts_id"):
                  f'      script.src = \'https://emrldtp.cc/NjEyMDU1.js?t={_tp}\';\n      document.head.appendChild(script);\n  }})();\n</script>')
 
 
+# ---------- text helpers ----------
+
+def tx(s, lang, field):
+    """Show field in a language, falling back to English."""
+    if lang != LANGS[0]:
+        v = s.get("tr", {}).get(lang, {}).get(field)
+        if v:
+            return v
+    return s[field]
+
+
+def link_labels(s, lang):
+    labels = s.get("tr", {}).get(lang, {}).get("links") if lang != LANGS[0] else None
+    return [(labels[i] if labels and i < len(labels) else t, u) for i, (t, u) in enumerate(s["links"])]
+
+
+def alert_text(s, lang):
+    if lang != LANGS[0]:
+        v = s.get("tr", {}).get(lang, {}).get("alert")
+        if v:
+            return v
+    return s["alert"]["text"]
+
+
+def subway(v, lang):
+    return v.get("tr", {}).get(lang, {}).get("subway") or v["subway"]
+
+
+def nice(s, lang):
+    L, x = I18N[lang], d(s)
+    dow = L["dow"][x.weekday()]
+    if lang == "en":
+        return f"{dow}, {L['mon'][x.month-1]} {x.day}, {x.year}"
+    if lang == "vi":
+        return f"{dow}, {x.day}/{x.month}/{x.year}"
+    return f"{dow}, {x.day} {L['mon'][x.month-1]} {x.year}"
+
+
+def span(show, lang):
+    L = I18N[lang]
+    a, b = d(show["times"][0][0]), d(show["times"][-1][0])
+    M = L["mon"]
+    if lang == "en":
+        if a == b: return f"{M[a.month-1]} {a.day}, {a.year}"
+        if a.month == b.month: return f"{M[a.month-1]} {a.day}–{b.day}, {a.year}"
+        if a.year == b.year: return f"{M[a.month-1]} {a.day} – {M[b.month-1]} {b.day}, {b.year}"
+        return f"{M[a.month-1]} {a.day}, {a.year} – {M[b.month-1]} {b.day}, {b.year}"
+    if lang == "vi":
+        if a == b: return f"{a.day}/{a.month}/{a.year}"
+        if a.month == b.month: return f"{a.day}–{b.day}/{a.month}/{a.year}"
+        if a.year == b.year: return f"{a.day}/{a.month} – {b.day}/{b.month}/{b.year}"
+        return f"{a.day}/{a.month}/{a.year} – {b.day}/{b.month}/{b.year}"
+    if a == b: return f"{a.day} {M[a.month-1]} {a.year}"
+    if a.month == b.month: return f"{a.day}–{b.day} {M[a.month-1]} {a.year}"
+    if a.year == b.year: return f"{a.day} {M[a.month-1]} – {b.day} {M[b.month-1]} {b.year}"
+    return f"{a.day} {M[a.month-1]} {a.year} – {b.day} {M[b.month-1]} {b.year}"
+
+
+def tag(s, lang):
+    return I18N[lang].get("type_" + s["type"], s["type"])
+
+
+def alert_live(s):
+    return s.get("alert") and datetime.datetime.fromisoformat(s["alert"]["until"]) > NOW
+
+
+# ---------- calendar ----------
+
 def utc_stamp(dt):
     return dt.astimezone(datetime.timezone.utc).strftime("%Y%m%dT%H%M%SZ")
 
 
 def cal_events(s):
-    """(title, start, end, details) for the ticket sale alert and each show date. Times are aware datetimes."""
+    """(key, title, start, end, details) for the ticket sale alert and each show date."""
     v = VENUES[s["venue"]]
     out = []
-    if s.get("alert"):
+    if alert_live(s):
         st = datetime.datetime.fromisoformat(s["alert"]["until"])
-        if st > datetime.datetime.now(KST):
-            out.append(("sale", f"Tickets open: {s['who']}", st, st + datetime.timedelta(minutes=30), s["alert"]["text"] + " " + (s["links"][0][1] if s["links"] else "")))
+        out.append(("sale", f"Tickets open: {s['who']}", st, st + datetime.timedelta(minutes=30), s["alert"]["text"] + " " + (s["links"][0][1] if s["links"] else "")))
     for day, t in s["times"]:
         hh, mm = (int(x) for x in t.split(":")) if t else (19, 0)
         st = datetime.datetime.combine(d(day), datetime.time(hh, mm), KST)
@@ -62,11 +136,11 @@ def cal_events(s):
     return out
 
 
-def gcal(ev, s):
+def gcal(ev, s, lang):
     _, title, st, en, details = ev
     v = VENUES[s["venue"]]
     q = {"action": "TEMPLATE", "text": title, "dates": f"{utc_stamp(st)}/{utc_stamp(en)}",
-         "details": details + f"\n{BASE}/shows/{s['slug']}.html", "location": f"{v['name']}, {v['addr']}"}
+         "details": details + f"\n{BASE}{pre(lang)}shows/{s['slug']}.html", "location": f"{v['name']}, {v['addr']}"}
     return "https://calendar.google.com/calendar/render?" + "&".join(f"{k}={quote(str(x), safe='')}" for k, x in q.items())
 
 
@@ -74,9 +148,8 @@ def ics(s):
     v = VENUES[s["venue"]]
     esc = lambda t: str(t).replace("\\", "\\\\").replace(",", "\\,").replace(";", "\\;").replace("\n", "\\n")
     lines = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//KShowGo//EN", "CALSCALE:GREGORIAN"]
-    for i, ev in enumerate(cal_events(s)):
-        key, title, st, en, details = ev
-        lines += ["BEGIN:VEVENT", f"UID:{s['slug']}-{key}@kshowgo.github.io", f"DTSTAMP:{utc_stamp(datetime.datetime.now(KST))}",
+    for key, title, st, en, details in cal_events(s):
+        lines += ["BEGIN:VEVENT", f"UID:{s['slug']}-{key}@kshowgo.github.io", f"DTSTAMP:{utc_stamp(NOW)}",
                   f"DTSTART:{utc_stamp(st)}", f"DTEND:{utc_stamp(en)}", f"SUMMARY:{esc(title)}",
                   f"DESCRIPTION:{esc(details + ' ' + BASE + '/shows/' + s['slug'] + '.html')}", f"LOCATION:{esc(v['name'] + ', ' + v['addr'])}"]
         if key == "sale":
@@ -86,74 +159,72 @@ def ics(s):
     return "\r\n".join(lines) + "\r\n"
 
 
-def nice(s):
-    x = d(s)
-    return f"{DOW[x.weekday()]}, {MON[x.month-1]} {x.day}, {x.year}"
+# ---------- page shell ----------
 
-
-def span(show):
-    a, b = d(show["times"][0][0]), d(show["times"][-1][0])
-    if a == b:
-        return f"{MON[a.month-1]} {a.day}, {a.year}"
-    if a.month == b.month:
-        return f"{MON[a.month-1]} {a.day}–{b.day}, {a.year}"
-    if a.year == b.year:
-        return f"{MON[a.month-1]} {a.day} – {MON[b.month-1]} {b.day}, {b.year}"
-    return f"{MON[a.month-1]} {a.day}, {a.year} – {MON[b.month-1]} {b.day}, {b.year}"
-
-
-def page(title, desc, path, body, depth=0, extra_head=""):
-    up = "../" * depth
-    canon = BASE + "/" + path
+def page(lang, title, desc, path, body, extra_head=""):
+    """path is relative to the language root, e.g. '' or 'shows/x.html'."""
+    L = I18N[lang]
+    p = pre(lang)
+    canon = BASE + p + path
+    alts = "".join(f'<link rel="alternate" hreflang="{E(I18N[l]["html_lang"])}" href="{E(BASE + pre(l) + path)}">\n' for l in LANGS)
+    alts += f'<link rel="alternate" hreflang="x-default" href="{E(BASE + "/" + path)}">\n'
+    switch = "".join(
+        f'<a href="{E(pre(l) + path)}" hreflang="{E(I18N[l]["html_lang"])}" lang="{E(I18N[l]["html_lang"])}"{" aria-current=\"true\"" if l == lang else ""}>{E(I18N[l]["lang_name"])}</a>'
+        for l in LANGS)
+    js = json.dumps({"ended": L["ended"], "your_time": L["your_time"], "fb_from": L["fb_from"]}, ensure_ascii=False).replace("</", "<\\/")
     return f"""<!DOCTYPE html>
-<html lang="en">
+<html lang="{E(L['html_lang'])}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{E(title)}</title>
 <meta name="description" content="{E(desc)}">
 <link rel="canonical" href="{E(canon)}">
-<meta name="google-site-verification" content="{E(SITE.get('google_verification', ''))}">
+{alts}<meta name="google-site-verification" content="{E(SITE.get('google_verification', ''))}">
 {TP_SCRIPT}
 <meta property="og:title" content="{E(title)}">
 <meta property="og:description" content="{E(desc)}">
 <meta property="og:type" content="website">
+<meta property="og:locale" content="{E(L['og_locale'])}">
 <meta property="og:url" content="{E(canon)}">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@400;600;700&display=swap">
-<link rel="stylesheet" href="{up}style.css">
+<link rel="stylesheet" href="/style.css">
 {extra_head}</head>
 <body>
 <nav aria-label="Main">
-  <a class="logo" href="{up}index.html">KShowGo</a>
-  <a href="{up}index.html#concerts">Concerts</a>
-  <a href="{up}how-to-book.html">How to book</a>
-  <a href="{up}how-to-book.html#faq">FAQ</a>
+  <a class="logo" href="{p}">KShowGo</a>
+  <a href="{p}#concerts">{E(L['nav_concerts'])}</a>
+  <a href="{p}how-to-book.html">{E(L['nav_book'])}</a>
+  <a href="{p}how-to-book.html#faq">{E(L['nav_faq'])}</a>
 </nav>
+<div class="langbar" role="navigation" aria-label="{E(L['lang_label'])}"><span>{E(L['lang_label'])}:</span>{switch}</div>
 {body}
 <footer class="band">
   <div class="wrap">
-    <p>KShowGo is an independent fan guide. It is not linked to any artist, agency, broadcaster or ticket site. Some links to travel sites may be affiliate links: if you book through them we may earn a small commission, at no extra cost to you. Details can change at any time, so always check the official notice before you book or travel.</p>
-    <p>Last checked: {E(nice(SITE['updated']))} · <a href="{up}feedback.html">Feedback or report a mistake</a></p>
+    <p>{E(L['footer_about'])}</p>
+    <p>{E(L['last_checked'])}: {E(nice(SITE['updated'], lang))} · <a href="{p}feedback.html">{E(L['feedback_link'])}</a></p>
   </div>
 </footer>
 <script>
 {{
+  const L = {js};
   const now = new Date();
   for (const el of document.querySelectorAll("[data-end]")) {{
     const end = new Date(el.dataset.end + "T23:59:59+09:00");
-    if (end < now) {{ el.classList.add("past"); const t = el.querySelector(".tag"); if (t) t.textContent = "Ended"; }}
+    if (end < now) {{ el.classList.add("past"); const t = el.querySelector(".tag"); if (t) t.textContent = L.ended; }}
   }}
   for (const el of document.querySelectorAll("[data-until]")) {{
     if (new Date(el.dataset.until) < now) el.remove();
   }}
   for (const el of document.querySelectorAll(".lt[data-at]")) {{
-    const t = new Date(el.dataset.at);
     try {{
-      const f = t.toLocaleString(undefined, {{weekday: "short", month: "short", day: "numeric", hour: "numeric", minute: "2-digit", timeZoneName: "short"}});
-      el.textContent = "(that is " + f + " in your time zone)";
+      const f = new Date(el.dataset.at).toLocaleString(document.documentElement.lang, {{weekday: "short", month: "short", day: "numeric", hour: "numeric", minute: "2-digit", timeZoneName: "short"}});
+      el.textContent = L.your_time.replace("{{t}}", f);
     }} catch (e) {{}}
   }}
+  const fb = document.getElementById("about"), h = decodeURIComponent(location.hash.slice(1));
+  if (fb && h) {{ fb.textContent = L.fb_from.replace("{{p}}", h.replace(/-/g, " ")); fb.hidden = false; }}
   const tabs = document.getElementById("tabs"), q = document.getElementById("q"), none = document.getElementById("none");
   let k = "all";
   const filter = () => {{
@@ -178,178 +249,178 @@ def page(title, desc, path, body, depth=0, extra_head=""):
 """
 
 
-def ticket(s, up=""):
-    v = VENUES[s["venue"]]
+# ---------- pieces ----------
+
+def alert_html(s, lang, el="p"):
+    if not alert_live(s):
+        return ""
+    u = E(s["alert"]["until"])
+    return f'<{el} class="alert" data-until="{u}">{E(I18N[lang]["tickets"])}: {E(alert_text(s, lang))} <span class="lt" data-at="{u}"></span></{el}>'
+
+
+def ticket(s, lang):
+    L, v = I18N[lang], VENUES[s["venue"]]
     a = d(s["times"][0][0])
-    alert = ""
-    if s.get("alert"):
-        alert = f'<p class="alert" data-until="{E(s["alert"]["until"])}">Tickets: {E(s["alert"]["text"])} <span class="lt" data-at="{E(s["alert"]["until"])}"></span></p>'
-    return f"""<a class="ticket" href="{up}shows/{E(s['slug'])}.html" data-end="{E(s['times'][-1][0])}" data-m="{a.year}-{a.month}" data-t="{E(s['type'])}" data-q="{E((s['who'] + ' ' + s['title'] + ' ' + VENUES[s['venue']]['name']).lower())}">
+    q = (s["who"] + " " + s["title"] + " " + v["name"] + " " + v["ko"]).lower()
+    return f"""<a class="ticket" href="{pre(lang)}shows/{E(s['slug'])}.html" data-end="{E(s['times'][-1][0])}" data-m="{a.year}-{a.month}" data-t="{E(s['type'])}" data-q="{E(q)}">
   <div class="main">
-    <span class="tag">{E(s['type'])}</span>
+    <span class="tag">{E(tag(s, lang))}</span>
     <h3 class="who">{E(s['who'])}</h3>
     <p class="what">{E(s['title'])}</p>
-    <div class="meta"><span>{E(v['name'])} <span class="ko">{E(v['ko'])}</span></span><span>{E(span(s))}</span></div>
-    {alert}
+    <div class="meta"><span>{E(v['name'])} <span class="ko">{E(v['ko'])}</span></span><span>{E(span(s, lang))}</span></div>
+    {alert_html(s, lang)}
   </div>
-  <div class="stub"><span class="mon">{MON[a.month-1]}</span><span class="day">{a.day}</span><span class="go">Details</span></div>
+  <div class="stub"><span class="mon">{E(L['mon'][a.month-1])}</span><span class="day">{a.day}</span><span class="go">{E(L['details'])}</span></div>
 </a>"""
 
 
-def build_index():
-    shows = sorted(SHOWS, key=lambda s: s["times"][0][0])
+def trip_box(s, lang):
+    """Affiliate 'plan your trip' links. Only links that are filled in site.affiliates are shown."""
+    L, A, v = I18N[lang], SITE.get("affiliates", {}), VENUES[s["venue"]]
+    items = [("airport_taxi", "trip_airport_taxi"), ("arex", "trip_arex"), ("esim", "trip_esim"),
+             (v.get("hotel", ""), "trip_hotel"), ("seoul_tours", "trip_seoul_tours")]
+    rows = ""
+    for k, key in items:
+        if k and A.get(k):
+            t, dsc = L[key]
+            rows += f'<a class="trip" href="{E(A[k])}" rel="sponsored noopener"><b>{E(t.replace("{venue}", v["name"]))}</b><span>{E(dsc)}</span></a>'
+    if not rows:
+        return ""
+    return f'<section class="tripbox"><h2>{E(L["trip_h"])}</h2><div class="trips">{rows}</div>\n    <p class="note">{E(L["trip_note"])}</p></section>'
+
+
+# ---------- pages ----------
+
+def build_index(lang):
+    L, p = I18N[lang], pre(lang)
     months = []
-    for s in shows:
+    for s in SHOWS:
         a = d(s["times"][0][0]); k = f"{a.year}-{a.month}"
         if k not in [m[0] for m in months]:
-            months.append((k, f"{FULLMON[a.month-1]} {a.year}"))
-    tabs = '<button type="button" data-k="all" aria-pressed="true">All shows</button>' + "".join(
+            months.append((k, f"{L['fullmon'][a.month-1]} {a.year}"))
+    tabs = f'<button type="button" data-k="all" aria-pressed="true">{E(L["all_shows"])}</button>' + "".join(
         f'<button type="button" data-k="{E(k)}" aria-pressed="false">{E(l)}</button>' for k, l in months
-    ) + '<button type="button" data-k="Year-end show" aria-pressed="false">Year-end shows</button>'
-    alerts = [s for s in shows if s.get("alert") and datetime.datetime.fromisoformat(s["alert"]["until"]) > datetime.datetime.now(KST)]
-    alert_html = ""
+    ) + f'<button type="button" data-k="Year-end show" aria-pressed="false">{E(L["year_end_tab"])}</button>'
+    alerts = [s for s in SHOWS if alert_live(s)]
+    soon = ""
     if alerts:
         items = "".join(
-            f'<li data-until="{E(s["alert"]["until"])}"><a href="shows/{E(s["slug"])}.html"><b>{E(s["who"])}</b></a>: {E(s["alert"]["text"])} <span class="lt" data-at="{E(s["alert"]["until"])}"></span></li>'
+            f'<li data-until="{E(s["alert"]["until"])}"><a href="{p}shows/{E(s["slug"])}.html"><b>{E(s["who"])}</b></a>: {E(alert_text(s, lang))} <span class="lt" data-at="{E(s["alert"]["until"])}"></span></li>'
             for s in alerts)
-        alert_html = f'<section class="band wrap soon"><h2>Ticket sales opening soon</h2><ul>{items}</ul><p class="note">All times are Korea time (KST, UTC+9).</p></section>'
+        soon = f'<section class="band wrap soon"><h2>{E(L["soon_h"])}</h2><ul>{items}</ul><p class="note">{E(L["kst_note"])}</p></section>'
     body = f"""<header class="hero band" id="concerts">
   <div class="wrap">
-    <h1>Upcoming K-pop concerts in Korea</h1>
-    <p class="lead">Concerts and year-end shows in Seoul, with the exact ticket site, prices, sale dates and the venue name in Korean. Plus a plain guide to booking without a Korean phone number.</p>
-    <label class="search"><span>Search artist or venue</span><input type="search" id="q" placeholder="e.g. IVE, Taeyeon, KSPO DOME" autocomplete="off"></label>
-    <div class="tabs" role="group" aria-label="Filter shows" id="tabs">{tabs}</div>
+    <h1>{E(L['home_h1'])}</h1>
+    <p class="lead">{E(L['home_lead'])}</p>
+    <label class="search"><span>{E(L['search_label'])}</span><input type="search" id="q" placeholder="{E(L['search_ph'])}" autocomplete="off"></label>
+    <div class="tabs" role="group" aria-label="{E(L['filter_label'])}" id="tabs">{tabs}</div>
   </div>
   <div class="spacer"></div>
 </header>
 <main>
-  <section class="wrap" aria-label="Concert list">
-    <div class="list">{''.join(ticket(s) for s in shows)}<div class="empty" id="none" hidden>No shows match. Try another name, or <a href="feedback.html">tell us which show to add</a>.</div></div>
-    <p class="note">Tap a show for times, prices, the ticket link and tips for foreign fans.</p>
+  <section class="wrap" aria-label="{E(L['nav_concerts'])}">
+    <div class="list">{''.join(ticket(s, lang) for s in SHOWS)}<div class="empty" id="none" hidden>{L['no_match'].replace('{fb}', p + 'feedback.html')}</div></div>
+    <p class="note">{E(L['tap_note'])}</p>
   </section>
-  {alert_html}
+  {soon}
   <section class="band wrap cta">
-    <h2>First time booking a Korean concert?</h2>
-    <p class="lead">Which site to use, how to join a fan club, how to pay with an overseas card and what to bring on the day.</p>
-    <a class="btn" href="how-to-book.html">Read the booking guide</a>
+    <h2>{E(L['cta_h'])}</h2>
+    <p class="lead">{E(L['cta_p'])}</p>
+    <a class="btn" href="{p}how-to-book.html">{E(L['cta_btn'])}</a>
   </section>
 </main>"""
-    return page("K-pop Concerts in Seoul This Month: Dates, Tickets & How to Book | KShowGo",
-                "K-pop concerts and year-end shows in Korea this month, with ticket sites, prices, sale dates and a booking guide for foreign fans.",
-                "", body)
+    return page(lang, L["home_title"], L["home_desc"], "", body)
 
 
-def trip_box(s):
-    """Affiliate 'plan your trip' links. Only links that are filled in site.affiliates are shown."""
-    A = SITE.get("affiliates", {})
-    v = VENUES[s["venue"]]
-    items = [
-        ("airport_taxi", "Airport pickup to your hotel", "A driver meets you at Incheon Airport. Easiest with luggage or late flights."),
-        ("arex", "Airport train to Seoul (AREX)", "The fastest cheap way from Incheon Airport to Seoul Station, about 45 minutes."),
-        ("esim", "Korea eSIM with data", "Maps, tickets and translation on your phone from the moment you land."),
-        (v.get("hotel", ""), f"Hotel next to {v['name']}", "Walk to the venue and skip the after-show crowd on the subway."),
-        ("seoul_tours", "Things to do in Seoul", "Tours and passes for the days around the show."),
-    ]
-    rows = "".join(f'<a class="trip" href="{E(A[k])}" rel="sponsored noopener"><b>{E(t)}</b><span>{E(dsc)}</span></a>'
-                   for k, t, dsc in items if k and A.get(k))
-    if not rows:
-        return ""
-    return f'''<section class="tripbox"><h2>Plan your trip to the show</h2><div class="trips">{rows}</div>
-    <p class="note">These are affiliate links: if you book, we may earn a small commission at no extra cost to you. It helps keep this guide free.</p></section>'''
-
-
-def build_show(s):
-    v = VENUES[s["venue"]]
-    times = "".join(f"<tr><td>{E(nice(day))}</td><td class='num'>{E(t + ' KST') if t else 'Time TBA'}</td></tr>" for day, t in s["times"])
-    prices = "".join(f"<tr><td>{E(a)}</td><td class='num'>{E(b)}</td></tr>" for a, b in s["prices"])
-    sale = "".join(f"<tr><td>{E(a)}</td><td class='num'>{E(b)}</td></tr>" for a, b in s["sale"])
-    links = "".join(f'<a class="btn{" ghost" if i else ""}" href="{E(u)}" rel="noopener">{E(t)}</a>' for i, (t, u) in enumerate(s["links"]))
-    tips = "".join(f"<li>{E(t)}</li>" for t in s["tips"])
-    alert = f'<p class="alert" data-until="{E(s["alert"]["until"])}">Tickets: {E(s["alert"]["text"])} <span class="lt" data-at="{E(s["alert"]["until"])}"></span></p>' if s.get("alert") and datetime.datetime.fromisoformat(s["alert"]["until"]) > datetime.datetime.now(KST) else ""
-    others = [o for o in sorted(SHOWS, key=lambda o: o["times"][0][0]) if o["slug"] != s["slug"]][:3]
+def build_show(s, lang):
+    L, p, v = I18N[lang], pre(lang), VENUES[s["venue"]]
+    times = "".join(f"<tr><td>{E(nice(day, lang))}</td><td class='num'>{E(t + ' KST') if t else E(L['time_tba'])}</td></tr>" for day, t in s["times"])
+    prices = "".join(f"<tr><td>{E(a)}</td><td class='num'>{E(b)}</td></tr>" for a, b in tx(s, lang, "prices"))
+    sale = "".join(f"<tr><td>{E(a)}</td><td class='num'>{E(b)}</td></tr>" for a, b in tx(s, lang, "sale"))
+    links = "".join(f'<a class="btn{" ghost" if i else ""}" href="{E(u)}" rel="noopener">{E(t)}</a>' for i, (t, u) in enumerate(link_labels(s, lang)))
+    tips = "".join(f"<li>{E(t)}</li>" for t in tx(s, lang, "tips"))
+    cal = "".join(f'<a class="btn ghost" href="{E(gcal(ev, s, lang))}" rel="noopener">{E(L["cal_sale"] if ev[0] == "sale" else nice(ev[0], lang))} · Google Calendar</a>' for ev in cal_events(s))
+    others = [o for o in SHOWS if o["slug"] != s["slug"]][:3]
+    fb = f"{p}feedback.html#{E(s['slug'])}"
     ld = {
-        "@context": "https://schema.org", "@type": "Event", "name": s["title"],
+        "@context": "https://schema.org", "@type": "Event", "name": s["title"], "inLanguage": L["html_lang"],
         "startDate": s["times"][0][0] + (("T" + s["times"][0][1] + ":00+09:00") if s["times"][0][1] else ""),
         "endDate": s["times"][-1][0],
         "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
         "eventStatus": "https://schema.org/EventScheduled",
         "location": {"@type": "Place", "name": v["name"], "address": v["addr"]},
-        "description": s["lineup"],
+        "description": tx(s, lang, "lineup"),
     }
     head = '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False).replace("</", "<\\/") + "</script>\n"
     body = f"""<header class="hero band small">
   <div class="wrap">
-    <p class="crumb"><a href="../index.html">All concerts</a></p>
+    <p class="crumb"><a href="{p}">{E(L['all_concerts'])}</a></p>
     <h1>{E(s['title'])}</h1>
-    <p class="lead">{E(span(s))} · {E(v['name'])}, {E(v['addr'])}</p>
+    <p class="lead">{E(span(s, lang))} · {E(v['name'])}, {E(v['addr'])}</p>
   </div>
 </header>
 <main class="band wrap detail" data-end="{E(s['times'][-1][0])}">
-  <span class="tag">{E(s['type'])}</span>
-  {alert}
-  <p class="lead">{E(s['lineup'])}</p>
+  <span class="tag">{E(tag(s, lang))}</span>
+  {alert_html(s, lang)}
+  <p class="lead">{E(tx(s, lang, 'lineup'))}</p>
   <div class="grid">
-    <section><h2>Show times</h2><table><tbody>{times}</tbody></table></section>
-    <section><h2>Ticket prices</h2><table><tbody>{prices}</tbody></table><p class="note">Booking and delivery fees are extra.</p></section>
+    <section><h2>{E(L['show_times'])}</h2><table><tbody>{times}</tbody></table></section>
+    <section><h2>{E(L['prices_h'])}</h2><table><tbody>{prices}</tbody></table><p class="note">{E(L['fees_note'])}</p></section>
   </div>
-  <section><h2>Where to buy</h2><p>{E(s['buy'])}</p><div class="btns">{links}</div></section>
-  <section class="cal"><h2>Add to your calendar</h2>
-    <p>Get a reminder for the ticket sale and the show, in your own time zone.</p>
-    <div class="btns">{''.join(f'<a class="btn ghost" href="{E(gcal(ev, s))}" rel="noopener">{E("Ticket sale" if ev[0] == "sale" else nice(ev[0]))} · Google Calendar</a>' for ev in cal_events(s))}
-    <a class="btn ghost" href="{E(s['slug'])}.ics">Apple / Outlook calendar (.ics)</a></div>
+  <section><h2>{E(L['where_buy'])}</h2><p>{E(tx(s, lang, 'buy'))}</p><div class="btns">{links}</div></section>
+  <section class="cal"><h2>{E(L['cal_h'])}</h2>
+    <p>{E(L['cal_p'])}</p>
+    <div class="btns">{cal}
+    <a class="btn ghost" href="/shows/{E(s['slug'])}.ics">{E(L['cal_ics'])}</a></div>
   </section>
-  <section><h2>Ticket sale dates</h2><table><tbody>{sale}</tbody></table></section>
-  {trip_box(s)}
-  <section><h2>Tips for foreign fans</h2><ul class="tips">{tips}</ul><p><a href="../how-to-book.html">Full step-by-step booking guide</a></p></section>
-  <section class="venue"><h2>Getting there</h2>
+  <section><h2>{E(L['sale_h'])}</h2><table><tbody>{sale}</tbody></table></section>
+  {trip_box(s, lang)}
+  <section><h2>{E(L['tips_h'])}</h2><ul class="tips">{tips}</ul><p><a href="{p}how-to-book.html">{E(L['guide_link'])}</a></p></section>
+  <section class="venue"><h2>{E(L['getting_h'])}</h2>
     <p><b>{E(v['name'])}</b></p>
-    <p>Show this to a taxi driver: <span class="big-ko">{E(v['addr_ko'])}</span></p>
-    <p>{E(v['subway'])}</p>
+    <p>{E(L['taxi'])} <span class="big-ko">{E(v['addr_ko'])}</span></p>
+    <p>{E(subway(v, lang))}</p>
   </section>
-  <section class="check"><h2>Is this info right?</h2>
-    <p>Last checked on {E(nice(s['checked']))}. Sources: {' · '.join(f'<a href="{E(u)}" rel="noopener nofollow">{E(host(u))}</a>' for u in s['sources'])}</p>
-    <p>Found a mistake or a broken link? <a href="../feedback.html#{E(s['slug'])}">Tell us here</a> (no account needed) and we will fix it, usually within a day.</p>
+  <section class="check"><h2>{E(L['check_h'])}</h2>
+    <p>{E(L['checked_on'].replace('{d}', nice(s['checked'], lang)))} {E(L['sources'])} {' · '.join(f'<a href="{E(u)}" rel="noopener nofollow">{E(host(u))}</a>' for u in s['sources'])}</p>
+    <p>{L['report'].replace('{fb}', fb)}</p>
   </section>
-  <section><h2>More shows</h2><div class="list mini">{''.join(ticket(o, '../') for o in others)}</div></section>
+  <section><h2>{E(L['more_h'])}</h2><div class="list mini">{''.join(ticket(o, lang) for o in others)}</div></section>
 </main>"""
-    desc = f"{s['title']}: {span(s)} at {v['name']}. Ticket site, prices, sale dates and booking tips for foreign fans."
-    return page(f"{s['who']} Seoul {span(s)}: Tickets, Prices & How to Book | KShowGo", desc,
-                f"shows/{s['slug']}.html", body, depth=1, extra_head=head)
+    fmt = {"who": s["who"], "title": s["title"], "span": span(s, lang), "venue": v["name"]}
+    return page(lang, L["show_title"].format(**fmt), L["show_desc"].format(**fmt), f"shows/{s['slug']}.html", body, extra_head=head)
 
 
-def build_guide():
-    body = open(os.path.join(ROOT, "_tools", "guide_body.html"), encoding="utf-8").read()
-    return page("How to Buy K-pop Concert Tickets in Korea as a Foreigner (2026 Guide) | KShowGo",
-                "Step-by-step guide for foreign fans: NOL World, Melon Ticket Global, YES24 and Ticketlink, fan club presales, overseas card payment and ID checks.",
-                "how-to-book.html", body)
+def build_guide(lang):
+    L = I18N[lang]
+    name = "guide_body.html" if lang == LANGS[0] else f"guide_body.{lang}.html"
+    body = open(os.path.join(ROOT, "_tools", name), encoding="utf-8").read()
+    return page(lang, L["guide_title"], L["guide_desc"], "how-to-book.html", body)
 
 
-def build_feedback():
+def build_feedback(lang):
+    L = I18N[lang]
     form = SITE.get("feedback_form", "")
     if form:
         embed = form + ("&" if "?" in form else "?") + "embedded=true"
-        box = f'''<iframe class="form" src="{E(embed)}" title="Feedback form" loading="lazy">Loading…</iframe>
-  <p class="note">Form not showing? <a href="{E(form)}" rel="noopener">Open it in a new page</a>.</p>'''
+        box = f'<iframe class="form" src="{E(embed)}" title="{E(L["fb_h1"])}" loading="lazy">…</iframe>\n  <p class="note">{L["fb_open"].replace("{u}", E(form))}</p>'
     else:
         box = '<p><a class="btn" href="https://github.com/kshowgo/kshowgo.github.io/issues/new?title=Feedback" rel="noopener">Send feedback</a></p>'
     body = f'''<header class="hero band small"><div class="wrap">
-    <h1>Feedback and mistakes</h1>
-    <p class="lead">Wrong date, price or ticket link? A show we missed? An idea to make the site better? Tell us. No account or email needed. We read every message and fix mistakes, usually within a day.</p>
+    <h1>{E(L["fb_h1"])}</h1>
+    <p class="lead">{E(L["fb_lead"])}</p>
   </div></header>
 <main class="band wrap">
   <p id="about" class="alert" hidden></p>
   {box}
-</main>
-<script>
-{{ const h = decodeURIComponent(location.hash.slice(1)); const el = document.getElementById("about");
-  if (h) {{ el.textContent = "You came from the page for: " + h.replace(/-/g, " ") + ". Please mention it in the form."; el.hidden = false; }} }}
-</script>'''
-    return page("Feedback and Report a Mistake | KShowGo", "Tell KShowGo about a wrong date, price or broken ticket link, or suggest a show to add.", "feedback.html", body)
+</main>'''
+    return page(lang, L["fb_title"], L["fb_desc"], "feedback.html", body)
 
 
-def build_404():
-    body = '<main class="band wrap"><h1>Page not found</h1><p class="lead">This show may have been removed.</p><a class="btn" href="/index.html">See all concerts</a></main>'
-    return page("Page not found | KShowGo", "Page not found.", "404.html", body)
+def build_404(lang):
+    L = I18N[lang]
+    body = f'<main class="band wrap"><h1>{E(L["nf_h1"])}</h1><p class="lead">{E(L["nf_p"])}</p><a class="btn" href="{pre(lang)}">{E(L["nf_btn"])}</a></main>'
+    return page(lang, L["nf_title"], L["nf_title"], "404.html", body)
 
 
 def write(rel, text):
@@ -360,25 +431,35 @@ def write(rel, text):
 
 
 def main():
-    showdir = os.path.join(ROOT, "shows")
-    if os.path.isdir(showdir):
-        for f in os.listdir(showdir):
-            if f.endswith((".html", ".ics")):
-                os.remove(os.path.join(showdir, f))
-    write("index.html", build_index())
-    write("how-to-book.html", build_guide())
-    write("404.html", build_404())
-    write("feedback.html", build_feedback())
-    urls = [BASE + "/", BASE + "/how-to-book.html"]
+    for lang in LANGS:
+        root = "" if lang == LANGS[0] else lang + "/"
+        showdir = os.path.join(ROOT, root, "shows")
+        if os.path.isdir(showdir):
+            shutil.rmtree(showdir)
+    urls = []
+    for lang in LANGS:
+        root = "" if lang == LANGS[0] else lang + "/"
+        write(root + "index.html", build_index(lang))
+        write(root + "how-to-book.html", build_guide(lang))
+        write(root + "feedback.html", build_feedback(lang))
+        if lang == LANGS[0]:
+            write("404.html", build_404(lang))
+        urls += ["", "how-to-book.html"]
+        for s in SHOWS:
+            write(f"{root}shows/{s['slug']}.html", build_show(s, lang))
     for s in SHOWS:
-        write(f"shows/{s['slug']}.html", build_show(s))
         write(f"shows/{s['slug']}.ics", ics(s))
-        urls.append(f"{BASE}/shows/{s['slug']}.html")
-    sm = "".join(f"<url><loc>{E(u)}</loc><lastmod>{E(SITE['updated'])}</lastmod></url>" for u in urls)
-    write("sitemap.xml", f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{sm}</urlset>\n')
+    # sitemap with hreflang alternates
+    paths = ["", "how-to-book.html"] + [f"shows/{s['slug']}.html" for s in SHOWS]
+    entries = ""
+    for path in paths:
+        alts = "".join(f'<xhtml:link rel="alternate" hreflang="{E(I18N[l]["html_lang"])}" href="{E(BASE + pre(l) + path)}"/>' for l in LANGS)
+        for l in LANGS:
+            entries += f"<url><loc>{E(BASE + pre(l) + path)}</loc><lastmod>{E(SITE['updated'])}</lastmod>{alts}</url>\n"
+    write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n' + entries + "</urlset>\n")
     write("robots.txt", f"User-agent: *\nAllow: /\nSitemap: {BASE}/sitemap.xml\n")
     gone = len(ALL_SHOWS) - len(SHOWS)
-    print(f"Built {len(urls)} pages ({len(SHOWS)} upcoming shows, {gone} ended shows skipped). Date: {TODAY} KST")
+    print(f"Built {len(paths) * len(LANGS)} pages in {len(LANGS)} languages ({len(SHOWS)} upcoming shows, {gone} ended shows skipped). Date: {TODAY} KST")
 
 
 if __name__ == "__main__":

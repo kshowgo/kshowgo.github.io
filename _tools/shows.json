@@ -23,7 +23,15 @@
       "addr": "424 Olympic-ro, Songpa-gu, Seoul",
       "addr_ko": "서울 송파구 올림픽로 424 올림픽공원",
       "subway": "Olympic Park Station (Line 5 / Line 9), exit 3, then about a 10-minute walk through the park.",
-      "hotel": "hotel_olympic"
+      "hotel": "hotel_olympic",
+      "tr": {
+        "vi": {
+          "subway": "Ga Olympic Park (tuyến 5 / tuyến 9), lối ra 3, rồi đi bộ khoảng 10 phút qua công viên."
+        },
+        "id": {
+          "subway": "Stasiun Olympic Park (jalur 5 / jalur 9), pintu keluar 3, lalu jalan kaki sekitar 10 menit melewati taman."
+        }
+      }
     },
     "olympichall": {
       "name": "Olympic Hall",
@@ -31,28 +39,60 @@
       "addr": "424 Olympic-ro, Songpa-gu, Seoul (inside Olympic Park)",
       "addr_ko": "서울 송파구 올림픽로 424 올림픽공원 올림픽홀",
       "subway": "Olympic Park Station (Line 5 / Line 9), exit 3, then a short walk.",
-      "hotel": "hotel_olympic"
+      "hotel": "hotel_olympic",
+      "tr": {
+        "vi": {
+          "subway": "Ga Olympic Park (tuyến 5 / tuyến 9), lối ra 3, rồi đi bộ một đoạn ngắn."
+        },
+        "id": {
+          "subway": "Stasiun Olympic Park (jalur 5 / jalur 9), pintu keluar 3, lalu jalan kaki sebentar."
+        }
+      }
     },
     "yes24": {
       "name": "YES24 LIVE HALL",
       "ko": "YES24 라이브홀",
       "addr": "Gwangjang-dong, Gwangjin-gu, Seoul",
       "addr_ko": "서울 광진구 광장동 YES24 라이브홀",
-      "subway": "Gwangnaru Station (Line 5), then about a 10-minute walk."
+      "subway": "Gwangnaru Station (Line 5), then about a 10-minute walk.",
+      "tr": {
+        "vi": {
+          "subway": "Ga Gwangnaru (tuyến 5), rồi đi bộ khoảng 10 phút."
+        },
+        "id": {
+          "subway": "Stasiun Gwangnaru (jalur 5), lalu jalan kaki sekitar 10 menit."
+        }
+      }
     },
     "kintex": {
       "name": "KINTEX",
       "ko": "킨텍스",
       "addr": "Ilsanseo-gu, Goyang, Gyeonggi-do (about 1 hour from central Seoul)",
       "addr_ko": "경기 고양시 일산서구 킨텍스",
-      "subway": "GTX-A to KINTEX Station is the fastest way from Seoul Station. Allow extra time for the crowd."
+      "subway": "GTX-A to KINTEX Station is the fastest way from Seoul Station. Allow extra time for the crowd.",
+      "tr": {
+        "vi": {
+          "subway": "Từ ga Seoul, đi GTX-A đến ga KINTEX là nhanh nhất. Hãy đi sớm vì rất đông."
+        },
+        "id": {
+          "subway": "Dari Stasiun Seoul, naik GTX-A ke Stasiun KINTEX adalah cara tercepat. Berangkat lebih awal karena ramai."
+        }
+      }
     },
     "kbsarena": {
       "name": "KBS Arena",
       "ko": "KBS아레나",
       "addr": "376 Gonghang-daero, Gangseo-gu, Seoul",
       "addr_ko": "서울 강서구 공항대로 376 KBS아레나",
-      "subway": "Not the KBS building in Yeouido. Search 'KBS아레나' in Naver Map or KakaoMap for the best route."
+      "subway": "Not the KBS building in Yeouido. Search 'KBS아레나' in Naver Map or KakaoMap for the best route.",
+      "tr": {
+        "vi": {
+          "subway": "Không phải tòa nhà KBS ở Yeouido. Tìm 'KBS아레나' trên Naver Map hoặc KakaoMap để có đường đi tốt nhất."
+        },
+        "id": {
+          "subway": "Bukan gedung KBS di Yeouido. Cari 'KBS아레나' di Naver Map atau KakaoMap untuk rute terbaik."
+        }
+      }
     }
   },
   "shows": [
@@ -96,7 +136,61 @@
       "sources": [
         "https://www.topstarnews.net/news/articleView.html?idxno=16290513"
       ],
-      "checked": "2026-12-05"
+      "checked": "2026-12-05",
+      "tr": {
+        "vi": {
+          "lineup": "Đã công bố Kim Jae-joong, CL, MAMAMOO, Soyeon, TXT, NMIXX, A2O MAY và nhiều nghệ sĩ khác.",
+          "buy": "Bốc thăm ghế khán giả miễn phí trên website KBS. Đơn đăng ký đã đóng lúc 23:59 KST ngày 5/12/2026. Kết quả báo ngày 8/12.",
+          "prices": [
+            [
+              "Ghế khán giả",
+              "Miễn phí (bốc thăm)"
+            ]
+          ],
+          "sale": [
+            [
+              "Bốc thăm khán giả",
+              "1/12 – 5/12/2026"
+            ],
+            [
+              "Công bố kết quả",
+              "8/12/2026"
+            ]
+          ],
+          "tips": [
+            "Cần tài khoản thành viên KBS để đăng ký, và phải đủ 15 tuổi vào ngày diễn.",
+            "Mang tin nhắn trúng thăm và giấy tờ tùy thân bản gốc. Không nhận ảnh chụp hay bản sao.",
+            "Chỉ được vào từ 17:30 đến 18:30. Đến muộn sẽ bị hủy chỗ.",
+            "Không đi được? Chương trình phát trực tiếp trên KBS2 lúc 19:00 KST."
+          ]
+        },
+        "id": {
+          "lineup": "Sejauh ini sudah diumumkan Kim Jae-joong, CL, MAMAMOO, Soyeon, TXT, NMIXX, A2O MAY, dan lainnya.",
+          "buy": "Undian kursi penonton gratis di situs KBS. Pendaftaran ditutup 5 Des 2026 pukul 23:59 KST. Pemenang diumumkan 8 Des.",
+          "prices": [
+            [
+              "Kursi penonton",
+              "Gratis (undian)"
+            ]
+          ],
+          "sale": [
+            [
+              "Undian penonton",
+              "1 – 5 Des 2026"
+            ],
+            [
+              "Pengumuman pemenang",
+              "8 Des 2026"
+            ]
+          ],
+          "tips": [
+            "Perlu akun member KBS untuk daftar, dan minimal berusia 15 tahun di hari acara.",
+            "Bawa SMS pemenang dan identitas asli. Foto atau fotokopi tidak diterima.",
+            "Masuk hanya pukul 17:30 sampai 18:30. Kalau terlambat, kursimu dibatalkan.",
+            "Tidak bisa datang? Acara tayang langsung di KBS2 pukul 19:00 KST."
+          ]
+        }
+      }
     },
     {
       "slug": "jaurim-midnight-express-seoul",
@@ -157,7 +251,71 @@
         "https://nol.yanolja.com/ticket/products/26015207",
         "https://world.nol.com/en/ticket/products/26015207"
       ],
-      "checked": "2026-12-05"
+      "checked": "2026-12-05",
+      "tr": {
+        "vi": {
+          "lineup": "Ban nhạc rock huyền thoại của Hàn Quốc, ba đêm ở Seoul. Khoảng 120 phút, từ 8 tuổi.",
+          "buy": "Chỉ bán trên NOL Ticket. Fan nước ngoài dùng trang tiếng Anh NOL World.",
+          "links": [
+            "Mua trên NOL World (tiếng Anh)",
+            "Trang NOL Ticket (tiếng Hàn)"
+          ],
+          "prices": [
+            [
+              "Vé đứng",
+              "₩143,000"
+            ],
+            [
+              "Ghế SR",
+              "₩154,000"
+            ],
+            [
+              "Ghế R",
+              "₩143,000"
+            ]
+          ],
+          "sale": [
+            [
+              "Đóng bán online",
+              "11:00 KST mỗi ngày diễn"
+            ]
+          ],
+          "tips": [
+            "Hủy trong 7 ngày sau khi đặt được hoàn tiền đầy đủ trừ phí đặt vé. Sau đó, phí hủy tăng dần khi gần ngày diễn."
+          ]
+        },
+        "id": {
+          "lineup": "Band rock legendaris Korea, tiga malam di Seoul. Sekitar 120 menit, usia 8+.",
+          "buy": "Hanya dijual di NOL Ticket. Fans luar negeri bisa pakai situs bahasa Inggris, NOL World.",
+          "links": [
+            "Beli di NOL World (bahasa Inggris)",
+            "Halaman NOL Ticket (bahasa Korea)"
+          ],
+          "prices": [
+            [
+              "Standing",
+              "₩143,000"
+            ],
+            [
+              "Kursi SR",
+              "₩154,000"
+            ],
+            [
+              "Kursi R",
+              "₩143,000"
+            ]
+          ],
+          "sale": [
+            [
+              "Penjualan online ditutup",
+              "11:00 KST setiap hari konser"
+            ]
+          ],
+          "tips": [
+            "Pembatalan dalam 7 hari setelah pemesanan dapat refund penuh dikurangi biaya pemesanan. Setelah itu, biaya pembatalan naik makin dekat hari konser."
+          ]
+        }
+      }
     },
     {
       "slug": "sbs-gayo-daejeon-2026",
@@ -211,7 +369,71 @@
         "https://foxcg.com/2026-sbs-gayo-daejeon/",
         "https://www.trazy.com/experience/detail/2026-sbs-gayo-daejeon-music-award"
       ],
-      "checked": "2026-12-05"
+      "checked": "2026-12-05",
+      "tr": {
+        "vi": {
+          "lineup": "44 nghệ sĩ trong hai ngày. Ngày 1 có BoA, Yunho, NCT 127, TXT, ENHYPEN và IVE. Ngày 2 có SHINee, Stray Kids, ATEEZ và TREASURE.",
+          "buy": "Fan nước ngoài có thể đặt gói vé qua các trang du lịch Hàn Quốc như Trazy. Bốc thăm miễn phí cho khán giả Hàn trên app SBS đã đóng ngày 2/12.",
+          "links": [
+            "Gói SBS Gayo Daejeon trên Trazy"
+          ],
+          "prices": [
+            [
+              "Gói cho fan nước ngoài (vé + tour)",
+              "Xem trang gói"
+            ],
+            [
+              "Ghế khán giả Hàn Quốc",
+              "Miễn phí (bốc thăm, đã đóng)"
+            ]
+          ],
+          "sale": [
+            [
+              "Gói cho fan nước ngoài",
+              "Đang bán (ngày 25/12 đã hết)"
+            ],
+            [
+              "Kết quả bốc thăm Hàn Quốc",
+              "8/12/2026"
+            ]
+          ],
+          "tips": [
+            "Giờ ghi trên gói là giờ bắt đầu phần khán giả. Truyền hình phát khoảng 16:50–23:00 KST.",
+            "Chỉ mua gói ở trang uy tín. Ghế bốc thăm không được chuyển nhượng, nên ghế 'bán lại' là lừa đảo."
+          ]
+        },
+        "id": {
+          "lineup": "44 artis selama dua hari. Hari 1 ada BoA, Yunho, NCT 127, TXT, ENHYPEN, dan IVE. Hari 2 ada SHINee, Stray Kids, ATEEZ, dan TREASURE.",
+          "buy": "Fans luar negeri bisa memesan paket tiket lewat situs wisata Korea seperti Trazy. Undian gratis untuk penonton Korea di aplikasi SBS sudah ditutup 2 Des.",
+          "links": [
+            "Paket SBS Gayo Daejeon di Trazy"
+          ],
+          "prices": [
+            [
+              "Paket fans luar negeri (tiket + tur)",
+              "Lihat halaman paket"
+            ],
+            [
+              "Kursi penonton Korea",
+              "Gratis (undian, sudah tutup)"
+            ]
+          ],
+          "sale": [
+            [
+              "Paket fans luar negeri",
+              "Sedang dijual (25 Des habis)"
+            ],
+            [
+              "Pemenang undian Korea",
+              "8 Des 2026"
+            ]
+          ],
+          "tips": [
+            "Jam di paket adalah jam mulai sesi penonton. Siaran TV sekitar 16:50–23:00 KST.",
+            "Beli paket hanya dari situs tepercaya. Kursi undian tidak bisa dipindahtangankan, jadi kursi 'resale' itu penipuan."
+          ]
+        }
+      }
     },
     {
       "slug": "jy-park-wet-concert-2026",
@@ -273,7 +495,75 @@
       "sources": [
         "https://world.nol.com/en/ticket/products/26014222"
       ],
-      "checked": "2026-12-05"
+      "checked": "2026-12-05",
+      "tr": {
+        "vi": {
+          "lineup": "Nhà sáng lập JYP Entertainment trình diễn dịp Giáng sinh. Từ 7 tuổi.",
+          "buy": "Đang bán trên NOL World, phiên bản tiếng Anh của NOL Ticket.",
+          "links": [
+            "Mua trên NOL World (tiếng Anh)",
+            "Trang NOL Ticket (tiếng Hàn)"
+          ],
+          "prices": [
+            [
+              "Ghế SR",
+              "₩165,000"
+            ],
+            [
+              "Ghế R",
+              "₩143,000"
+            ],
+            [
+              "Ghế S",
+              "₩121,000"
+            ]
+          ],
+          "sale": [
+            [
+              "Bán vé",
+              "Đang bán"
+            ]
+          ],
+          "tips": [
+            "Xác minh danh tính bằng hộ chiếu trước khi đặt trên NOL World.",
+            "Mỗi người phải đặt bằng tài khoản NOL World của chính mình. Chỉ được vào nếu tên đặt vé khớp với giấy tờ.",
+            "Mỗi tài khoản chỉ một hàng chờ. Mở trình duyệt thứ hai sẽ đóng hàng chờ đầu tiên."
+          ]
+        },
+        "id": {
+          "lineup": "Pendiri JYP Entertainment tampil untuk rangkaian konser Natal. Usia 7+.",
+          "buy": "Dijual di NOL World, versi bahasa Inggris NOL Ticket.",
+          "links": [
+            "Beli di NOL World (bahasa Inggris)",
+            "Halaman NOL Ticket (bahasa Korea)"
+          ],
+          "prices": [
+            [
+              "Kursi SR",
+              "₩165,000"
+            ],
+            [
+              "Kursi R",
+              "₩143,000"
+            ],
+            [
+              "Kursi S",
+              "₩121,000"
+            ]
+          ],
+          "sale": [
+            [
+              "Penjualan",
+              "Sedang dijual"
+            ]
+          ],
+          "tips": [
+            "Verifikasi identitas dengan paspor sebelum memesan di NOL World.",
+            "Setiap orang harus memesan dengan akun NOL World sendiri. Masuk hanya diizinkan kalau nama pemesan sama dengan identitas.",
+            "Satu akun hanya satu antrean. Membuka browser kedua akan menutup antrean pertama."
+          ]
+        }
+      }
     },
     {
       "slug": "sung-si-kyung-year-end-concert-2026",
@@ -352,7 +642,97 @@
         "https://nol.yanolja.com/ticket/products/26015783",
         "https://world.nol.com/en/ticket/products/26015783"
       ],
-      "checked": "2026-12-05"
+      "checked": "2026-12-05",
+      "tr": {
+        "vi": {
+          "lineup": "Đêm diễn cuối năm nổi tiếng của 'ông hoàng ballad'. Đêm 31/12 đếm ngược sang năm mới. Hơn 120 phút.",
+          "buy": "Bán trên NOL Ticket. Mở bán chung từ 12/11. Có trang tiếng Anh trên NOL World.",
+          "links": [
+            "Mua trên NOL World (tiếng Anh)",
+            "Trang NOL Ticket (tiếng Hàn)"
+          ],
+          "prices": [
+            [
+              "VIP",
+              "₩165,000"
+            ],
+            [
+              "Ghế R",
+              "₩154,000"
+            ],
+            [
+              "Ghế S",
+              "₩143,000"
+            ],
+            [
+              "Ghế A",
+              "₩132,000"
+            ],
+            [
+              "Ghế tầm nhìn hạn chế",
+              "₩121,000"
+            ]
+          ],
+          "sale": [
+            [
+              "Mua trước fan club",
+              "6/11/2026"
+            ],
+            [
+              "Mở bán chung",
+              "12/11/2026 20:00 KST"
+            ]
+          ],
+          "tips": [
+            "Tối đa 4 vé mỗi người mỗi suất.",
+            "Vé mua trước nhận tại địa điểm, hãy mang hộ chiếu và đến sớm."
+          ]
+        },
+        "id": {
+          "lineup": "Konser akhir tahun terkenal dari 'raja balada'. Konser 31 Des menghitung mundur ke tahun baru. Lebih dari 120 menit.",
+          "buy": "Dijual di NOL Ticket. Penjualan umum dibuka 12 Nov. Ada halaman bahasa Inggris di NOL World.",
+          "links": [
+            "Beli di NOL World (bahasa Inggris)",
+            "Halaman NOL Ticket (bahasa Korea)"
+          ],
+          "prices": [
+            [
+              "VIP",
+              "₩165,000"
+            ],
+            [
+              "Kursi R",
+              "₩154,000"
+            ],
+            [
+              "Kursi S",
+              "₩143,000"
+            ],
+            [
+              "Kursi A",
+              "₩132,000"
+            ],
+            [
+              "Pandangan terbatas",
+              "₩121,000"
+            ]
+          ],
+          "sale": [
+            [
+              "Presale fan club",
+              "6 Nov 2026"
+            ],
+            [
+              "Penjualan umum",
+              "12 Nov 2026 20:00 KST"
+            ]
+          ],
+          "tips": [
+            "Maksimal 4 tiket per orang per pertunjukan.",
+            "Tiket presale diambil di venue, jadi bawa paspor dan datang lebih awal."
+          ]
+        }
+      }
     },
     {
       "slug": "simon-dominic-simon-says-concert",
@@ -410,7 +790,73 @@
         "https://nol.yanolja.com/ticket/places/25000247/products/26015319",
         "https://world.nol.com/en/ticket/products/26015319"
       ],
-      "checked": "2026-12-05"
+      "checked": "2026-12-05",
+      "tr": {
+        "vi": {
+          "lineup": "Concert solo đầu tiên của rapper. Khoảng 120 phút, từ 7 tuổi.",
+          "buy": "Bán trên NOL Ticket, có trang tiếng Anh trên NOL World.",
+          "links": [
+            "Mua trên NOL World (tiếng Anh)",
+            "Trang NOL Ticket (tiếng Hàn)"
+          ],
+          "prices": [
+            [
+              "Vé đứng",
+              "₩121,000"
+            ],
+            [
+              "Ghế ngồi (tầng 2)",
+              "₩132,000"
+            ]
+          ],
+          "sale": [
+            [
+              "Bán vé",
+              "Đang bán"
+            ],
+            [
+              "Đóng bán online",
+              "Ngày trước mỗi suất diễn"
+            ]
+          ],
+          "tips": [
+            "Tối đa 4 vé mỗi người mỗi suất.",
+            "Vé giấy gửi ngày 21–22/12 đến địa chỉ ở Hàn. Nếu không có địa chỉ ở Hàn, hãy chọn nhận vé tại chỗ."
+          ]
+        },
+        "id": {
+          "lineup": "Konser solo pertama sang rapper. Sekitar 120 menit, usia 7+.",
+          "buy": "Dijual di NOL Ticket, dengan halaman bahasa Inggris di NOL World.",
+          "links": [
+            "Beli di NOL World (bahasa Inggris)",
+            "Halaman NOL Ticket (bahasa Korea)"
+          ],
+          "prices": [
+            [
+              "Standing",
+              "₩121,000"
+            ],
+            [
+              "Kursi duduk (lantai 2)",
+              "₩132,000"
+            ]
+          ],
+          "sale": [
+            [
+              "Penjualan",
+              "Sedang dijual"
+            ],
+            [
+              "Penjualan online ditutup",
+              "Sehari sebelum tiap pertunjukan"
+            ]
+          ],
+          "tips": [
+            "Maksimal 4 tiket per orang per pertunjukan.",
+            "Tiket fisik dikirim 21–22 Des ke alamat di Korea. Kalau tidak punya alamat di Korea, pilih ambil di lokasi."
+          ]
+        }
+      }
     },
     {
       "slug": "taeyeon-fly-in-seoul",
@@ -467,7 +913,65 @@
       "sources": [
         "https://www.make2t.kr/2026/11/2027-taeyeon-fly-seoul-tickets.html"
       ],
-      "checked": "2026-12-05"
+      "checked": "2026-12-05",
+      "tr": {
+        "vi": {
+          "lineup": "Giọng ca chính của Girls' Generation mở màn tour châu Á mới tại Seoul.",
+          "buy": "Bán trên Melon Ticket. Fan nước ngoài dùng Melon Ticket Global.",
+          "links": [
+            "Mua trên Melon Ticket Global (tiếng Anh)",
+            "Melon Ticket (tiếng Hàn)"
+          ],
+          "prices": [
+            [
+              "Tất cả ghế (gồm ghế tầm nhìn hạn chế)",
+              "₩165,000"
+            ]
+          ],
+          "sale": [
+            [
+              "Mua trước fan club (global)",
+              "2/12/2026 20:00 KST"
+            ],
+            [
+              "Mở bán chung",
+              "3/12/2026 20:00 KST"
+            ]
+          ],
+          "tips": [
+            "Đã mở bán chung. Hãy canh vé hủy, thường được nhả ngay sau nửa đêm giờ Hàn.",
+            "Đặt vé global cần xác minh hộ chiếu trên Melon Ticket Global."
+          ]
+        },
+        "id": {
+          "lineup": "Main vocal Girls' Generation membuka tur Asia barunya di Seoul.",
+          "buy": "Dijual di Melon Ticket. Fans luar negeri pakai Melon Ticket Global.",
+          "links": [
+            "Beli di Melon Ticket Global (bahasa Inggris)",
+            "Melon Ticket (bahasa Korea)"
+          ],
+          "prices": [
+            [
+              "Semua kursi (termasuk pandangan terbatas)",
+              "₩165,000"
+            ]
+          ],
+          "sale": [
+            [
+              "Presale fan club global",
+              "2 Des 2026 20:00 KST"
+            ],
+            [
+              "Penjualan umum",
+              "3 Des 2026 20:00 KST"
+            ]
+          ],
+          "tips": [
+            "Penjualan umum sudah dibuka. Pantau tiket batal, biasanya dilepas tepat setelah tengah malam KST.",
+            "Pemesanan global perlu verifikasi paspor di Melon Ticket Global."
+          ]
+        }
+      }
     },
     {
       "slug": "epik-high-concert-2027",
@@ -531,7 +1035,79 @@
       "sources": [
         "https://ticket.melon.com/performance/index.htm?prodId=213943"
       ],
-      "checked": "2026-12-05"
+      "checked": "2026-12-05",
+      "tr": {
+        "vi": {
+          "lineup": "Lần đầu Epik High diễn ở KSPO DOME. Khoảng 120 phút, từ 12 tuổi.",
+          "buy": "Bán trên Melon Ticket. Fan nước ngoài dùng Melon Ticket Global.",
+          "links": [
+            "Mua trên Melon Ticket Global (tiếng Anh)",
+            "Melon Ticket (tiếng Hàn)"
+          ],
+          "prices": [
+            [
+              "Ghế R",
+              "₩176,000"
+            ],
+            [
+              "Ghế S",
+              "₩165,000"
+            ],
+            [
+              "Ghế A",
+              "₩154,000"
+            ]
+          ],
+          "sale": [
+            [
+              "Mua trước fan club",
+              "2/10/2026 20:00 KST"
+            ],
+            [
+              "Mở bán chung",
+              "7/10/2026 20:00 KST"
+            ]
+          ],
+          "tips": [
+            "Nếu xác minh hộ chiếu bị lỗi, hãy liên hệ Melon Ticket qua mục hỏi đáp 1:1."
+          ]
+        },
+        "id": {
+          "lineup": "Konser pertama Epik High di KSPO DOME. Sekitar 120 menit, usia 12+.",
+          "buy": "Dijual di Melon Ticket. Fans luar negeri pakai Melon Ticket Global.",
+          "links": [
+            "Beli di Melon Ticket Global (bahasa Inggris)",
+            "Melon Ticket (bahasa Korea)"
+          ],
+          "prices": [
+            [
+              "Kursi R",
+              "₩176,000"
+            ],
+            [
+              "Kursi S",
+              "₩165,000"
+            ],
+            [
+              "Kursi A",
+              "₩154,000"
+            ]
+          ],
+          "sale": [
+            [
+              "Presale fan club",
+              "2 Okt 2026 20:00 KST"
+            ],
+            [
+              "Penjualan umum",
+              "7 Okt 2026 20:00 KST"
+            ]
+          ],
+          "tips": [
+            "Kalau verifikasi paspor gagal, hubungi Melon Ticket lewat pertanyaan 1:1."
+          ]
+        }
+      }
     },
     {
       "slug": "ive-show-what-i-am-encore-seoul",
@@ -598,7 +1174,85 @@
       "sources": [
         "https://ticket.melon.com/csoon/detail.htm?csoonId=13340"
       ],
-      "checked": "2026-12-05"
+      "checked": "2026-12-05",
+      "tr": {
+        "vi": {
+          "lineup": "IVE khép lại world tour tại quê nhà Seoul. Khoảng 120 phút.",
+          "buy": "Bán trên Melon Ticket. Fan nước ngoài dùng Melon Ticket Global. Vé CHƯA mở bán.",
+          "links": [
+            "Thông báo vé IVE trên Melon Ticket"
+          ],
+          "prices": [
+            [
+              "VIP (gồm buổi soundcheck)",
+              "₩198,000"
+            ],
+            [
+              "Thường",
+              "₩154,000"
+            ]
+          ],
+          "sale": [
+            [
+              "Xác minh thẻ DIVE (global)",
+              "10/12 14:00 – 17/12 23:59 KST"
+            ],
+            [
+              "Mua trước fan club (global)",
+              "17/12/2026 20:00 KST"
+            ],
+            [
+              "Mở bán chung",
+              "18/12/2026 20:00 KST"
+            ]
+          ],
+          "tips": [
+            "Cần mã thành viên DIVE (fan club chính thức) để mua trước.",
+            "Muốn mua trên trang global thì xác minh trên trang global. Xác minh ở trang nào chỉ dùng được ở trang đó.",
+            "Mua trước: 1 vé mỗi người. Mở bán chung: 2 vé mỗi người, tính cả vé mua trước.",
+            "Trang đặt vé sẽ mở trên Melon Ticket Global khi bắt đầu bán. Trước đó, thông báo ở trên có đủ thông tin."
+          ],
+          "alert": "Mua trước fan club (global) 17/12, 20:00 KST. Mở bán chung 18/12, 20:00 KST."
+        },
+        "id": {
+          "lineup": "IVE menutup world tour di kampung halaman, Seoul. Sekitar 120 menit.",
+          "buy": "Dijual di Melon Ticket. Fans luar negeri pakai Melon Ticket Global. Tiket BELUM dijual.",
+          "links": [
+            "Pengumuman tiket IVE di Melon Ticket"
+          ],
+          "prices": [
+            [
+              "VIP (termasuk soundcheck)",
+              "₩198,000"
+            ],
+            [
+              "Reguler",
+              "₩154,000"
+            ]
+          ],
+          "sale": [
+            [
+              "Cek membership DIVE (global)",
+              "10 Des 14:00 – 17 Des 23:59 KST"
+            ],
+            [
+              "Presale fan club global",
+              "17 Des 2026 20:00 KST"
+            ],
+            [
+              "Penjualan umum",
+              "18 Des 2026 20:00 KST"
+            ]
+          ],
+          "tips": [
+            "Perlu nomor membership DIVE (fan club resmi) untuk presale.",
+            "Kalau mau beli di halaman global, verifikasi di halaman global. Verifikasi di satu halaman hanya berlaku di halaman itu.",
+            "Presale 1 tiket per orang. Penjualan umum 2 tiket per orang, termasuk tiket presale.",
+            "Halaman pemesanan dibuka di Melon Ticket Global saat penjualan dimulai. Sebelum itu, pengumuman di atas berisi semua detail."
+          ],
+          "alert": "Presale fan club global 17 Des, 20:00 KST. Penjualan umum 18 Des, 20:00 KST."
+        }
+      }
     },
     {
       "slug": "hanteo-music-awards-2026",
@@ -633,7 +1287,47 @@
       "sources": [
         "https://www.xportsnews.com/article/2224528"
       ],
-      "checked": "2026-12-05"
+      "checked": "2026-12-05",
+      "tr": {
+        "vi": {
+          "lineup": "Lễ trao giải mở màn H-CON 2027, lễ hội âm nhạc ba ngày tại KINTEX (29–31/1). Chưa công bố nghệ sĩ biểu diễn.",
+          "buy": "Thông tin vé sẽ được đăng trên website và mạng xã hội chính thức của HMA.",
+          "prices": [
+            [
+              "Vé",
+              "Chưa công bố"
+            ]
+          ],
+          "sale": [
+            [
+              "Mở bán vé",
+              "Sẽ công bố sau"
+            ]
+          ],
+          "tips": [
+            "Người thắng giải được chọn từ dữ liệu Hanteo Chart và bình chọn của fan toàn cầu trên WhoFan, Mnet Plus và Coogoong."
+          ]
+        },
+        "id": {
+          "lineup": "Malam penghargaan ini membuka H-CON 2027, festival musik tiga hari di KINTEX (29–31 Jan). Pengisi acara belum diumumkan.",
+          "buy": "Info tiket akan diumumkan di situs dan media sosial resmi HMA.",
+          "prices": [
+            [
+              "Tiket",
+              "Belum diumumkan"
+            ]
+          ],
+          "sale": [
+            [
+              "Penjualan tiket",
+              "Akan diumumkan"
+            ]
+          ],
+          "tips": [
+            "Pemenang dipilih dari data Hanteo Chart dan voting fans global di WhoFan, Mnet Plus, dan Coogoong."
+          ]
+        }
+      }
     }
   ]
 }

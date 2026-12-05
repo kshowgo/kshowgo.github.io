@@ -104,3 +104,8 @@ td.num{white-space:normal;text-align:right;min-width:40%}
 .trip{display:block;border:2px solid var(--ink);border-radius:14px;padding:14px 16px;color:var(--ink);text-decoration:none}
 .trip b{display:block;margin-bottom:4px}.trip span{font-size:15px;color:var(--soft)}
 .trip:hover{background:var(--chip)}.trip:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.langbar{display:flex;flex-wrap:wrap;gap:4px 14px;align-items:center;padding:6px max(5vw,16px);background:var(--ink);color:var(--bg);font-size:14px;border-top:1px solid rgba(255,255,255,.15)}
+.langbar span{opacity:.7}
+.langbar a{color:var(--bg);text-decoration:none;padding:8px 0}
+.langbar a[aria-current]{font-weight:700;text-decoration:underline;text-underline-offset:4px}
+.langbar a:focus-visible{outline:2px solid var(--bg);outline-offset:2px}
