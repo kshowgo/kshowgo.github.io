@@ -9,7 +9,7 @@ Fixed interface text lives in _tools/i18n.json. The booking guide is _tools/guid
 and _tools/guide_body.<lang>.html for other languages.
 Only the Python standard library is used.
 """
-import json, os, html, datetime, shutil
+import json, os, re, html, datetime, shutil
 from urllib.parse import quote, urlparse
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -161,7 +161,15 @@ def ics(s):
 
 # ---------- page shell ----------
 
-def page(lang, title, desc, path, body, extra_head=""):
+OG_IMAGE = SITE["url"].rstrip("/") + "/og.png"  # 1200x630 share image, also used as the Event image
+
+
+def ld_tag(data):
+    """JSON-LD <script> block (structured data that Google and AI search read)."""
+    return '<script type="application/ld+json">' + json.dumps(data, ensure_ascii=False).replace("</", "<\\/") + "</script>\n"
+
+
+def page(lang, title, desc, path, body, extra_head="", noindex=False):
     """path is relative to the language root, e.g. '' or 'shows/x.html'."""
     L = I18N[lang]
     p = pre(lang)
@@ -179,7 +187,7 @@ def page(lang, title, desc, path, body, extra_head=""):
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{E(title)}</title>
 <meta name="description" content="{E(desc)}">
-<link rel="canonical" href="{E(canon)}">
+{'<meta name="robots" content="noindex">' + chr(10) if noindex else ''}<link rel="canonical" href="{E(canon)}">
 {alts}<meta name="google-site-verification" content="{E(SITE.get('google_verification', ''))}">
 {TP_SCRIPT}
 <meta property="og:title" content="{E(title)}">
@@ -187,6 +195,11 @@ def page(lang, title, desc, path, body, extra_head=""):
 <meta property="og:type" content="website">
 <meta property="og:locale" content="{E(L['og_locale'])}">
 <meta property="og:url" content="{E(canon)}">
+<meta property="og:site_name" content="KShowGo">
+<meta property="og:image" content="{E(OG_IMAGE)}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@400;600;700&display=swap">
 <link rel="stylesheet" href="/style.css">
@@ -329,7 +342,49 @@ def build_index(lang):
     <a class="btn" href="{p}how-to-book.html">{E(L['cta_btn'])}</a>
   </section>
 </main>"""
-    return page(lang, L["home_title"], L["home_desc"], "", body)
+    ld = {"@context": "https://schema.org", "@graph": [
+        {"@type": "WebSite", "@id": BASE + "/#website", "name": "KShowGo", "url": BASE + p, "inLanguage": L["html_lang"],
+         "description": L["home_desc"]},
+        {"@type": "ItemList", "name": L["home_h1"], "itemListElement": [
+            {"@type": "ListItem", "position": i + 1, "url": BASE + p + f"shows/{s['slug']}.html", "name": s["title"]}
+            for i, s in enumerate(SHOWS)]}]}
+    return page(lang, L["home_title"], L["home_desc"], "", body, extra_head=ld_tag(ld))
+
+
+def won(v):
+    """'₩143,000' -> 143000, or None when the value is not a plain won price."""
+    m = re.fullmatch(r"₩\s*([\d,]+)", v.strip())
+    return int(m.group(1).replace(",", "")) if m else None
+
+
+def event_ld(s, lang):
+    """One schema.org Event per show date, as Google asks for multi-day runs."""
+    L, v = I18N[lang], VENUES[s["venue"]]
+    url = BASE + pre(lang) + f"shows/{s['slug']}.html"
+    place = {"@type": "Place", "name": v["name"],
+             "address": {"@type": "PostalAddress", "streetAddress": re.sub(r"\s*\(.*?\)", "", v["addr"]), "addressCountry": "KR"}}
+    offer = None
+    nums = [n for n in (won(b) for _, b in s["prices"]) if n is not None]
+    if nums:
+        offer = {"@type": "AggregateOffer" if len(set(nums)) > 1 else "Offer", "priceCurrency": "KRW",
+                 "url": s["links"][0][1] if s["links"] else url}
+        if len(set(nums)) > 1:
+            offer.update(lowPrice=min(nums), highPrice=max(nums), offerCount=len(nums))
+        else:
+            offer["price"] = nums[0]
+    events = []
+    for i, (day, t) in enumerate(s["times"]):
+        ev = {"@type": "Event", "name": s["title"], "url": url, "image": [OG_IMAGE], "inLanguage": L["html_lang"],
+              "startDate": day + (f"T{t}:00+09:00" if t else ""),
+              "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+              "eventStatus": "https://schema.org/EventScheduled",
+              "location": place, "description": tx(s, lang, "lineup")}
+        if s["type"] in ("Concert", "Fan meeting"):
+            ev["performer"] = {"@type": "PerformingGroup", "name": s["who"]}
+        if offer:
+            ev["offers"] = offer
+        events.append(ev)
+    return {"@context": "https://schema.org", "@graph": events}
 
 
 def build_show(s, lang):
@@ -342,16 +397,7 @@ def build_show(s, lang):
     cal = "".join(f'<a class="btn ghost" href="{E(gcal(ev, s, lang))}" rel="noopener">{E(L["cal_sale"] if ev[0] == "sale" else nice(ev[0], lang))} · Google Calendar</a>' for ev in cal_events(s))
     others = [o for o in SHOWS if o["slug"] != s["slug"]][:3]
     fb = f"{p}feedback.html#{E(s['slug'])}"
-    ld = {
-        "@context": "https://schema.org", "@type": "Event", "name": s["title"], "inLanguage": L["html_lang"],
-        "startDate": s["times"][0][0] + (("T" + s["times"][0][1] + ":00+09:00") if s["times"][0][1] else ""),
-        "endDate": s["times"][-1][0],
-        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-        "eventStatus": "https://schema.org/EventScheduled",
-        "location": {"@type": "Place", "name": v["name"], "address": v["addr"]},
-        "description": tx(s, lang, "lineup"),
-    }
-    head = '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False).replace("</", "<\\/") + "</script>\n"
+    head = ld_tag(event_ld(s, lang))
     body = f"""<header class="hero band small">
   <div class="wrap">
     <p class="crumb"><a href="{p}">{E(L['all_concerts'])}</a></p>
@@ -395,7 +441,11 @@ def build_guide(lang):
     L = I18N[lang]
     name = "guide_body.html" if lang == LANGS[0] else f"guide_body.{lang}.html"
     body = open(os.path.join(ROOT, "_tools", name), encoding="utf-8").read()
-    return page(lang, L["guide_title"], L["guide_desc"], "how-to-book.html", body)
+    faq = re.findall(r"<details><summary>(.*?)</summary><p>(.*?)</p></details>", body, re.S)
+    strip = lambda h: html.unescape(re.sub(r"<[^>]+>", "", h)).strip()
+    head = ld_tag({"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": L["html_lang"], "mainEntity": [
+        {"@type": "Question", "name": strip(q), "acceptedAnswer": {"@type": "Answer", "text": strip(a)}} for q, a in faq]}) if faq else ""
+    return page(lang, L["guide_title"], L["guide_desc"], "how-to-book.html", body, extra_head=head)
 
 
 def build_feedback(lang):
@@ -414,13 +464,29 @@ def build_feedback(lang):
   <p id="about" class="alert" hidden></p>
   {box}
 </main>'''
-    return page(lang, L["fb_title"], L["fb_desc"], "feedback.html", body)
+    return page(lang, L["fb_title"], L["fb_desc"], "feedback.html", body, noindex=True)
 
 
 def build_404(lang):
     L = I18N[lang]
     body = f'<main class="band wrap"><h1>{E(L["nf_h1"])}</h1><p class="lead">{E(L["nf_p"])}</p><a class="btn" href="{pre(lang)}">{E(L["nf_btn"])}</a></main>'
-    return page(lang, L["nf_title"], L["nf_title"], "404.html", body)
+    return page(lang, L["nf_title"], L["nf_title"], "404.html", body, noindex=True)
+
+
+def llms_txt():
+    """Plain-text summary for AI assistants (llmstxt.org). English, rebuilt with every build."""
+    out = [f"# KShowGo", "",
+           "> Independent English guide for foreign fans to K-pop concerts, fan meetings and year-end shows in Korea: "
+           "dates, venue, the exact ticket site, prices in won, ticket sale dates and booking tips. "
+           f"Facts are checked against official ticket pages and news, and every show page lists its sources. Last updated {TODAY.isoformat()} (KST).",
+           "", "Also in Vietnamese (/vi/) and Indonesian (/id/).", "",
+           "## Guide", "", f"- [How to buy K-pop concert tickets in Korea as a foreigner]({BASE}/how-to-book.html): ticket sites, step by step, FAQ", "",
+           "## Upcoming shows", ""]
+    for s in SHOWS:
+        v = VENUES[s["venue"]]
+        price = "; ".join(f"{a} {b}" for a, b in s["prices"])
+        out.append(f"- [{s['title']}]({BASE}/shows/{s['slug']}.html): {span(s, LANGS[0])}, {v['name']} ({v['addr']}). {s['type']}. Prices: {price}. Facts checked {s['checked']}.")
+    return "\n".join(out) + "\n"
 
 
 def write(rel, text):
@@ -451,13 +517,18 @@ def main():
         write(f"shows/{s['slug']}.ics", ics(s))
     # sitemap with hreflang alternates
     paths = ["", "how-to-book.html"] + [f"shows/{s['slug']}.html" for s in SHOWS]
+    # lastmod = the day the facts on that page were last checked, so Google can trust it
+    # (a date that changes every day for every page gets ignored).
+    newest = max([s["checked"] for s in SHOWS], default=SITE["updated"])
+    mod = {"": newest, "how-to-book.html": newest} | {f"shows/{s['slug']}.html": s["checked"] for s in SHOWS}
     entries = ""
     for path in paths:
         alts = "".join(f'<xhtml:link rel="alternate" hreflang="{E(I18N[l]["html_lang"])}" href="{E(BASE + pre(l) + path)}"/>' for l in LANGS)
         for l in LANGS:
-            entries += f"<url><loc>{E(BASE + pre(l) + path)}</loc><lastmod>{E(SITE['updated'])}</lastmod>{alts}</url>\n"
+            entries += f"<url><loc>{E(BASE + pre(l) + path)}</loc><lastmod>{E(mod[path])}</lastmod>{alts}</url>\n"
     write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n' + entries + "</urlset>\n")
     write("robots.txt", f"User-agent: *\nAllow: /\nSitemap: {BASE}/sitemap.xml\n")
+    write("llms.txt", llms_txt())
     gone = len(ALL_SHOWS) - len(SHOWS)
     print(f"Built {len(paths) * len(LANGS)} pages in {len(LANGS)} languages ({len(SHOWS)} upcoming shows, {gone} ended shows skipped). Date: {TODAY} KST")
 

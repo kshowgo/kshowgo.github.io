@@ -16,6 +16,7 @@ The owner is a beginner. Claude does all edits and pushes straight to `main`. No
 - Affiliate links live in `site.affiliates` (Travelpayouts short links, made by the owner in the Travelpayouts dashboard). A venue can name its nearby hotel key in `hotel`. Empty links are hidden. Never change or invent affiliate links.
 - `_tools/update-log.md`: one short entry per daily run, newest at the top.
 - `_tools/` is not published (Jekyll skips folders that start with `_`).
+- SEO, all made by `build.py`: every page has `og.png` (1200x630 share image) as og:image; show pages carry Event structured data (one Event per date, with prices as offers); the home page has WebSite + ItemList; the guide has FAQPage (taken from its `<details>` blocks); `feedback.html` and `404.html` are `noindex`; sitemap `lastmod` is each show's `checked` date (so only bump `checked` when you really re-checked); `llms.txt` is a plain summary for AI assistants.
 
 ## Show entry format (`shows.json` → `shows[]`)
 
