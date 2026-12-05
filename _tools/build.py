@@ -60,6 +60,7 @@ def page(title, desc, path, body, depth=0, extra_head=""):
 <title>{E(title)}</title>
 <meta name="description" content="{E(desc)}">
 <link rel="canonical" href="{E(canon)}">
+<meta name="google-site-verification" content="{E(SITE.get('google_verification', ''))}">
 <meta property="og:title" content="{E(title)}">
 <meta property="og:description" content="{E(desc)}">
 <meta property="og:type" content="website">
