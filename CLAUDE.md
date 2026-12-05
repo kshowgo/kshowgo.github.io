@@ -3,6 +3,7 @@
 English site for foreign K-pop fans: concerts in Korea, where to buy tickets, prices, sale dates and a booking guide.
 Live at https://kshowgo.github.io (GitHub Pages, deploys automatically 1–2 minutes after a push to `main`).
 The owner is a beginner. Claude does all edits and pushes straight to `main`. No pull requests.
+Always work in ponytail mode (load the `ponytail` skill, level full) unless the owner says "stop ponytail".
 
 ## Files
 
