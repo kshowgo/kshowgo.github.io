@@ -124,7 +124,7 @@ def page(title, desc, path, body, depth=0, extra_head=""):
 <footer class="band">
   <div class="wrap">
     <p>KShowGo is an independent fan guide. It is not linked to any artist, agency, broadcaster or ticket site. Details can change at any time, so always check the official notice before you book or travel.</p>
-    <p>Last checked: {E(nice(SITE['updated']))} · <a href="https://github.com/kshowgo/kshowgo.github.io/issues/new?title=Mistake%20on%20KShowGo" rel="noopener">Report a mistake</a></p>
+    <p>Last checked: {E(nice(SITE['updated']))} · <a href="{up}feedback.html">Feedback or report a mistake</a></p>
   </div>
 </footer>
 <script>
@@ -214,7 +214,7 @@ def build_index():
 </header>
 <main>
   <section class="wrap" aria-label="Concert list">
-    <div class="list">{''.join(ticket(s) for s in shows)}<div class="empty" id="none" hidden>No shows match. Try another name, or <a href="https://github.com/kshowgo/kshowgo.github.io/issues/new?title=Please%20add%20a%20show" rel="noopener">tell us which show to add</a>.</div></div>
+    <div class="list">{''.join(ticket(s) for s in shows)}<div class="empty" id="none" hidden>No shows match. Try another name, or <a href="feedback.html">tell us which show to add</a>.</div></div>
     <p class="note">Tap a show for times, prices, the ticket link and tips for foreign fans.</p>
   </section>
   {alert_html}
@@ -278,7 +278,7 @@ def build_show(s):
   </section>
   <section class="check"><h2>Is this info right?</h2>
     <p>Last checked on {E(nice(s['checked']))}. Sources: {' · '.join(f'<a href="{E(u)}" rel="noopener nofollow">{E(host(u))}</a>' for u in s['sources'])}</p>
-    <p>Found a mistake or a broken link? <a href="https://github.com/kshowgo/kshowgo.github.io/issues/new?title={E(quote('Mistake: ' + s['who']))}&amp;body={E(quote('Page: ' + BASE + '/shows/' + s['slug'] + '.html' + chr(10) + 'What is wrong: '))}" rel="noopener">Tell us here</a> and we will fix it, usually within a day.</p>
+    <p>Found a mistake or a broken link? <a href="../feedback.html#{E(s['slug'])}">Tell us here</a> (no account needed) and we will fix it, usually within a day.</p>
   </section>
   <section><h2>More shows</h2><div class="list mini">{''.join(ticket(o, '../') for o in others)}</div></section>
 </main>"""
@@ -292,6 +292,29 @@ def build_guide():
     return page("How to Buy K-pop Concert Tickets in Korea as a Foreigner (2026 Guide) | KShowGo",
                 "Step-by-step guide for foreign fans: NOL World, Melon Ticket Global, YES24 and Ticketlink, fan club presales, overseas card payment and ID checks.",
                 "how-to-book.html", body)
+
+
+def build_feedback():
+    form = SITE.get("feedback_form", "")
+    if form:
+        embed = form + ("&" if "?" in form else "?") + "embedded=true"
+        box = f'''<iframe class="form" src="{E(embed)}" title="Feedback form" loading="lazy">Loading…</iframe>
+  <p class="note">Form not showing? <a href="{E(form)}" rel="noopener">Open it in a new page</a>.</p>'''
+    else:
+        box = '<p><a class="btn" href="https://github.com/kshowgo/kshowgo.github.io/issues/new?title=Feedback" rel="noopener">Send feedback</a></p>'
+    body = f'''<header class="hero band small"><div class="wrap">
+    <h1>Feedback and mistakes</h1>
+    <p class="lead">Wrong date, price or ticket link? A show we missed? An idea to make the site better? Tell us. No account or email needed. We read every message and fix mistakes, usually within a day.</p>
+  </div></header>
+<main class="band wrap">
+  <p id="about" class="alert" hidden></p>
+  {box}
+</main>
+<script>
+{{ const h = decodeURIComponent(location.hash.slice(1)); const el = document.getElementById("about");
+  if (h) {{ el.textContent = "You came from the page for: " + h.replace(/-/g, " ") + ". Please mention it in the form."; el.hidden = false; }} }}
+</script>'''
+    return page("Feedback and Report a Mistake | KShowGo", "Tell KShowGo about a wrong date, price or broken ticket link, or suggest a show to add.", "feedback.html", body)
 
 
 def build_404():
@@ -315,6 +338,7 @@ def main():
     write("index.html", build_index())
     write("how-to-book.html", build_guide())
     write("404.html", build_404())
+    write("feedback.html", build_feedback())
     urls = [BASE + "/", BASE + "/how-to-book.html"]
     for s in SHOWS:
         write(f"shows/{s['slug']}.html", build_show(s))
