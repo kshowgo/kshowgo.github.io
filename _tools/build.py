@@ -33,6 +33,15 @@ def host(u):
     return urlparse(u).netloc.removeprefix("www.")
 
 
+# Travelpayouts site script (ownership check + Drive). Official loader from the Travelpayouts dashboard.
+TP_SCRIPT = ""
+if SITE.get("travelpayouts_id"):
+    _tp = E(SITE["travelpayouts_id"])
+    TP_SCRIPT = ('<script nowprocket data-noptimize="1" data-cfasync="false" data-wpfc-render="false" seraph-accel-crit="1" data-no-defer="1" data-cmp-ab="2">\n'
+                 '  (function () {\n      var script = document.createElement("script");\n      script.async = 1;\n      script.setAttribute("data-cmp-ab","2");\n'
+                 f'      script.src = \'https://emrldtp.cc/NjEyMDU1.js?t={_tp}\';\n      document.head.appendChild(script);\n  }})();\n</script>')
+
+
 def utc_stamp(dt):
     return dt.astimezone(datetime.timezone.utc).strftime("%Y%m%dT%H%M%SZ")
 
@@ -105,6 +114,7 @@ def page(title, desc, path, body, depth=0, extra_head=""):
 <meta name="description" content="{E(desc)}">
 <link rel="canonical" href="{E(canon)}">
 <meta name="google-site-verification" content="{E(SITE.get('google_verification', ''))}">
+{TP_SCRIPT}
 <meta property="og:title" content="{E(title)}">
 <meta property="og:description" content="{E(desc)}">
 <meta property="og:type" content="website">
@@ -123,7 +133,7 @@ def page(title, desc, path, body, depth=0, extra_head=""):
 {body}
 <footer class="band">
   <div class="wrap">
-    <p>KShowGo is an independent fan guide. It is not linked to any artist, agency, broadcaster or ticket site. Details can change at any time, so always check the official notice before you book or travel.</p>
+    <p>KShowGo is an independent fan guide. It is not linked to any artist, agency, broadcaster or ticket site. Some links to travel sites may be affiliate links: if you book through them we may earn a small commission, at no extra cost to you. Details can change at any time, so always check the official notice before you book or travel.</p>
     <p>Last checked: {E(nice(SITE['updated']))} · <a href="{up}feedback.html">Feedback or report a mistake</a></p>
   </div>
 </footer>
