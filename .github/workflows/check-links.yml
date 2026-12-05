@@ -1,0 +1,32 @@
+name: Daily link check
+
+on:
+  schedule:
+    - cron: "5 22 * * *"   # 07:05 KST, before the daily update at 07:47 KST
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  links:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check ticket links and sources
+        id: check
+        run: |
+          set +e
+          python3 _tools/check_links.py > report.txt 2>&1
+          echo "code=$?" >> "$GITHUB_OUTPUT"
+          cat report.txt
+      - name: Open or update an issue when links are broken
+        if: steps.check.outputs.code != '0'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          title="Broken links found by daily check"
+          num=$(gh issue list --state open --search "$title in:title" --json number --jq '.[0].number')
+          body="$(printf 'Daily link check on %s found problems. The daily update will fix these.\n\n```\n%s\n```' "$(date -u +%F)" "$(cat report.txt)")"
+          if [ -n "$num" ]; then gh issue comment "$num" --body "$body"; else gh issue create --title "$title" --body "$body"; fi

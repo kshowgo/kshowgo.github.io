@@ -62,7 +62,7 @@
 <footer class="band">
   <div class="wrap">
     <p>KShowGo is an independent fan guide. It is not linked to any artist, agency, broadcaster or ticket site. Details can change at any time, so always check the official notice before you book or travel.</p>
-    <p>Last checked: Sun, Dec 6, 2026</p>
+    <p>Last checked: Sun, Dec 6, 2026 · <a href="https://github.com/kshowgo/kshowgo.github.io/issues/new?title=Mistake%20on%20KShowGo" rel="noopener">Report a mistake</a></p>
   </div>
 </footer>
 <script>
@@ -74,6 +74,13 @@
   }
   for (const el of document.querySelectorAll("[data-until]")) {
     if (new Date(el.dataset.until) < now) el.remove();
+  }
+  for (const el of document.querySelectorAll(".lt[data-at]")) {
+    const t = new Date(el.dataset.at);
+    try {
+      const f = t.toLocaleString(undefined, {weekday: "short", month: "short", day: "numeric", hour: "numeric", minute: "2-digit", timeZoneName: "short"});
+      el.textContent = "(that is " + f + " in your time zone)";
+    } catch (e) {}
   }
   const tabs = document.getElementById("tabs");
   if (tabs) tabs.addEventListener("click", e => {

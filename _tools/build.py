@@ -8,6 +8,7 @@ How to update the site:
 Only the Python standard library is used.
 """
 import json, os, html, datetime
+from urllib.parse import quote, urlparse
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = json.load(open(os.path.join(ROOT, "_tools", "shows.json"), encoding="utf-8"))
@@ -26,6 +27,10 @@ FULLMON = ["January", "February", "March", "April", "May", "June", "July", "Augu
 
 def d(s):
     return datetime.date.fromisoformat(s)
+
+
+def host(u):
+    return urlparse(u).netloc.removeprefix("www.")
 
 
 def nice(s):
@@ -74,7 +79,7 @@ def page(title, desc, path, body, depth=0, extra_head=""):
 <footer class="band">
   <div class="wrap">
     <p>KShowGo is an independent fan guide. It is not linked to any artist, agency, broadcaster or ticket site. Details can change at any time, so always check the official notice before you book or travel.</p>
-    <p>Last checked: {E(nice(SITE['updated']))}</p>
+    <p>Last checked: {E(nice(SITE['updated']))} · <a href="https://github.com/kshowgo/kshowgo.github.io/issues/new?title=Mistake%20on%20KShowGo" rel="noopener">Report a mistake</a></p>
   </div>
 </footer>
 <script>
@@ -86,6 +91,13 @@ def page(title, desc, path, body, depth=0, extra_head=""):
   }}
   for (const el of document.querySelectorAll("[data-until]")) {{
     if (new Date(el.dataset.until) < now) el.remove();
+  }}
+  for (const el of document.querySelectorAll(".lt[data-at]")) {{
+    const t = new Date(el.dataset.at);
+    try {{
+      const f = t.toLocaleString(undefined, {{weekday: "short", month: "short", day: "numeric", hour: "numeric", minute: "2-digit", timeZoneName: "short"}});
+      el.textContent = "(that is " + f + " in your time zone)";
+    }} catch (e) {{}}
   }}
   const tabs = document.getElementById("tabs");
   if (tabs) tabs.addEventListener("click", e => {{
@@ -106,7 +118,7 @@ def ticket(s, up=""):
     a = d(s["times"][0][0])
     alert = ""
     if s.get("alert"):
-        alert = f'<p class="alert" data-until="{E(s["alert"]["until"])}">Tickets: {E(s["alert"]["text"])}</p>'
+        alert = f'<p class="alert" data-until="{E(s["alert"]["until"])}">Tickets: {E(s["alert"]["text"])} <span class="lt" data-at="{E(s["alert"]["until"])}"></span></p>'
     return f"""<a class="ticket" href="{up}shows/{E(s['slug'])}.html" data-end="{E(s['times'][-1][0])}" data-m="{a.year}-{a.month}" data-t="{E(s['type'])}">
   <div class="main">
     <span class="tag">{E(s['type'])}</span>
@@ -133,7 +145,7 @@ def build_index():
     alert_html = ""
     if alerts:
         items = "".join(
-            f'<li data-until="{E(s["alert"]["until"])}"><a href="shows/{E(s["slug"])}.html"><b>{E(s["who"])}</b></a>: {E(s["alert"]["text"])}</li>'
+            f'<li data-until="{E(s["alert"]["until"])}"><a href="shows/{E(s["slug"])}.html"><b>{E(s["who"])}</b></a>: {E(s["alert"]["text"])} <span class="lt" data-at="{E(s["alert"]["until"])}"></span></li>'
             for s in alerts)
         alert_html = f'<section class="band wrap soon"><h2>Ticket sales opening soon</h2><ul>{items}</ul><p class="note">All times are Korea time (KST, UTC+9).</p></section>'
     body = f"""<header class="hero band" id="concerts">
@@ -168,7 +180,7 @@ def build_show(s):
     sale = "".join(f"<tr><td>{E(a)}</td><td class='num'>{E(b)}</td></tr>" for a, b in s["sale"])
     links = "".join(f'<a class="btn" href="{E(u)}" rel="noopener">{E(t)}</a>' for t, u in s["links"])
     tips = "".join(f"<li>{E(t)}</li>" for t in s["tips"])
-    alert = f'<p class="alert" data-until="{E(s["alert"]["until"])}">Tickets: {E(s["alert"]["text"])}</p>' if s.get("alert") and datetime.datetime.fromisoformat(s["alert"]["until"]) > datetime.datetime.now(KST) else ""
+    alert = f'<p class="alert" data-until="{E(s["alert"]["until"])}">Tickets: {E(s["alert"]["text"])} <span class="lt" data-at="{E(s["alert"]["until"])}"></span></p>' if s.get("alert") and datetime.datetime.fromisoformat(s["alert"]["until"]) > datetime.datetime.now(KST) else ""
     others = [o for o in sorted(SHOWS, key=lambda o: o["times"][0][0]) if o["slug"] != s["slug"]][:3]
     ld = {
         "@context": "https://schema.org", "@type": "Event", "name": s["title"],
@@ -202,6 +214,10 @@ def build_show(s):
     <p><b>{E(v['name'])}</b></p>
     <p>Show this to a taxi driver: <span class="big-ko">{E(v['addr_ko'])}</span></p>
     <p>{E(v['subway'])}</p>
+  </section>
+  <section class="check"><h2>Is this info right?</h2>
+    <p>Last checked on {E(nice(s['checked']))}. Sources: {' · '.join(f'<a href="{E(u)}" rel="noopener nofollow">{E(host(u))}</a>' for u in s['sources'])}</p>
+    <p>Found a mistake or a broken link? <a href="https://github.com/kshowgo/kshowgo.github.io/issues/new?title={E(quote('Mistake: ' + s['who']))}&amp;body={E(quote('Page: ' + BASE + '/shows/' + s['slug'] + '.html' + chr(10) + 'What is wrong: '))}" rel="noopener">Tell us here</a> and we will fix it, usually within a day.</p>
   </section>
   <section><h2>More shows</h2><div class="list mini">{''.join(ticket(o, '../') for o in others)}</div></section>
 </main>"""

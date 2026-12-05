@@ -81,3 +81,7 @@ footer p{margin:0 0 8px;max-width:70ch}
 .stub::before,.stub::after{display:none}
 .go{margin:0 0 0 auto}
 .main{padding:16px 18px}.who{font-size:20px}}
+.lt{font-weight:400;color:var(--soft)}
+.check{border-top:1px solid var(--line);margin-top:34px}
+.check p{max-width:70ch;overflow-wrap:anywhere}
+footer a{color:inherit}

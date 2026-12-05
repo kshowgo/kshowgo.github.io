@@ -45,6 +45,10 @@
     <p>Show this to a taxi driver: <span class="big-ko">경기 고양시 일산서구 킨텍스</span></p>
     <p>GTX-A to KINTEX Station is the fastest way from Seoul Station. Allow extra time for the crowd.</p>
   </section>
+  <section class="check"><h2>Is this info right?</h2>
+    <p>Last checked on Sat, Dec 5, 2026. Sources: <a href="https://www.xportsnews.com/article/2224528" rel="noopener nofollow">xportsnews.com</a></p>
+    <p>Found a mistake or a broken link? <a href="https://github.com/kshowgo/kshowgo.github.io/issues/new?title=Mistake%3A%20Hanteo%20Music%20Awards%202026&amp;body=Page%3A%20https%3A//kshowgo.github.io/shows/hanteo-music-awards-2026.html%0AWhat%20is%20wrong%3A%20" rel="noopener">Tell us here</a> and we will fix it, usually within a day.</p>
+  </section>
   <section><h2>More shows</h2><div class="list mini"><a class="ticket" href="../shows/kbs-song-festival-2026.html" data-end="2026-12-18" data-m="2026-12" data-t="Year-end show">
   <div class="main">
     <span class="tag">Year-end show</span>
@@ -77,7 +81,7 @@
 <footer class="band">
   <div class="wrap">
     <p>KShowGo is an independent fan guide. It is not linked to any artist, agency, broadcaster or ticket site. Details can change at any time, so always check the official notice before you book or travel.</p>
-    <p>Last checked: Sun, Dec 6, 2026</p>
+    <p>Last checked: Sun, Dec 6, 2026 · <a href="https://github.com/kshowgo/kshowgo.github.io/issues/new?title=Mistake%20on%20KShowGo" rel="noopener">Report a mistake</a></p>
   </div>
 </footer>
 <script>
@@ -89,6 +93,13 @@
   }
   for (const el of document.querySelectorAll("[data-until]")) {
     if (new Date(el.dataset.until) < now) el.remove();
+  }
+  for (const el of document.querySelectorAll(".lt[data-at]")) {
+    const t = new Date(el.dataset.at);
+    try {
+      const f = t.toLocaleString(undefined, {weekday: "short", month: "short", day: "numeric", hour: "numeric", minute: "2-digit", timeZoneName: "short"});
+      el.textContent = "(that is " + f + " in your time zone)";
+    } catch (e) {}
   }
   const tabs = document.getElementById("tabs");
   if (tabs) tabs.addEventListener("click", e => {
