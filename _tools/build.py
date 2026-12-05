@@ -49,6 +49,12 @@ if SITE.get("travelpayouts_id"):
                  f'      script.src = \'https://emrldtp.cc/NjEyMDU1.js?t={_tp}\';\n      document.head.appendChild(script);\n  }})();\n</script>')
 
 
+# GoatCounter visitor stats (no cookies). Dashboard: https://<code>.goatcounter.com
+GC_SCRIPT = ""
+if SITE.get("goatcounter"):
+    GC_SCRIPT = f'<script data-goatcounter="https://{E(SITE["goatcounter"])}.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>'
+
+
 # ---------- text helpers ----------
 
 def tx(s, lang, field):
@@ -190,6 +196,7 @@ def page(lang, title, desc, path, body, extra_head="", noindex=False):
 {'<meta name="robots" content="noindex">' + chr(10) if noindex else ''}<link rel="canonical" href="{E(canon)}">
 {alts}<meta name="google-site-verification" content="{E(SITE.get('google_verification', ''))}">
 {TP_SCRIPT}
+{GC_SCRIPT}
 <meta property="og:title" content="{E(title)}">
 <meta property="og:description" content="{E(desc)}">
 <meta property="og:type" content="website">
@@ -296,7 +303,7 @@ def trip_box(s, lang):
     for k, key in items:
         if k and A.get(k):
             t, dsc = L[key]
-            rows += f'<a class="trip" href="{E(A[k])}" rel="sponsored noopener"><b>{E(t.replace("{venue}", v["name"]))}</b><span>{E(dsc)}</span></a>'
+            rows += f'<a class="trip" href="{E(A[k])}" rel="sponsored noopener" data-goatcounter-click="aff-{E(k)}" data-goatcounter-title="{E(k)} ({lang}) {E(s['slug'])}"><b>{E(t.replace("{venue}", v["name"]))}</b><span>{E(dsc)}</span></a>'
     if not rows:
         return ""
     return f'<section class="tripbox"><h2>{E(L["trip_h"])}</h2><div class="trips">{rows}</div>\n    <p class="note">{E(L["trip_note"])}</p></section>'
@@ -392,7 +399,7 @@ def build_show(s, lang):
     times = "".join(f"<tr><td>{E(nice(day, lang))}</td><td class='num'>{E(t + ' KST') if t else E(L['time_tba'])}</td></tr>" for day, t in s["times"])
     prices = "".join(f"<tr><td>{E(a)}</td><td class='num'>{E(b)}</td></tr>" for a, b in tx(s, lang, "prices"))
     sale = "".join(f"<tr><td>{E(a)}</td><td class='num'>{E(b)}</td></tr>" for a, b in tx(s, lang, "sale"))
-    links = "".join(f'<a class="btn{" ghost" if i else ""}" href="{E(u)}" rel="noopener">{E(t)}</a>' for i, (t, u) in enumerate(link_labels(s, lang)))
+    links = "".join(f'<a class="btn{" ghost" if i else ""}" href="{E(u)}" rel="noopener" data-goatcounter-click="ticket-{E(s["slug"])}">{E(t)}</a>' for i, (t, u) in enumerate(link_labels(s, lang)))
     tips = "".join(f"<li>{E(t)}</li>" for t in tx(s, lang, "tips"))
     cal = "".join(f'<a class="btn ghost" href="{E(gcal(ev, s, lang))}" rel="noopener">{E(L["cal_sale"] if ev[0] == "sale" else nice(ev[0], lang))} · Google Calendar</a>' for ev in cal_events(s))
     others = [o for o in SHOWS if o["slug"] != s["slug"]][:3]
