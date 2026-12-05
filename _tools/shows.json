@@ -1,0 +1,588 @@
+{
+  "site": {
+    "name": "KShowGo",
+    "url": "https://kshowgo.github.io",
+    "updated": "2026-12-05"
+  },
+  "venues": {
+    "kspo": {
+      "name": "KSPO DOME",
+      "ko": "KSPO돔 (올림픽체조경기장)",
+      "addr": "424 Olympic-ro, Songpa-gu, Seoul",
+      "addr_ko": "서울 송파구 올림픽로 424 올림픽공원",
+      "subway": "Olympic Park Station (Line 5 / Line 9), exit 3, then about a 10-minute walk through the park."
+    },
+    "olympichall": {
+      "name": "Olympic Hall",
+      "ko": "올림픽홀",
+      "addr": "424 Olympic-ro, Songpa-gu, Seoul (inside Olympic Park)",
+      "addr_ko": "서울 송파구 올림픽로 424 올림픽공원 올림픽홀",
+      "subway": "Olympic Park Station (Line 5 / Line 9), exit 3, then a short walk."
+    },
+    "yes24": {
+      "name": "YES24 LIVE HALL",
+      "ko": "YES24 라이브홀",
+      "addr": "Gwangjang-dong, Gwangjin-gu, Seoul",
+      "addr_ko": "서울 광진구 광장동 YES24 라이브홀",
+      "subway": "Gwangnaru Station (Line 5), then about a 10-minute walk."
+    },
+    "kintex": {
+      "name": "KINTEX",
+      "ko": "킨텍스",
+      "addr": "Ilsanseo-gu, Goyang, Gyeonggi-do (about 1 hour from central Seoul)",
+      "addr_ko": "경기 고양시 일산서구 킨텍스",
+      "subway": "GTX-A to KINTEX Station is the fastest way from Seoul Station. Allow extra time for the crowd."
+    },
+    "kbsarena": {
+      "name": "KBS Arena",
+      "ko": "KBS아레나",
+      "addr": "376 Gonghang-daero, Gangseo-gu, Seoul",
+      "addr_ko": "서울 강서구 공항대로 376 KBS아레나",
+      "subway": "Not the KBS building in Yeouido. Search 'KBS아레나' in Naver Map or KakaoMap for the best route."
+    }
+  },
+  "shows": [
+    {
+      "slug": "kbs-song-festival-2026",
+      "who": "2026 KBS Song Festival",
+      "title": "2026 KBS Song Festival (KBS 가요대축제)",
+      "type": "Year-end show",
+      "venue": "kbsarena",
+      "times": [
+        [
+          "2026-12-18",
+          "19:00"
+        ]
+      ],
+      "lineup": "Kim Jae-joong, CL, MAMAMOO, Soyeon, TXT, NMIXX, A2O MAY and more announced so far.",
+      "prices": [
+        [
+          "Audience seat",
+          "Free (lottery)"
+        ]
+      ],
+      "buy": "Free audience lottery on the KBS website. Applications closed on Dec 5, 2026 at 23:59 KST. Winners are told on Dec 8.",
+      "links": [],
+      "sale": [
+        [
+          "Audience lottery",
+          "Dec 1 – Dec 5, 2026"
+        ],
+        [
+          "Winners announced",
+          "Dec 8, 2026"
+        ]
+      ],
+      "tips": [
+        "You need a KBS member account to apply, and you must be 15 or older on the show day.",
+        "Bring the winning text message and your original ID. Photos or copies are not accepted.",
+        "Entry is only from 17:30 to 18:30. If you arrive late, your seat is cancelled.",
+        "Can't go? It airs live on KBS2 at 19:00 KST."
+      ]
+    },
+    {
+      "slug": "jaurim-midnight-express-seoul",
+      "who": "Jaurim",
+      "title": "Jaurim Concert [MIDNIGHT EXPRESS 2026-2027] – Seoul",
+      "type": "Concert",
+      "venue": "olympichall",
+      "times": [
+        [
+          "2026-12-18",
+          "20:00"
+        ],
+        [
+          "2026-12-19",
+          "18:00"
+        ],
+        [
+          "2026-12-20",
+          "17:00"
+        ]
+      ],
+      "lineup": "Korea's legendary rock band, three nights in Seoul. Runs about 120 minutes, ages 8+.",
+      "prices": [
+        [
+          "Standing",
+          "₩143,000"
+        ],
+        [
+          "SR seat",
+          "₩154,000"
+        ],
+        [
+          "R seat",
+          "₩143,000"
+        ]
+      ],
+      "buy": "Sold only on NOL Ticket. Foreign fans can use the English site, NOL World.",
+      "links": [
+        [
+          "NOL Ticket page",
+          "https://nol.yanolja.com/ticket/products/26015207"
+        ],
+        [
+          "NOL World (English)",
+          "https://world.nol.com"
+        ]
+      ],
+      "sale": [
+        [
+          "Online sales close",
+          "11:00 KST on each show day"
+        ]
+      ],
+      "tips": [
+        "Cancelling within 7 days of booking gets a full refund minus the booking fee. After that, fees rise as the show gets closer."
+      ]
+    },
+    {
+      "slug": "sbs-gayo-daejeon-2026",
+      "who": "2026 SBS Gayo Daejeon",
+      "title": "2026 SBS Gayo Daejeon (SBS 가요대전)",
+      "type": "Year-end show",
+      "venue": "kintex",
+      "times": [
+        [
+          "2026-12-24",
+          "16:30"
+        ],
+        [
+          "2026-12-25",
+          "17:30"
+        ]
+      ],
+      "lineup": "44 acts over two days. Day 1 includes BoA, Yunho, NCT 127, TXT, ENHYPEN and IVE. Day 2 includes SHINee, Stray Kids, ATEEZ and TREASURE.",
+      "prices": [
+        [
+          "Floor seat + shuttle (overseas package)",
+          "₩479,000"
+        ],
+        [
+          "General seat + shuttle (overseas package)",
+          "₩379,000"
+        ],
+        [
+          "Korean audience seat",
+          "Free (lottery, closed)"
+        ]
+      ],
+      "buy": "Overseas fans can buy paid packages on NOL World. The free Korean audience lottery on the SBS app closed on Dec 2.",
+      "links": [
+        [
+          "NOL World (English)",
+          "https://world.nol.com"
+        ]
+      ],
+      "sale": [
+        [
+          "Overseas package sales",
+          "Opened Nov 11, 2026"
+        ],
+        [
+          "Korean lottery winners",
+          "Dec 8, 2026"
+        ]
+      ],
+      "tips": [
+        "Package times shown are when the audience session starts. The TV broadcast runs about 16:50–23:00 KST.",
+        "Packages include a shuttle, which helps a lot because KINTEX is outside Seoul.",
+        "Don't buy 'resale' audience tickets. Lottery seats can't be transferred."
+      ]
+    },
+    {
+      "slug": "jy-park-wet-concert-2026",
+      "who": "J.Y. Park",
+      "title": "2026 J.Y. PARK CONCERT 〈WET〉",
+      "type": "Concert",
+      "venue": "olympichall",
+      "times": [
+        [
+          "2026-12-24",
+          ""
+        ],
+        [
+          "2026-12-25",
+          ""
+        ],
+        [
+          "2026-12-26",
+          ""
+        ]
+      ],
+      "lineup": "JYP Entertainment's founder on stage for a Christmas run. Ages 7+.",
+      "prices": [
+        [
+          "SR seat",
+          "₩165,000"
+        ],
+        [
+          "R seat",
+          "₩143,000"
+        ],
+        [
+          "S seat",
+          "₩121,000"
+        ]
+      ],
+      "buy": "On sale on NOL World, the English version of NOL Ticket.",
+      "links": [
+        [
+          "NOL World page (English)",
+          "https://world.nol.com/en/ticket/products/26014222"
+        ],
+        [
+          "NOL Ticket page (Korean)",
+          "https://nol.yanolja.com/ticket/products/26014222"
+        ]
+      ],
+      "sale": [
+        [
+          "Sales",
+          "On sale now"
+        ]
+      ],
+      "tips": [
+        "Verify your identity with your passport before booking on NOL World.",
+        "Each person must book on their own NOL World account. Entry is only allowed if the booking name matches the ID.",
+        "Only one queue per account. Opening a second browser closes the first."
+      ]
+    },
+    {
+      "slug": "sung-si-kyung-year-end-concert-2026",
+      "who": "Sung Si-kyung",
+      "title": "2026 Sung Si-kyung Year-End Concert",
+      "type": "Concert",
+      "venue": "kspo",
+      "times": [
+        [
+          "2026-12-31",
+          "21:00"
+        ],
+        [
+          "2027-01-01",
+          "19:00"
+        ],
+        [
+          "2027-01-02",
+          "18:00"
+        ],
+        [
+          "2027-01-03",
+          "18:00"
+        ]
+      ],
+      "lineup": "The ballad king's famous year-end shows. The Dec 31 show counts down into the new year. Runs 120+ minutes.",
+      "prices": [
+        [
+          "VIP",
+          "₩165,000"
+        ],
+        [
+          "R seat",
+          "₩154,000"
+        ],
+        [
+          "S seat",
+          "₩143,000"
+        ],
+        [
+          "A seat",
+          "₩132,000"
+        ],
+        [
+          "Limited view",
+          "₩121,000"
+        ]
+      ],
+      "buy": "Sold on NOL Ticket. General sale opened Nov 12. Check NOL World for an English page.",
+      "links": [
+        [
+          "NOL Ticket page",
+          "https://nol.yanolja.com/ticket/products/26015783"
+        ],
+        [
+          "NOL World (English)",
+          "https://world.nol.com"
+        ]
+      ],
+      "sale": [
+        [
+          "Fan club presale",
+          "Nov 6, 2026"
+        ],
+        [
+          "General sale",
+          "Nov 12, 2026 20:00 KST"
+        ]
+      ],
+      "tips": [
+        "Up to 4 tickets per person per show.",
+        "Presale tickets are picked up at the venue, so bring your passport and come early."
+      ]
+    },
+    {
+      "slug": "simon-dominic-simon-says-concert",
+      "who": "Simon Dominic",
+      "title": "SIMON DOMINIC 1ST CONCERT 〈SIMON SAYS〉",
+      "type": "Concert",
+      "venue": "yes24",
+      "times": [
+        [
+          "2027-01-09",
+          "18:00"
+        ],
+        [
+          "2027-01-10",
+          "17:00"
+        ]
+      ],
+      "lineup": "The rapper's first-ever solo concert. Runs about 120 minutes, ages 7+.",
+      "prices": [
+        [
+          "Standing",
+          "₩121,000"
+        ],
+        [
+          "Reserved seat (2F)",
+          "₩132,000"
+        ]
+      ],
+      "buy": "Sold on NOL Ticket, with an English page on NOL World.",
+      "links": [
+        [
+          "NOL Ticket page",
+          "https://nol.yanolja.com/ticket/products/26015319"
+        ],
+        [
+          "NOL World (English)",
+          "https://world.nol.com"
+        ]
+      ],
+      "sale": [
+        [
+          "Sales",
+          "On sale now"
+        ],
+        [
+          "Online sales close",
+          "Day before each show"
+        ]
+      ],
+      "tips": [
+        "Up to 4 tickets per person per show.",
+        "Paper tickets are mailed Dec 21–22 to Korean addresses. If you have no address in Korea, choose on-site pickup."
+      ]
+    },
+    {
+      "slug": "taeyeon-fly-in-seoul",
+      "who": "TAEYEON",
+      "title": "TAEYEON CONCERT – F.L.Y. in Seoul",
+      "type": "Concert",
+      "venue": "kspo",
+      "times": [
+        [
+          "2027-01-15",
+          "19:00"
+        ],
+        [
+          "2027-01-16",
+          "17:00"
+        ],
+        [
+          "2027-01-17",
+          "17:00"
+        ]
+      ],
+      "lineup": "Girls' Generation's main vocalist opens her new Asia tour in Seoul.",
+      "prices": [
+        [
+          "All seats (incl. limited view)",
+          "₩165,000"
+        ]
+      ],
+      "buy": "Sold on Melon Ticket. Foreign fans use Melon Ticket Global.",
+      "links": [
+        [
+          "Melon Ticket Global (English)",
+          "https://tkglobal.melon.com/performance/index.htm?langCd=EN&prodId=214353"
+        ],
+        [
+          "Melon Ticket (Korean)",
+          "https://ticket.melon.com/performance/index.htm?prodId=214353"
+        ]
+      ],
+      "sale": [
+        [
+          "Global fan club presale",
+          "Dec 2, 2026 20:00 KST"
+        ],
+        [
+          "General sale",
+          "Dec 3, 2026 20:00 KST"
+        ]
+      ],
+      "tips": [
+        "General sale has opened. Check the page for cancelled seats, often released just after midnight KST.",
+        "Global bookings need passport verification on Melon Ticket Global."
+      ]
+    },
+    {
+      "slug": "epik-high-concert-2027",
+      "who": "Epik High",
+      "title": "2027 Epik High Concert",
+      "type": "Concert",
+      "venue": "kspo",
+      "times": [
+        [
+          "2027-01-22",
+          "20:00"
+        ],
+        [
+          "2027-01-23",
+          "18:00"
+        ],
+        [
+          "2027-01-24",
+          "16:00"
+        ]
+      ],
+      "lineup": "Epik High's first-ever KSPO DOME shows. Runs about 120 minutes, ages 12+.",
+      "prices": [
+        [
+          "R seat",
+          "₩176,000"
+        ],
+        [
+          "S seat",
+          "₩165,000"
+        ],
+        [
+          "A seat",
+          "₩154,000"
+        ]
+      ],
+      "buy": "Sold on Melon Ticket. Foreign fans use Melon Ticket Global.",
+      "links": [
+        [
+          "Melon Ticket Global (English)",
+          "https://tkglobal.melon.com/performance/index.htm?langCd=EN&prodId=213943"
+        ],
+        [
+          "Melon Ticket (Korean)",
+          "https://ticket.melon.com/performance/index.htm?prodId=213943"
+        ]
+      ],
+      "sale": [
+        [
+          "Fan club presale",
+          "Oct 2, 2026 20:00 KST"
+        ],
+        [
+          "General sale",
+          "Oct 7, 2026 20:00 KST"
+        ]
+      ],
+      "tips": [
+        "If passport verification fails, contact Melon Ticket through 1:1 inquiry."
+      ]
+    },
+    {
+      "slug": "ive-show-what-i-am-encore-seoul",
+      "who": "IVE",
+      "title": "IVE WORLD TOUR 〈SHOW WHAT I AM〉 ENCORE",
+      "type": "Concert",
+      "venue": "kspo",
+      "times": [
+        [
+          "2027-01-29",
+          "19:30"
+        ],
+        [
+          "2027-01-30",
+          "18:00"
+        ],
+        [
+          "2027-01-31",
+          "16:00"
+        ]
+      ],
+      "lineup": "IVE closes their world tour back home in Seoul. Runs about 120 minutes.",
+      "prices": [
+        [
+          "VIP (includes sound check)",
+          "₩198,000"
+        ],
+        [
+          "General",
+          "₩154,000"
+        ]
+      ],
+      "buy": "Sold on Melon Ticket. Foreign fans use Melon Ticket Global. Tickets are NOT on sale yet.",
+      "links": [
+        [
+          "Official ticket notice (Melon)",
+          "https://ticket.melon.com/csoon/detail.htm?csoonId=13340"
+        ],
+        [
+          "Melon Ticket Global (English)",
+          "https://tkglobal.melon.com"
+        ]
+      ],
+      "sale": [
+        [
+          "DIVE membership check (global)",
+          "Dec 10 14:00 – Dec 17 23:59 KST"
+        ],
+        [
+          "Global fan club presale",
+          "Dec 17, 2026 20:00 KST"
+        ],
+        [
+          "General sale",
+          "Dec 18, 2026 20:00 KST"
+        ]
+      ],
+      "tips": [
+        "You need a DIVE (official fan club) membership number for the presale.",
+        "Verify on the global page if you want to buy on the global page. A check on one page only works there.",
+        "Presale is 1 ticket per person. General sale is 2 per person, including presale tickets."
+      ],
+      "alert": {
+        "text": "Global fan club presale Dec 17, 20:00 KST. General sale Dec 18, 20:00 KST.",
+        "until": "2026-12-18T20:00:00+09:00"
+      }
+    },
+    {
+      "slug": "hanteo-music-awards-2026",
+      "who": "Hanteo Music Awards 2026",
+      "title": "Hanteo Music Awards 2026 (HMA)",
+      "type": "Year-end show",
+      "venue": "kintex",
+      "times": [
+        [
+          "2027-01-29",
+          ""
+        ]
+      ],
+      "lineup": "The awards night opens H-CON 2027, a three-day music festival at KINTEX (Jan 29–31). Performers not announced yet.",
+      "prices": [
+        [
+          "Tickets",
+          "Not announced yet"
+        ]
+      ],
+      "buy": "Ticket details will be posted on the official HMA website and social media.",
+      "links": [],
+      "sale": [
+        [
+          "Ticket sales",
+          "To be announced"
+        ]
+      ],
+      "tips": [
+        "Winners are picked from Hanteo Chart data and global fan voting on WhoFan, Mnet Plus and Coogoong."
+      ]
+    }
+  ]
+}

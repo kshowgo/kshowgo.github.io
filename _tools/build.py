@@ -1,0 +1,247 @@
+#!/usr/bin/env python3
+"""KShowGo site builder.
+
+How to update the site:
+  1. Edit _tools/shows.json (add, remove or change shows).
+  2. Run:  python3 _tools/build.py
+  3. Upload / push the whole folder. All pages, the sitemap and robots.txt are rebuilt.
+Only the Python standard library is used.
+"""
+import json, os, html, datetime
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+DATA = json.load(open(os.path.join(ROOT, "_tools", "shows.json"), encoding="utf-8"))
+SITE, VENUES, SHOWS = DATA["site"], DATA["venues"], DATA["shows"]
+BASE = SITE["url"].rstrip("/")
+E = lambda s: html.escape(str(s), quote=True)
+MON = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
+DOW = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"]
+FULLMON = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"]
+
+
+def d(s):
+    return datetime.date.fromisoformat(s)
+
+
+def nice(s):
+    x = d(s)
+    return f"{DOW[x.weekday()]}, {MON[x.month-1]} {x.day}, {x.year}"
+
+
+def span(show):
+    a, b = d(show["times"][0][0]), d(show["times"][-1][0])
+    if a == b:
+        return f"{MON[a.month-1]} {a.day}, {a.year}"
+    if a.month == b.month:
+        return f"{MON[a.month-1]} {a.day}–{b.day}, {a.year}"
+    if a.year == b.year:
+        return f"{MON[a.month-1]} {a.day} – {MON[b.month-1]} {b.day}, {b.year}"
+    return f"{MON[a.month-1]} {a.day}, {a.year} – {MON[b.month-1]} {b.day}, {b.year}"
+
+
+def page(title, desc, path, body, depth=0, extra_head=""):
+    up = "../" * depth
+    canon = BASE + "/" + path
+    return f"""<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{E(title)}</title>
+<meta name="description" content="{E(desc)}">
+<link rel="canonical" href="{E(canon)}">
+<meta property="og:title" content="{E(title)}">
+<meta property="og:description" content="{E(desc)}">
+<meta property="og:type" content="website">
+<meta property="og:url" content="{E(canon)}">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="{up}style.css">
+{extra_head}</head>
+<body>
+<nav aria-label="Main">
+  <a class="logo" href="{up}index.html">KShowGo</a>
+  <a href="{up}index.html#concerts">Concerts</a>
+  <a href="{up}how-to-book.html">How to book</a>
+  <a href="{up}how-to-book.html#faq">FAQ</a>
+</nav>
+{body}
+<footer class="band">
+  <div class="wrap">
+    <p>KShowGo is an independent fan guide. It is not linked to any artist, agency, broadcaster or ticket site. Details can change at any time, so always check the official notice before you book or travel.</p>
+    <p>Last checked: {E(nice(SITE['updated']))}</p>
+  </div>
+</footer>
+<script>
+{{
+  const now = new Date();
+  for (const el of document.querySelectorAll("[data-end]")) {{
+    const end = new Date(el.dataset.end + "T23:59:59+09:00");
+    if (end < now) {{ el.classList.add("past"); const t = el.querySelector(".tag"); if (t) t.textContent = "Ended"; }}
+  }}
+  for (const el of document.querySelectorAll("[data-until]")) {{
+    if (new Date(el.dataset.until) < now) el.remove();
+  }}
+  const tabs = document.getElementById("tabs");
+  if (tabs) tabs.addEventListener("click", e => {{
+    const b = e.target.closest("button"); if (!b) return;
+    for (const x of tabs.querySelectorAll("button")) x.setAttribute("aria-pressed", x === b);
+    const k = b.dataset.k;
+    for (const t of document.querySelectorAll(".ticket")) t.hidden = !(k === "all" || t.dataset.m === k || t.dataset.t === k);
+  }});
+}}
+</script>
+</body>
+</html>
+"""
+
+
+def ticket(s, up=""):
+    v = VENUES[s["venue"]]
+    a = d(s["times"][0][0])
+    alert = ""
+    if s.get("alert"):
+        alert = f'<p class="alert" data-until="{E(s["alert"]["until"])}">Tickets: {E(s["alert"]["text"])}</p>'
+    return f"""<a class="ticket" href="{up}shows/{E(s['slug'])}.html" data-end="{E(s['times'][-1][0])}" data-m="{a.year}-{a.month}" data-t="{E(s['type'])}">
+  <div class="main">
+    <span class="tag">{E(s['type'])}</span>
+    <h3 class="who">{E(s['who'])}</h3>
+    <p class="what">{E(s['title'])}</p>
+    <div class="meta"><span>{E(v['name'])} <span class="ko">{E(v['ko'])}</span></span><span>{E(span(s))}</span></div>
+    {alert}
+  </div>
+  <div class="stub"><span class="mon">{MON[a.month-1]}</span><span class="day">{a.day}</span><span class="go">Details</span></div>
+</a>"""
+
+
+def build_index():
+    shows = sorted(SHOWS, key=lambda s: s["times"][0][0])
+    months = []
+    for s in shows:
+        a = d(s["times"][0][0]); k = f"{a.year}-{a.month}"
+        if k not in [m[0] for m in months]:
+            months.append((k, f"{FULLMON[a.month-1]} {a.year}"))
+    tabs = '<button type="button" data-k="all" aria-pressed="true">All shows</button>' + "".join(
+        f'<button type="button" data-k="{E(k)}" aria-pressed="false">{E(l)}</button>' for k, l in months
+    ) + '<button type="button" data-k="Year-end show" aria-pressed="false">Year-end shows</button>'
+    alerts = [s for s in shows if s.get("alert")]
+    alert_html = ""
+    if alerts:
+        items = "".join(
+            f'<li data-until="{E(s["alert"]["until"])}"><a href="shows/{E(s["slug"])}.html"><b>{E(s["who"])}</b></a>: {E(s["alert"]["text"])}</li>'
+            for s in alerts)
+        alert_html = f'<section class="band wrap soon"><h2>Ticket sales opening soon</h2><ul>{items}</ul><p class="note">All times are Korea time (KST, UTC+9).</p></section>'
+    body = f"""<header class="hero band" id="concerts">
+  <div class="wrap">
+    <h1>K-pop concerts in Korea this month</h1>
+    <p class="lead">Concerts and year-end shows in Seoul, with the exact ticket site, prices, sale dates and the venue name in Korean. Plus a plain guide to booking without a Korean phone number.</p>
+    <div class="tabs" role="group" aria-label="Filter shows" id="tabs">{tabs}</div>
+  </div>
+  <div class="spacer"></div>
+</header>
+<main>
+  <section class="wrap" aria-label="Concert list">
+    <div class="list">{''.join(ticket(s) for s in shows)}</div>
+    <p class="note">Tap a show for times, prices, the ticket link and tips for foreign fans.</p>
+  </section>
+  {alert_html}
+  <section class="band wrap cta">
+    <h2>First time booking a Korean concert?</h2>
+    <p class="lead">Which site to use, how to join a fan club, how to pay with an overseas card and what to bring on the day.</p>
+    <a class="btn" href="how-to-book.html">Read the booking guide</a>
+  </section>
+</main>"""
+    return page("K-pop Concerts in Seoul This Month: Dates, Tickets & How to Book | KShowGo",
+                "K-pop concerts and year-end shows in Korea this month, with ticket sites, prices, sale dates and a booking guide for foreign fans.",
+                "", body)
+
+
+def build_show(s):
+    v = VENUES[s["venue"]]
+    times = "".join(f"<tr><td>{E(nice(day))}</td><td class='num'>{E(t + ' KST') if t else 'Time TBA'}</td></tr>" for day, t in s["times"])
+    prices = "".join(f"<tr><td>{E(a)}</td><td class='num'>{E(b)}</td></tr>" for a, b in s["prices"])
+    sale = "".join(f"<tr><td>{E(a)}</td><td class='num'>{E(b)}</td></tr>" for a, b in s["sale"])
+    links = "".join(f'<a class="btn" href="{E(u)}" rel="noopener">{E(t)}</a>' for t, u in s["links"])
+    tips = "".join(f"<li>{E(t)}</li>" for t in s["tips"])
+    alert = f'<p class="alert" data-until="{E(s["alert"]["until"])}">Tickets: {E(s["alert"]["text"])}</p>' if s.get("alert") else ""
+    others = [o for o in sorted(SHOWS, key=lambda o: o["times"][0][0]) if o["slug"] != s["slug"]][:3]
+    ld = {
+        "@context": "https://schema.org", "@type": "Event", "name": s["title"],
+        "startDate": s["times"][0][0] + (("T" + s["times"][0][1] + ":00+09:00") if s["times"][0][1] else ""),
+        "endDate": s["times"][-1][0],
+        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+        "eventStatus": "https://schema.org/EventScheduled",
+        "location": {"@type": "Place", "name": v["name"], "address": v["addr"]},
+        "description": s["lineup"],
+    }
+    head = '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False).replace("</", "<\\/") + "</script>\n"
+    body = f"""<header class="hero band small">
+  <div class="wrap">
+    <p class="crumb"><a href="../index.html">All concerts</a></p>
+    <h1>{E(s['title'])}</h1>
+    <p class="lead">{E(span(s))} · {E(v['name'])}, {E(v['addr'])}</p>
+  </div>
+</header>
+<main class="band wrap detail" data-end="{E(s['times'][-1][0])}">
+  <span class="tag">{E(s['type'])}</span>
+  {alert}
+  <p class="lead">{E(s['lineup'])}</p>
+  <div class="grid">
+    <section><h2>Show times</h2><table><tbody>{times}</tbody></table></section>
+    <section><h2>Ticket prices</h2><table><tbody>{prices}</tbody></table><p class="note">Booking and delivery fees are extra.</p></section>
+  </div>
+  <section><h2>Where to buy</h2><p>{E(s['buy'])}</p><div class="btns">{links}</div></section>
+  <section><h2>Ticket sale dates</h2><table><tbody>{sale}</tbody></table></section>
+  <section><h2>Tips for foreign fans</h2><ul class="tips">{tips}</ul><p><a href="../how-to-book.html">Full step-by-step booking guide</a></p></section>
+  <section class="venue"><h2>Getting there</h2>
+    <p><b>{E(v['name'])}</b></p>
+    <p>Show this to a taxi driver: <span class="big-ko">{E(v['addr_ko'])}</span></p>
+    <p>{E(v['subway'])}</p>
+  </section>
+  <section><h2>More shows</h2><div class="list mini">{''.join(ticket(o, '../') for o in others)}</div></section>
+</main>"""
+    desc = f"{s['title']}: {span(s)} at {v['name']}. Ticket site, prices, sale dates and booking tips for foreign fans."
+    return page(f"{s['who']} Seoul {span(s)}: Tickets, Prices & How to Book | KShowGo", desc,
+                f"shows/{s['slug']}.html", body, depth=1, extra_head=head)
+
+
+def build_guide():
+    body = open(os.path.join(ROOT, "_tools", "guide_body.html"), encoding="utf-8").read()
+    return page("How to Buy K-pop Concert Tickets in Korea as a Foreigner (2026 Guide) | KShowGo",
+                "Step-by-step guide for foreign fans: NOL World, Melon Ticket Global, YES24 and Ticketlink, fan club presales, overseas card payment and ID checks.",
+                "how-to-book.html", body)
+
+
+def build_404():
+    body = '<main class="band wrap"><h1>Page not found</h1><p class="lead">This show may have been removed.</p><a class="btn" href="/index.html">See all concerts</a></main>'
+    return page("Page not found | KShowGo", "Page not found.", "404.html", body)
+
+
+def write(rel, text):
+    p = os.path.join(ROOT, rel)
+    os.makedirs(os.path.dirname(p), exist_ok=True)
+    with open(p, "w", encoding="utf-8") as f:
+        f.write(text)
+
+
+def main():
+    showdir = os.path.join(ROOT, "shows")
+    if os.path.isdir(showdir):
+        for f in os.listdir(showdir):
+            if f.endswith(".html"):
+                os.remove(os.path.join(showdir, f))
+    write("index.html", build_index())
+    write("how-to-book.html", build_guide())
+    write("404.html", build_404())
+    urls = [BASE + "/", BASE + "/how-to-book.html"]
+    for s in SHOWS:
+        write(f"shows/{s['slug']}.html", build_show(s))
+        urls.append(f"{BASE}/shows/{s['slug']}.html")
+    sm = "".join(f"<url><loc>{E(u)}</loc><lastmod>{E(SITE['updated'])}</lastmod></url>" for u in urls)
+    write("sitemap.xml", f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{sm}</urlset>\n')
+    write("robots.txt", f"User-agent: *\nAllow: /\nSitemap: {BASE}/sitemap.xml\n")
+    print(f"Built {len(urls)} pages.")
+
+
+if __name__ == "__main__":
+    main()
