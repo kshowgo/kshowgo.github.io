@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//KShowGo//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:katseye-wildworld-tour-seoul-2027-2027-02-04@kshowgo.github.io
+DTSTAMP:20261205T225004Z
+DTSTART:20270204T110000Z
+DTEND:20270204T140000Z
+SUMMARY:KATSEYE concert in Seoul
+DESCRIPTION:KATSEYE: THE WILDWORLD TOUR at KSPO DOME (서울 송파구 올림픽로 424 올림픽공원) https://kshowgo.github.io/shows/katseye-wildworld-tour-seoul-2027.html
+LOCATION:KSPO DOME\, 424 Olympic-ro\, Songpa-gu\, Seoul
+END:VEVENT
+END:VCALENDAR

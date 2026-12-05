@@ -2,11 +2,11 @@
   "site": {
     "name": "KShowGo",
     "url": "https://kshowgo.github.io",
-    "updated": "2026-12-05",
+    "updated": "2026-12-06",
     "google_verification": "lmD1fnL3wIDsoVG2M-ZFnbKnfzyLweIdo41wqbzH2kQ",
     "feedback_csv": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTk_NdGX5B3cVdfpUN8qS9szcA8NfM4ehgbQRXPONOUYCL_sXLpTLy0wULN0hFgLudKK_PF8Gb7PQ3J/pub?output=csv",
     "feedback_form": "https://docs.google.com/forms/d/e/1FAIpQLSdfbgNYTxxOphfgyyPUpjaWJ0XRLLNjE83PcabR57F7q6khYg/viewform",
-    "feedback_seen": "",
+    "feedback_seen": "2026. 12. 6 오전 1:10:10",
     "travelpayouts_id": "612055",
     "affiliates": {
       "esim": "https://klook.tpk.lv/NEpBbDec",
@@ -1325,6 +1325,163 @@
           ],
           "tips": [
             "Pemenang dipilih dari data Hanteo Chart dan voting fans global di WhoFan, Mnet Plus, dan Coogoong."
+          ]
+        }
+      }
+    },
+    {
+      "slug": "katseye-wildworld-tour-seoul-2027",
+      "who": "KATSEYE",
+      "title": "KATSEYE: THE WILDWORLD TOUR",
+      "type": "Concert",
+      "venue": "kspo",
+      "times": [
+        [
+          "2027-02-04",
+          "20:00"
+        ]
+      ],
+      "lineup": "KATSEYE, the global girl group from HYBE and Geffen Records, play their first solo concert in Korea as part of THE WILDWORLD TOUR.",
+      "prices": [
+        [
+          "Standing",
+          "₩165,000"
+        ],
+        [
+          "Seat P",
+          "₩176,000"
+        ],
+        [
+          "Seat R",
+          "₩165,000"
+        ],
+        [
+          "Seat S",
+          "₩154,000"
+        ],
+        [
+          "Seat A",
+          "₩143,000"
+        ],
+        [
+          "Seat B",
+          "₩132,000"
+        ]
+      ],
+      "buy": "Sold on NOL Ticket. Foreign fans can book on the English NOL World site.",
+      "links": [
+        [
+          "Buy on NOL World (English)",
+          "https://world.nol.com/en/ticket/products/26015604"
+        ],
+        [
+          "NOL Ticket (Korean)",
+          "https://nol.yanolja.com/ticket/products/26015604"
+        ]
+      ],
+      "sale": [
+        [
+          "Sale dates",
+          "Not listed on the ticket page, check NOL World for seats"
+        ]
+      ],
+      "tips": [
+        "One show only, on a Thursday night at 20:00 KST.",
+        "Some seat prices are only sold for certain dates, so check the seat map before you pay."
+      ],
+      "sources": [
+        "https://nol.yanolja.com/ticket/products/26015604",
+        "https://world.nol.com/en/ticket/products/26015604",
+        "https://sports.khan.co.kr/en/article/202610291233007"
+      ],
+      "checked": "2026-12-06",
+      "tr": {
+        "vi": {
+          "lineup": "KATSEYE, nhóm nhạc nữ toàn cầu của HYBE và Geffen Records, tổ chức concert solo đầu tiên tại Hàn Quốc trong THE WILDWORLD TOUR.",
+          "buy": "Vé bán trên NOL Ticket. Fan nước ngoài có thể đặt vé trên trang tiếng Anh NOL World.",
+          "prices": [
+            [
+              "Vé đứng",
+              "₩165,000"
+            ],
+            [
+              "Ghế P",
+              "₩176,000"
+            ],
+            [
+              "Ghế R",
+              "₩165,000"
+            ],
+            [
+              "Ghế S",
+              "₩154,000"
+            ],
+            [
+              "Ghế A",
+              "₩143,000"
+            ],
+            [
+              "Ghế B",
+              "₩132,000"
+            ]
+          ],
+          "sale": [
+            [
+              "Ngày mở bán",
+              "Trang bán vé chưa ghi, hãy xem chỗ còn trống trên NOL World"
+            ]
+          ],
+          "tips": [
+            "Chỉ có một đêm diễn, tối thứ Năm lúc 20:00 KST.",
+            "Một số hạng ghế chỉ bán cho vài ngày nhất định, nên xem kỹ sơ đồ ghế trước khi thanh toán."
+          ],
+          "links": [
+            "Mua trên NOL World (tiếng Anh)",
+            "NOL Ticket (tiếng Hàn)"
+          ]
+        },
+        "id": {
+          "lineup": "KATSEYE, girl group global dari HYBE dan Geffen Records, menggelar konser solo pertama mereka di Korea dalam THE WILDWORLD TOUR.",
+          "buy": "Dijual di NOL Ticket. Fans luar negeri bisa pesan lewat situs NOL World berbahasa Inggris.",
+          "prices": [
+            [
+              "Berdiri",
+              "₩165,000"
+            ],
+            [
+              "Kursi P",
+              "₩176,000"
+            ],
+            [
+              "Kursi R",
+              "₩165,000"
+            ],
+            [
+              "Kursi S",
+              "₩154,000"
+            ],
+            [
+              "Kursi A",
+              "₩143,000"
+            ],
+            [
+              "Kursi B",
+              "₩132,000"
+            ]
+          ],
+          "sale": [
+            [
+              "Tanggal penjualan",
+              "Tidak tercantum di halaman tiket, cek kursi yang tersisa di NOL World"
+            ]
+          ],
+          "tips": [
+            "Hanya satu pertunjukan, Kamis malam pukul 20:00 KST.",
+            "Beberapa kelas kursi hanya dijual untuk tanggal tertentu, jadi cek denah kursi sebelum bayar."
+          ],
+          "links": [
+            "Beli di NOL World (Inggris)",
+            "NOL Ticket (Korea)"
           ]
         }
       }
