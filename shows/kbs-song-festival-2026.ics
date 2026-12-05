@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//KShowGo//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:kbs-song-festival-2026-2026-12-18@kshowgo.github.io
+DTSTAMP:20261205T154519Z
+DTSTART:20261218T100000Z
+DTEND:20261218T130000Z
+SUMMARY:2026 KBS Song Festival (KBS 가요대축제)
+DESCRIPTION:2026 KBS Song Festival (KBS 가요대축제) at KBS Arena (서울 강서구 공항대로 376 KBS아레나) https://kshowgo.github.io/shows/kbs-song-festival-2026.html
+LOCATION:KBS Arena\, 376 Gonghang-daero\, Gangseo-gu\, Seoul
+END:VEVENT
+END:VCALENDAR

@@ -46,6 +46,10 @@ for i, s in enumerate(d["shows"]):
     for u in s.get("sources", []) + [l[1] for l in s.get("links", [])]:
         if not u.startswith("https://"):
             errs.append(f"{tag}: URL must start with https:// ({u})")
+    for label, u in s.get("links", []):
+        from urllib.parse import urlparse
+        if urlparse(u).path.strip("/") in ("", "en", "English", "global/en"):
+            errs.append(f"{tag}: link '{label}' goes to a site's home page. Link the show's own booking page")
     if s.get("alert"):
         try:
             datetime.datetime.fromisoformat(s["alert"]["until"])

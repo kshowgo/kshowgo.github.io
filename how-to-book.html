@@ -83,13 +83,23 @@
       el.textContent = "(that is " + f + " in your time zone)";
     } catch (e) {}
   }
-  const tabs = document.getElementById("tabs");
+  const tabs = document.getElementById("tabs"), q = document.getElementById("q"), none = document.getElementById("none");
+  let k = "all";
+  const filter = () => {
+    const words = (q ? q.value : "").toLowerCase().trim().split(/\s+/).filter(Boolean);
+    let shown = 0;
+    for (const t of document.querySelectorAll(".list:not(.mini) .ticket")) {
+      const ok = (k === "all" || t.dataset.m === k || t.dataset.t === k) && words.every(w => t.dataset.q.includes(w));
+      t.hidden = !ok; if (ok) shown++;
+    }
+    if (none) none.hidden = shown > 0;
+  };
   if (tabs) tabs.addEventListener("click", e => {
     const b = e.target.closest("button"); if (!b) return;
     for (const x of tabs.querySelectorAll("button")) x.setAttribute("aria-pressed", x === b);
-    const k = b.dataset.k;
-    for (const t of document.querySelectorAll(".ticket")) t.hidden = !(k === "all" || t.dataset.m === k || t.dataset.t === k);
+    k = b.dataset.k; filter();
   });
+  if (q) q.addEventListener("input", filter);
 }
 </script>
 </body>

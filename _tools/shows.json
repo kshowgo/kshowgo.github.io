@@ -123,12 +123,12 @@
       "buy": "Sold only on NOL Ticket. Foreign fans can use the English site, NOL World.",
       "links": [
         [
-          "NOL Ticket page",
-          "https://nol.yanolja.com/ticket/products/26015207"
+          "Buy on NOL World (English)",
+          "https://world.nol.com/en/ticket/products/26015207"
         ],
         [
-          "NOL World (English)",
-          "https://world.nol.com"
+          "NOL Ticket page (Korean)",
+          "https://nol.yanolja.com/ticket/products/26015207"
         ]
       ],
       "sale": [
@@ -141,7 +141,8 @@
         "Cancelling within 7 days of booking gets a full refund minus the booking fee. After that, fees rise as the show gets closer."
       ],
       "sources": [
-        "https://nol.yanolja.com/ticket/products/26015207"
+        "https://nol.yanolja.com/ticket/products/26015207",
+        "https://world.nol.com/en/ticket/products/26015207"
       ],
       "checked": "2026-12-05"
     },
@@ -164,29 +165,25 @@
       "lineup": "44 acts over two days. Day 1 includes BoA, Yunho, NCT 127, TXT, ENHYPEN and IVE. Day 2 includes SHINee, Stray Kids, ATEEZ and TREASURE.",
       "prices": [
         [
-          "Floor seat + shuttle (overseas package)",
-          "₩479,000"
-        ],
-        [
-          "General seat + shuttle (overseas package)",
-          "₩379,000"
+          "Overseas fan package (ticket + tour)",
+          "See package page"
         ],
         [
           "Korean audience seat",
           "Free (lottery, closed)"
         ]
       ],
-      "buy": "Overseas fans can buy paid packages on NOL World. The free Korean audience lottery on the SBS app closed on Dec 2.",
+      "buy": "Overseas fans can book ticket packages through Korea travel sites such as Trazy. The free Korean audience lottery on the SBS app closed on Dec 2.",
       "links": [
         [
-          "NOL World (English)",
-          "https://world.nol.com"
+          "SBS Gayo Daejeon package on Trazy",
+          "https://www.trazy.com/experience/detail/2026-sbs-gayo-daejeon-music-award"
         ]
       ],
       "sale": [
         [
-          "Overseas package sales",
-          "Opened Nov 11, 2026"
+          "Overseas packages",
+          "On sale now (Dec 25 sold out)"
         ],
         [
           "Korean lottery winners",
@@ -195,11 +192,11 @@
       ],
       "tips": [
         "Package times shown are when the audience session starts. The TV broadcast runs about 16:50–23:00 KST.",
-        "Packages include a shuttle, which helps a lot because KINTEX is outside Seoul.",
-        "Don't buy 'resale' audience tickets. Lottery seats can't be transferred."
+        "Only buy packages from known sites. Lottery seats can't be transferred, so 'resale' seats are a scam."
       ],
       "sources": [
-        "https://foxcg.com/2026-sbs-gayo-daejeon/"
+        "https://foxcg.com/2026-sbs-gayo-daejeon/",
+        "https://www.trazy.com/experience/detail/2026-sbs-gayo-daejeon-music-award"
       ],
       "checked": "2026-12-05"
     },
@@ -241,7 +238,7 @@
       "buy": "On sale on NOL World, the English version of NOL Ticket.",
       "links": [
         [
-          "NOL World page (English)",
+          "Buy on NOL World (English)",
           "https://world.nol.com/en/ticket/products/26014222"
         ],
         [
@@ -315,12 +312,12 @@
       "buy": "Sold on NOL Ticket. General sale opened Nov 12. Check NOL World for an English page.",
       "links": [
         [
-          "NOL Ticket page",
-          "https://nol.yanolja.com/ticket/products/26015783"
+          "Buy on NOL World (English)",
+          "https://world.nol.com/en/ticket/products/26015783"
         ],
         [
-          "NOL World (English)",
-          "https://world.nol.com"
+          "NOL Ticket page (Korean)",
+          "https://nol.yanolja.com/ticket/products/26015783"
         ]
       ],
       "sale": [
@@ -339,7 +336,8 @@
       ],
       "sources": [
         "https://www.make2t.kr/2026/10/2026-sung-sikyung-year-end-concert-tickets.html",
-        "https://nol.yanolja.com/ticket/products/26015783"
+        "https://nol.yanolja.com/ticket/products/26015783",
+        "https://world.nol.com/en/ticket/products/26015783"
       ],
       "checked": "2026-12-05"
     },
@@ -373,12 +371,12 @@
       "buy": "Sold on NOL Ticket, with an English page on NOL World.",
       "links": [
         [
-          "NOL Ticket page",
-          "https://nol.yanolja.com/ticket/products/26015319"
+          "Buy on NOL World (English)",
+          "https://world.nol.com/en/ticket/products/26015319"
         ],
         [
-          "NOL World (English)",
-          "https://world.nol.com"
+          "NOL Ticket page (Korean)",
+          "https://nol.yanolja.com/ticket/products/26015319"
         ]
       ],
       "sale": [
@@ -396,7 +394,8 @@
         "Paper tickets are mailed Dec 21–22 to Korean addresses. If you have no address in Korea, choose on-site pickup."
       ],
       "sources": [
-        "https://nol.yanolja.com/ticket/places/25000247/products/26015319"
+        "https://nol.yanolja.com/ticket/places/25000247/products/26015319",
+        "https://world.nol.com/en/ticket/products/26015319"
       ],
       "checked": "2026-12-05"
     },
@@ -430,7 +429,7 @@
       "buy": "Sold on Melon Ticket. Foreign fans use Melon Ticket Global.",
       "links": [
         [
-          "Melon Ticket Global (English)",
+          "Buy on Melon Ticket Global (English)",
           "https://tkglobal.melon.com/performance/index.htm?langCd=EN&prodId=214353"
         ],
         [
@@ -495,7 +494,7 @@
       "buy": "Sold on Melon Ticket. Foreign fans use Melon Ticket Global.",
       "links": [
         [
-          "Melon Ticket Global (English)",
+          "Buy on Melon Ticket Global (English)",
           "https://tkglobal.melon.com/performance/index.htm?langCd=EN&prodId=213943"
         ],
         [
@@ -555,12 +554,8 @@
       "buy": "Sold on Melon Ticket. Foreign fans use Melon Ticket Global. Tickets are NOT on sale yet.",
       "links": [
         [
-          "Official ticket notice (Melon)",
+          "IVE ticket notice on Melon Ticket",
           "https://ticket.melon.com/csoon/detail.htm?csoonId=13340"
-        ],
-        [
-          "Melon Ticket Global (English)",
-          "https://tkglobal.melon.com"
         ]
       ],
       "sale": [
@@ -580,7 +575,8 @@
       "tips": [
         "You need a DIVE (official fan club) membership number for the presale.",
         "Verify on the global page if you want to buy on the global page. A check on one page only works there.",
-        "Presale is 1 ticket per person. General sale is 2 per person, including presale tickets."
+        "Presale is 1 ticket per person. General sale is 2 per person, including presale tickets.",
+        "The booking page opens on Melon Ticket Global when sales start. Until then, the notice above has all the details."
       ],
       "alert": {
         "text": "Global fan club presale Dec 17, 20:00 KST. General sale Dec 18, 20:00 KST.",

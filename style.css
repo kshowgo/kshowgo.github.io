@@ -85,3 +85,16 @@ footer p{margin:0 0 8px;max-width:70ch}
 .check{border-top:1px solid var(--line);margin-top:34px}
 .check p{max-width:70ch;overflow-wrap:anywhere}
 footer a{color:inherit}
+.search{display:block;max-width:520px;margin:0 0 16px}
+.search span{display:block;font-weight:700;margin-bottom:6px}
+.search input{width:100%;font:16px Archivo,sans-serif;min-height:48px;padding:0 16px;border-radius:12px;border:2px solid #fff;background:#fff;color:#141216}
+.search input:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.empty{background:var(--tk);border:1px dashed var(--line);border-radius:14px;padding:28px;text-align:center}
+.empty[hidden]{display:none}
+.btn.ghost{background:transparent;color:var(--ink);border:2px solid var(--ink)}
+.cal .btns{margin-top:10px}
+.detail .alert+.lead,.detail .tag+.lead{margin-top:14px}
+@media(max-width:600px){
+nav{gap:4px 16px}nav a{font-size:15px}nav .logo{font-size:17px}
+td.num{white-space:normal;text-align:right;min-width:40%}
+.btn{min-height:44px;padding:8px 16px}}

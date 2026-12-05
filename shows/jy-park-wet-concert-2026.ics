@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//KShowGo//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:jy-park-wet-concert-2026-2026-12-24@kshowgo.github.io
+DTSTAMP:20261205T154519Z
+DTSTART:20261224T100000Z
+DTEND:20261224T130000Z
+SUMMARY:J.Y. Park concert in Seoul
+DESCRIPTION:2026 J.Y. PARK CONCERT 〈WET〉 at Olympic Hall (서울 송파구 올림픽로 424 올림픽공원 올림픽홀). Start time not announced yet. https://kshowgo.github.io/shows/jy-park-wet-concert-2026.html
+LOCATION:Olympic Hall\, 424 Olympic-ro\, Songpa-gu\, Seoul (inside Olympic Park)
+END:VEVENT
+BEGIN:VEVENT
+UID:jy-park-wet-concert-2026-2026-12-25@kshowgo.github.io
+DTSTAMP:20261205T154519Z
+DTSTART:20261225T100000Z
+DTEND:20261225T130000Z
+SUMMARY:J.Y. Park concert in Seoul
+DESCRIPTION:2026 J.Y. PARK CONCERT 〈WET〉 at Olympic Hall (서울 송파구 올림픽로 424 올림픽공원 올림픽홀). Start time not announced yet. https://kshowgo.github.io/shows/jy-park-wet-concert-2026.html
+LOCATION:Olympic Hall\, 424 Olympic-ro\, Songpa-gu\, Seoul (inside Olympic Park)
+END:VEVENT
+BEGIN:VEVENT
+UID:jy-park-wet-concert-2026-2026-12-26@kshowgo.github.io
+DTSTAMP:20261205T154519Z
+DTSTART:20261226T100000Z
+DTEND:20261226T130000Z
+SUMMARY:J.Y. Park concert in Seoul
+DESCRIPTION:2026 J.Y. PARK CONCERT 〈WET〉 at Olympic Hall (서울 송파구 올림픽로 424 올림픽공원 올림픽홀). Start time not announced yet. https://kshowgo.github.io/shows/jy-park-wet-concert-2026.html
+LOCATION:Olympic Hall\, 424 Olympic-ro\, Songpa-gu\, Seoul (inside Olympic Park)
+END:VEVENT
+END:VCALENDAR

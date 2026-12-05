@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//KShowGo//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:jaurim-midnight-express-seoul-2026-12-18@kshowgo.github.io
+DTSTAMP:20261205T154519Z
+DTSTART:20261218T110000Z
+DTEND:20261218T140000Z
+SUMMARY:Jaurim concert in Seoul
+DESCRIPTION:Jaurim Concert [MIDNIGHT EXPRESS 2026-2027] – Seoul at Olympic Hall (서울 송파구 올림픽로 424 올림픽공원 올림픽홀) https://kshowgo.github.io/shows/jaurim-midnight-express-seoul.html
+LOCATION:Olympic Hall\, 424 Olympic-ro\, Songpa-gu\, Seoul (inside Olympic Park)
+END:VEVENT
+BEGIN:VEVENT
+UID:jaurim-midnight-express-seoul-2026-12-19@kshowgo.github.io
+DTSTAMP:20261205T154519Z
+DTSTART:20261219T090000Z
+DTEND:20261219T120000Z
+SUMMARY:Jaurim concert in Seoul
+DESCRIPTION:Jaurim Concert [MIDNIGHT EXPRESS 2026-2027] – Seoul at Olympic Hall (서울 송파구 올림픽로 424 올림픽공원 올림픽홀) https://kshowgo.github.io/shows/jaurim-midnight-express-seoul.html
+LOCATION:Olympic Hall\, 424 Olympic-ro\, Songpa-gu\, Seoul (inside Olympic Park)
+END:VEVENT
+BEGIN:VEVENT
+UID:jaurim-midnight-express-seoul-2026-12-20@kshowgo.github.io
+DTSTAMP:20261205T154519Z
+DTSTART:20261220T080000Z
+DTEND:20261220T110000Z
+SUMMARY:Jaurim concert in Seoul
+DESCRIPTION:Jaurim Concert [MIDNIGHT EXPRESS 2026-2027] – Seoul at Olympic Hall (서울 송파구 올림픽로 424 올림픽공원 올림픽홀) https://kshowgo.github.io/shows/jaurim-midnight-express-seoul.html
+LOCATION:Olympic Hall\, 424 Olympic-ro\, Songpa-gu\, Seoul (inside Olympic Park)
+END:VEVENT
+END:VCALENDAR

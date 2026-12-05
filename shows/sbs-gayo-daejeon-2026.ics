@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//KShowGo//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:sbs-gayo-daejeon-2026-2026-12-24@kshowgo.github.io
+DTSTAMP:20261205T154519Z
+DTSTART:20261224T073000Z
+DTEND:20261224T103000Z
+SUMMARY:2026 SBS Gayo Daejeon (SBS 가요대전)
+DESCRIPTION:2026 SBS Gayo Daejeon (SBS 가요대전) at KINTEX (경기 고양시 일산서구 킨텍스) https://kshowgo.github.io/shows/sbs-gayo-daejeon-2026.html
+LOCATION:KINTEX\, Ilsanseo-gu\, Goyang\, Gyeonggi-do (about 1 hour from central Seoul)
+END:VEVENT
+BEGIN:VEVENT
+UID:sbs-gayo-daejeon-2026-2026-12-25@kshowgo.github.io
+DTSTAMP:20261205T154519Z
+DTSTART:20261225T083000Z
+DTEND:20261225T113000Z
+SUMMARY:2026 SBS Gayo Daejeon (SBS 가요대전)
+DESCRIPTION:2026 SBS Gayo Daejeon (SBS 가요대전) at KINTEX (경기 고양시 일산서구 킨텍스) https://kshowgo.github.io/shows/sbs-gayo-daejeon-2026.html
+LOCATION:KINTEX\, Ilsanseo-gu\, Goyang\, Gyeonggi-do (about 1 hour from central Seoul)
+END:VEVENT
+END:VCALENDAR

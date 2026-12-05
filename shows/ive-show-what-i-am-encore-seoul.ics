@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//KShowGo//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:ive-show-what-i-am-encore-seoul-sale@kshowgo.github.io
+DTSTAMP:20261205T154519Z
+DTSTART:20261218T110000Z
+DTEND:20261218T113000Z
+SUMMARY:Tickets open: IVE
+DESCRIPTION:Global fan club presale Dec 17\, 20:00 KST. General sale Dec 18\, 20:00 KST. https://ticket.melon.com/csoon/detail.htm?csoonId=13340 https://kshowgo.github.io/shows/ive-show-what-i-am-encore-seoul.html
+LOCATION:KSPO DOME\, 424 Olympic-ro\, Songpa-gu\, Seoul
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Tickets open: IVE
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ive-show-what-i-am-encore-seoul-2027-01-29@kshowgo.github.io
+DTSTAMP:20261205T154519Z
+DTSTART:20270129T103000Z
+DTEND:20270129T133000Z
+SUMMARY:IVE concert in Seoul
+DESCRIPTION:IVE WORLD TOUR 〈SHOW WHAT I AM〉 ENCORE at KSPO DOME (서울 송파구 올림픽로 424 올림픽공원) https://kshowgo.github.io/shows/ive-show-what-i-am-encore-seoul.html
+LOCATION:KSPO DOME\, 424 Olympic-ro\, Songpa-gu\, Seoul
+END:VEVENT
+BEGIN:VEVENT
+UID:ive-show-what-i-am-encore-seoul-2027-01-30@kshowgo.github.io
+DTSTAMP:20261205T154519Z
+DTSTART:20270130T090000Z
+DTEND:20270130T120000Z
+SUMMARY:IVE concert in Seoul
+DESCRIPTION:IVE WORLD TOUR 〈SHOW WHAT I AM〉 ENCORE at KSPO DOME (서울 송파구 올림픽로 424 올림픽공원) https://kshowgo.github.io/shows/ive-show-what-i-am-encore-seoul.html
+LOCATION:KSPO DOME\, 424 Olympic-ro\, Songpa-gu\, Seoul
+END:VEVENT
+BEGIN:VEVENT
+UID:ive-show-what-i-am-encore-seoul-2027-01-31@kshowgo.github.io
+DTSTAMP:20261205T154519Z
+DTSTART:20270131T070000Z
+DTEND:20270131T100000Z
+SUMMARY:IVE concert in Seoul
+DESCRIPTION:IVE WORLD TOUR 〈SHOW WHAT I AM〉 ENCORE at KSPO DOME (서울 송파구 올림픽로 424 올림픽공원) https://kshowgo.github.io/shows/ive-show-what-i-am-encore-seoul.html
+LOCATION:KSPO DOME\, 424 Olympic-ro\, Songpa-gu\, Seoul
+END:VEVENT
+END:VCALENDAR

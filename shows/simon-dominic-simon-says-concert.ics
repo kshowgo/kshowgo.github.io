@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//KShowGo//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:simon-dominic-simon-says-concert-2027-01-09@kshowgo.github.io
+DTSTAMP:20261205T154519Z
+DTSTART:20270109T090000Z
+DTEND:20270109T120000Z
+SUMMARY:Simon Dominic concert in Seoul
+DESCRIPTION:SIMON DOMINIC 1ST CONCERT 〈SIMON SAYS〉 at YES24 LIVE HALL (서울 광진구 광장동 YES24 라이브홀) https://kshowgo.github.io/shows/simon-dominic-simon-says-concert.html
+LOCATION:YES24 LIVE HALL\, Gwangjang-dong\, Gwangjin-gu\, Seoul
+END:VEVENT
+BEGIN:VEVENT
+UID:simon-dominic-simon-says-concert-2027-01-10@kshowgo.github.io
+DTSTAMP:20261205T154519Z
+DTSTART:20270110T080000Z
+DTEND:20270110T110000Z
+SUMMARY:Simon Dominic concert in Seoul
+DESCRIPTION:SIMON DOMINIC 1ST CONCERT 〈SIMON SAYS〉 at YES24 LIVE HALL (서울 광진구 광장동 YES24 라이브홀) https://kshowgo.github.io/shows/simon-dominic-simon-says-concert.html
+LOCATION:YES24 LIVE HALL\, Gwangjang-dong\, Gwangjin-gu\, Seoul
+END:VEVENT
+END:VCALENDAR

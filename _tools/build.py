@@ -33,6 +33,50 @@ def host(u):
     return urlparse(u).netloc.removeprefix("www.")
 
 
+def utc_stamp(dt):
+    return dt.astimezone(datetime.timezone.utc).strftime("%Y%m%dT%H%M%SZ")
+
+
+def cal_events(s):
+    """(title, start, end, details) for the ticket sale alert and each show date. Times are aware datetimes."""
+    v = VENUES[s["venue"]]
+    out = []
+    if s.get("alert"):
+        st = datetime.datetime.fromisoformat(s["alert"]["until"])
+        if st > datetime.datetime.now(KST):
+            out.append(("sale", f"Tickets open: {s['who']}", st, st + datetime.timedelta(minutes=30), s["alert"]["text"] + " " + (s["links"][0][1] if s["links"] else "")))
+    for day, t in s["times"]:
+        hh, mm = (int(x) for x in t.split(":")) if t else (19, 0)
+        st = datetime.datetime.combine(d(day), datetime.time(hh, mm), KST)
+        out.append((day, f"{s['who']} concert in Seoul" if s["type"] == "Concert" else s["title"], st, st + datetime.timedelta(hours=3),
+                    f"{s['title']} at {v['name']} ({v['addr_ko']})" + ("" if t else ". Start time not announced yet.")))
+    return out
+
+
+def gcal(ev, s):
+    _, title, st, en, details = ev
+    v = VENUES[s["venue"]]
+    q = {"action": "TEMPLATE", "text": title, "dates": f"{utc_stamp(st)}/{utc_stamp(en)}",
+         "details": details + f"\n{BASE}/shows/{s['slug']}.html", "location": f"{v['name']}, {v['addr']}"}
+    return "https://calendar.google.com/calendar/render?" + "&".join(f"{k}={quote(str(x), safe='')}" for k, x in q.items())
+
+
+def ics(s):
+    v = VENUES[s["venue"]]
+    esc = lambda t: str(t).replace("\\", "\\\\").replace(",", "\\,").replace(";", "\\;").replace("\n", "\\n")
+    lines = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//KShowGo//EN", "CALSCALE:GREGORIAN"]
+    for i, ev in enumerate(cal_events(s)):
+        key, title, st, en, details = ev
+        lines += ["BEGIN:VEVENT", f"UID:{s['slug']}-{key}@kshowgo.github.io", f"DTSTAMP:{utc_stamp(datetime.datetime.now(KST))}",
+                  f"DTSTART:{utc_stamp(st)}", f"DTEND:{utc_stamp(en)}", f"SUMMARY:{esc(title)}",
+                  f"DESCRIPTION:{esc(details + ' ' + BASE + '/shows/' + s['slug'] + '.html')}", f"LOCATION:{esc(v['name'] + ', ' + v['addr'])}"]
+        if key == "sale":
+            lines += ["BEGIN:VALARM", "TRIGGER:-PT30M", "ACTION:DISPLAY", f"DESCRIPTION:{esc(title)}", "END:VALARM"]
+        lines.append("END:VEVENT")
+    lines.append("END:VCALENDAR")
+    return "\r\n".join(lines) + "\r\n"
+
+
 def nice(s):
     x = d(s)
     return f"{DOW[x.weekday()]}, {MON[x.month-1]} {x.day}, {x.year}"
@@ -100,13 +144,23 @@ def page(title, desc, path, body, depth=0, extra_head=""):
       el.textContent = "(that is " + f + " in your time zone)";
     }} catch (e) {{}}
   }}
-  const tabs = document.getElementById("tabs");
+  const tabs = document.getElementById("tabs"), q = document.getElementById("q"), none = document.getElementById("none");
+  let k = "all";
+  const filter = () => {{
+    const words = (q ? q.value : "").toLowerCase().trim().split(/\\s+/).filter(Boolean);
+    let shown = 0;
+    for (const t of document.querySelectorAll(".list:not(.mini) .ticket")) {{
+      const ok = (k === "all" || t.dataset.m === k || t.dataset.t === k) && words.every(w => t.dataset.q.includes(w));
+      t.hidden = !ok; if (ok) shown++;
+    }}
+    if (none) none.hidden = shown > 0;
+  }};
   if (tabs) tabs.addEventListener("click", e => {{
     const b = e.target.closest("button"); if (!b) return;
     for (const x of tabs.querySelectorAll("button")) x.setAttribute("aria-pressed", x === b);
-    const k = b.dataset.k;
-    for (const t of document.querySelectorAll(".ticket")) t.hidden = !(k === "all" || t.dataset.m === k || t.dataset.t === k);
+    k = b.dataset.k; filter();
   }});
+  if (q) q.addEventListener("input", filter);
 }}
 </script>
 </body>
@@ -120,7 +174,7 @@ def ticket(s, up=""):
     alert = ""
     if s.get("alert"):
         alert = f'<p class="alert" data-until="{E(s["alert"]["until"])}">Tickets: {E(s["alert"]["text"])} <span class="lt" data-at="{E(s["alert"]["until"])}"></span></p>'
-    return f"""<a class="ticket" href="{up}shows/{E(s['slug'])}.html" data-end="{E(s['times'][-1][0])}" data-m="{a.year}-{a.month}" data-t="{E(s['type'])}">
+    return f"""<a class="ticket" href="{up}shows/{E(s['slug'])}.html" data-end="{E(s['times'][-1][0])}" data-m="{a.year}-{a.month}" data-t="{E(s['type'])}" data-q="{E((s['who'] + ' ' + s['title'] + ' ' + VENUES[s['venue']]['name']).lower())}">
   <div class="main">
     <span class="tag">{E(s['type'])}</span>
     <h3 class="who">{E(s['who'])}</h3>
@@ -151,15 +205,16 @@ def build_index():
         alert_html = f'<section class="band wrap soon"><h2>Ticket sales opening soon</h2><ul>{items}</ul><p class="note">All times are Korea time (KST, UTC+9).</p></section>'
     body = f"""<header class="hero band" id="concerts">
   <div class="wrap">
-    <h1>K-pop concerts in Korea this month</h1>
+    <h1>Upcoming K-pop concerts in Korea</h1>
     <p class="lead">Concerts and year-end shows in Seoul, with the exact ticket site, prices, sale dates and the venue name in Korean. Plus a plain guide to booking without a Korean phone number.</p>
+    <label class="search"><span>Search artist or venue</span><input type="search" id="q" placeholder="e.g. IVE, Taeyeon, KSPO DOME" autocomplete="off"></label>
     <div class="tabs" role="group" aria-label="Filter shows" id="tabs">{tabs}</div>
   </div>
   <div class="spacer"></div>
 </header>
 <main>
   <section class="wrap" aria-label="Concert list">
-    <div class="list">{''.join(ticket(s) for s in shows)}</div>
+    <div class="list">{''.join(ticket(s) for s in shows)}<div class="empty" id="none" hidden>No shows match. Try another name, or <a href="https://github.com/kshowgo/kshowgo.github.io/issues/new?title=Please%20add%20a%20show" rel="noopener">tell us which show to add</a>.</div></div>
     <p class="note">Tap a show for times, prices, the ticket link and tips for foreign fans.</p>
   </section>
   {alert_html}
@@ -179,7 +234,7 @@ def build_show(s):
     times = "".join(f"<tr><td>{E(nice(day))}</td><td class='num'>{E(t + ' KST') if t else 'Time TBA'}</td></tr>" for day, t in s["times"])
     prices = "".join(f"<tr><td>{E(a)}</td><td class='num'>{E(b)}</td></tr>" for a, b in s["prices"])
     sale = "".join(f"<tr><td>{E(a)}</td><td class='num'>{E(b)}</td></tr>" for a, b in s["sale"])
-    links = "".join(f'<a class="btn" href="{E(u)}" rel="noopener">{E(t)}</a>' for t, u in s["links"])
+    links = "".join(f'<a class="btn{" ghost" if i else ""}" href="{E(u)}" rel="noopener">{E(t)}</a>' for i, (t, u) in enumerate(s["links"]))
     tips = "".join(f"<li>{E(t)}</li>" for t in s["tips"])
     alert = f'<p class="alert" data-until="{E(s["alert"]["until"])}">Tickets: {E(s["alert"]["text"])} <span class="lt" data-at="{E(s["alert"]["until"])}"></span></p>' if s.get("alert") and datetime.datetime.fromisoformat(s["alert"]["until"]) > datetime.datetime.now(KST) else ""
     others = [o for o in sorted(SHOWS, key=lambda o: o["times"][0][0]) if o["slug"] != s["slug"]][:3]
@@ -209,6 +264,11 @@ def build_show(s):
     <section><h2>Ticket prices</h2><table><tbody>{prices}</tbody></table><p class="note">Booking and delivery fees are extra.</p></section>
   </div>
   <section><h2>Where to buy</h2><p>{E(s['buy'])}</p><div class="btns">{links}</div></section>
+  <section class="cal"><h2>Add to your calendar</h2>
+    <p>Get a reminder for the ticket sale and the show, in your own time zone.</p>
+    <div class="btns">{''.join(f'<a class="btn ghost" href="{E(gcal(ev, s))}" rel="noopener">{E("Ticket sale" if ev[0] == "sale" else nice(ev[0]))} · Google Calendar</a>' for ev in cal_events(s))}
+    <a class="btn ghost" href="{E(s['slug'])}.ics">Apple / Outlook calendar (.ics)</a></div>
+  </section>
   <section><h2>Ticket sale dates</h2><table><tbody>{sale}</tbody></table></section>
   <section><h2>Tips for foreign fans</h2><ul class="tips">{tips}</ul><p><a href="../how-to-book.html">Full step-by-step booking guide</a></p></section>
   <section class="venue"><h2>Getting there</h2>
@@ -250,7 +310,7 @@ def main():
     showdir = os.path.join(ROOT, "shows")
     if os.path.isdir(showdir):
         for f in os.listdir(showdir):
-            if f.endswith(".html"):
+            if f.endswith((".html", ".ics")):
                 os.remove(os.path.join(showdir, f))
     write("index.html", build_index())
     write("how-to-book.html", build_guide())
@@ -258,6 +318,7 @@ def main():
     urls = [BASE + "/", BASE + "/how-to-book.html"]
     for s in SHOWS:
         write(f"shows/{s['slug']}.html", build_show(s))
+        write(f"shows/{s['slug']}.ics", ics(s))
         urls.append(f"{BASE}/shows/{s['slug']}.html")
     sm = "".join(f"<url><loc>{E(u)}</loc><lastmod>{E(SITE['updated'])}</lastmod></url>" for u in urls)
     write("sitemap.xml", f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{sm}</urlset>\n')

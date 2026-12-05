@@ -28,7 +28,7 @@ The owner is a beginner. Claude does all edits and pushes straight to `main`. No
 | `lineup` | one or two plain sentences |
 | `prices` | `[["Seat", "₩000,000"], ...]` |
 | `buy` | which site sells it and whether foreigners can use the global site |
-| `links` | `[["Label", "https://..."]]` official ticket pages, global (English) page first |
+| `links` | `[["Label", "https://..."]]` the show's own booking page, never a site's home page. Global (English) page first, labelled like `Buy on NOL World (English)`. NOL World product pages use the same id as NOL Ticket: `https://world.nol.com/en/ticket/products/<id>`; Melon global: `https://tkglobal.melon.com/performance/index.htm?langCd=EN&prodId=<id>`. If the booking page is not open yet, link the show's official ticket notice. Open each link with WebFetch to confirm it shows this show |
 | `sale` | `[["Stage", "Date and time KST"]]` fan club check, presale, general sale |
 | `tips` | short, specific tips for foreign fans |
 | `alert` | optional `{"text": "...", "until": "2026-12-18T20:00:00+09:00"}` for a ticket sale that has not opened yet. It shows in "Ticket sales opening soon" until `until`. End `text` with the sale time that equals `until`, because the page converts that time to the visitor's time zone right after the text |
