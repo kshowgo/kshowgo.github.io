@@ -239,6 +239,25 @@ def build_index():
                 "", body)
 
 
+def trip_box(s):
+    """Affiliate 'plan your trip' links. Only links that are filled in site.affiliates are shown."""
+    A = SITE.get("affiliates", {})
+    v = VENUES[s["venue"]]
+    items = [
+        ("airport_taxi", "Airport pickup to your hotel", "A driver meets you at Incheon Airport. Easiest with luggage or late flights."),
+        ("arex", "Airport train to Seoul (AREX)", "The fastest cheap way from Incheon Airport to Seoul Station, about 45 minutes."),
+        ("esim", "Korea eSIM with data", "Maps, tickets and translation on your phone from the moment you land."),
+        (v.get("hotel", ""), f"Hotel next to {v['name']}", "Walk to the venue and skip the after-show crowd on the subway."),
+        ("seoul_tours", "Things to do in Seoul", "Tours and passes for the days around the show."),
+    ]
+    rows = "".join(f'<a class="trip" href="{E(A[k])}" rel="sponsored noopener"><b>{E(t)}</b><span>{E(dsc)}</span></a>'
+                   for k, t, dsc in items if k and A.get(k))
+    if not rows:
+        return ""
+    return f'''<section class="tripbox"><h2>Plan your trip to the show</h2><div class="trips">{rows}</div>
+    <p class="note">These are affiliate links: if you book, we may earn a small commission at no extra cost to you. It helps keep this guide free.</p></section>'''
+
+
 def build_show(s):
     v = VENUES[s["venue"]]
     times = "".join(f"<tr><td>{E(nice(day))}</td><td class='num'>{E(t + ' KST') if t else 'Time TBA'}</td></tr>" for day, t in s["times"])
@@ -280,6 +299,7 @@ def build_show(s):
     <a class="btn ghost" href="{E(s['slug'])}.ics">Apple / Outlook calendar (.ics)</a></div>
   </section>
   <section><h2>Ticket sale dates</h2><table><tbody>{sale}</tbody></table></section>
+  {trip_box(s)}
   <section><h2>Tips for foreign fans</h2><ul class="tips">{tips}</ul><p><a href="../how-to-book.html">Full step-by-step booking guide</a></p></section>
   <section class="venue"><h2>Getting there</h2>
     <p><b>{E(v['name'])}</b></p>

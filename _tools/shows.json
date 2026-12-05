@@ -7,7 +7,14 @@
     "feedback_csv": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTk_NdGX5B3cVdfpUN8qS9szcA8NfM4ehgbQRXPONOUYCL_sXLpTLy0wULN0hFgLudKK_PF8Gb7PQ3J/pub?output=csv",
     "feedback_form": "https://docs.google.com/forms/d/e/1FAIpQLSdfbgNYTxxOphfgyyPUpjaWJ0XRLLNjE83PcabR57F7q6khYg/viewform",
     "feedback_seen": "",
-    "travelpayouts_id": "612055"
+    "travelpayouts_id": "612055",
+    "affiliates": {
+      "esim": "https://klook.tpk.lv/NEpBbDec",
+      "arex": "",
+      "hotel_olympic": "",
+      "seoul_tours": "",
+      "airport_taxi": ""
+    }
   },
   "venues": {
     "kspo": {
@@ -15,14 +22,16 @@
       "ko": "KSPO돔 (올림픽체조경기장)",
       "addr": "424 Olympic-ro, Songpa-gu, Seoul",
       "addr_ko": "서울 송파구 올림픽로 424 올림픽공원",
-      "subway": "Olympic Park Station (Line 5 / Line 9), exit 3, then about a 10-minute walk through the park."
+      "subway": "Olympic Park Station (Line 5 / Line 9), exit 3, then about a 10-minute walk through the park.",
+      "hotel": "hotel_olympic"
     },
     "olympichall": {
       "name": "Olympic Hall",
       "ko": "올림픽홀",
       "addr": "424 Olympic-ro, Songpa-gu, Seoul (inside Olympic Park)",
       "addr_ko": "서울 송파구 올림픽로 424 올림픽공원 올림픽홀",
-      "subway": "Olympic Park Station (Line 5 / Line 9), exit 3, then a short walk."
+      "subway": "Olympic Park Station (Line 5 / Line 9), exit 3, then a short walk.",
+      "hotel": "hotel_olympic"
     },
     "yes24": {
       "name": "YES24 LIVE HALL",

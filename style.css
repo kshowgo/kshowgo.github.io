@@ -99,3 +99,8 @@ nav{gap:4px 16px}nav a{font-size:15px}nav .logo{font-size:17px}
 td.num{white-space:normal;text-align:right;min-width:40%}
 .btn{min-height:44px;padding:8px 16px}}
 .form{width:100%;max-width:720px;height:1100px;border:0;border-radius:14px;background:#fff}
+.tripbox{margin-top:34px}
+.trips{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:12px}
+.trip{display:block;border:2px solid var(--ink);border-radius:14px;padding:14px 16px;color:var(--ink);text-decoration:none}
+.trip b{display:block;margin-bottom:4px}.trip span{font-size:15px;color:var(--soft)}
+.trip:hover{background:var(--chip)}.trip:focus-visible{outline:3px solid var(--blue);outline-offset:2px}

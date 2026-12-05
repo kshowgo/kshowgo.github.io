@@ -12,6 +12,7 @@ The owner is a beginner. Claude does all edits and pushes straight to `main`. No
 - `_tools/guide_body.html`: body of the booking guide page.
 - `_tools/check_links.py`: checks every link and source URL. The cloud sandbox blocks most outside sites, so it runs for real in GitHub Actions (`.github/workflows/check-links.yml`, daily 07:05 KST) and opens an issue titled "Broken links found by daily check" when a link returns 404/410.
 - Visitors send feedback on `feedback.html` (linked from every show page and the footer). It embeds the Google Form in `site.feedback_form`; with no form set it falls back to GitHub issues. Form answers go to a Google Sheet published as CSV at `site.feedback_csv`. `site.feedback_seen` holds the timestamp of the newest answer already handled.
+- Affiliate links live in `site.affiliates` (Travelpayouts short links, made by the owner in the Travelpayouts dashboard). A venue can name its nearby hotel key in `hotel`. Empty links are hidden. Never change or invent affiliate links.
 - `_tools/update-log.md`: one short entry per daily run, newest at the top.
 - `_tools/` is not published (Jekyll skips folders that start with `_`).
 
