@@ -11,7 +11,12 @@ import json, os, html, datetime
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = json.load(open(os.path.join(ROOT, "_tools", "shows.json"), encoding="utf-8"))
-SITE, VENUES, SHOWS = DATA["site"], DATA["venues"], DATA["shows"]
+SITE, VENUES, ALL_SHOWS = DATA["site"], DATA["venues"], DATA["shows"]
+KST = datetime.timezone(datetime.timedelta(hours=9))
+TODAY = datetime.datetime.now(KST).date()
+SITE["updated"] = TODAY.isoformat()
+# Shows whose last date is before today (KST) are left out of the list and the sitemap.
+SHOWS = [s for s in ALL_SHOWS if datetime.date.fromisoformat(s["times"][-1][0]) >= TODAY]
 BASE = SITE["url"].rstrip("/")
 E = lambda s: html.escape(str(s), quote=True)
 MON = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
@@ -124,7 +129,7 @@ def build_index():
     tabs = '<button type="button" data-k="all" aria-pressed="true">All shows</button>' + "".join(
         f'<button type="button" data-k="{E(k)}" aria-pressed="false">{E(l)}</button>' for k, l in months
     ) + '<button type="button" data-k="Year-end show" aria-pressed="false">Year-end shows</button>'
-    alerts = [s for s in shows if s.get("alert")]
+    alerts = [s for s in shows if s.get("alert") and datetime.datetime.fromisoformat(s["alert"]["until"]) > datetime.datetime.now(KST)]
     alert_html = ""
     if alerts:
         items = "".join(
@@ -163,7 +168,7 @@ def build_show(s):
     sale = "".join(f"<tr><td>{E(a)}</td><td class='num'>{E(b)}</td></tr>" for a, b in s["sale"])
     links = "".join(f'<a class="btn" href="{E(u)}" rel="noopener">{E(t)}</a>' for t, u in s["links"])
     tips = "".join(f"<li>{E(t)}</li>" for t in s["tips"])
-    alert = f'<p class="alert" data-until="{E(s["alert"]["until"])}">Tickets: {E(s["alert"]["text"])}</p>' if s.get("alert") else ""
+    alert = f'<p class="alert" data-until="{E(s["alert"]["until"])}">Tickets: {E(s["alert"]["text"])}</p>' if s.get("alert") and datetime.datetime.fromisoformat(s["alert"]["until"]) > datetime.datetime.now(KST) else ""
     others = [o for o in sorted(SHOWS, key=lambda o: o["times"][0][0]) if o["slug"] != s["slug"]][:3]
     ld = {
         "@context": "https://schema.org", "@type": "Event", "name": s["title"],
@@ -240,7 +245,8 @@ def main():
     sm = "".join(f"<url><loc>{E(u)}</loc><lastmod>{E(SITE['updated'])}</lastmod></url>" for u in urls)
     write("sitemap.xml", f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{sm}</urlset>\n')
     write("robots.txt", f"User-agent: *\nAllow: /\nSitemap: {BASE}/sitemap.xml\n")
-    print(f"Built {len(urls)} pages.")
+    gone = len(ALL_SHOWS) - len(SHOWS)
+    print(f"Built {len(urls)} pages ({len(SHOWS)} upcoming shows, {gone} ended shows skipped). Date: {TODAY} KST")
 
 
 if __name__ == "__main__":

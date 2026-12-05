@@ -78,7 +78,11 @@
         "Bring the winning text message and your original ID. Photos or copies are not accepted.",
         "Entry is only from 17:30 to 18:30. If you arrive late, your seat is cancelled.",
         "Can't go? It airs live on KBS2 at 19:00 KST."
-      ]
+      ],
+      "sources": [
+        "https://www.topstarnews.net/news/articleView.html?idxno=16290513"
+      ],
+      "checked": "2026-12-05"
     },
     {
       "slug": "jaurim-midnight-express-seoul",
@@ -134,7 +138,11 @@
       ],
       "tips": [
         "Cancelling within 7 days of booking gets a full refund minus the booking fee. After that, fees rise as the show gets closer."
-      ]
+      ],
+      "sources": [
+        "https://nol.yanolja.com/ticket/products/26015207"
+      ],
+      "checked": "2026-12-05"
     },
     {
       "slug": "sbs-gayo-daejeon-2026",
@@ -188,7 +196,11 @@
         "Package times shown are when the audience session starts. The TV broadcast runs about 16:50–23:00 KST.",
         "Packages include a shuttle, which helps a lot because KINTEX is outside Seoul.",
         "Don't buy 'resale' audience tickets. Lottery seats can't be transferred."
-      ]
+      ],
+      "sources": [
+        "https://foxcg.com/2026-sbs-gayo-daejeon/"
+      ],
+      "checked": "2026-12-05"
     },
     {
       "slug": "jy-park-wet-concert-2026",
@@ -246,7 +258,11 @@
         "Verify your identity with your passport before booking on NOL World.",
         "Each person must book on their own NOL World account. Entry is only allowed if the booking name matches the ID.",
         "Only one queue per account. Opening a second browser closes the first."
-      ]
+      ],
+      "sources": [
+        "https://world.nol.com/en/ticket/products/26014222"
+      ],
+      "checked": "2026-12-05"
     },
     {
       "slug": "sung-si-kyung-year-end-concert-2026",
@@ -319,7 +335,12 @@
       "tips": [
         "Up to 4 tickets per person per show.",
         "Presale tickets are picked up at the venue, so bring your passport and come early."
-      ]
+      ],
+      "sources": [
+        "https://www.make2t.kr/2026/10/2026-sung-sikyung-year-end-concert-tickets.html",
+        "https://nol.yanolja.com/ticket/products/26015783"
+      ],
+      "checked": "2026-12-05"
     },
     {
       "slug": "simon-dominic-simon-says-concert",
@@ -372,7 +393,11 @@
       "tips": [
         "Up to 4 tickets per person per show.",
         "Paper tickets are mailed Dec 21–22 to Korean addresses. If you have no address in Korea, choose on-site pickup."
-      ]
+      ],
+      "sources": [
+        "https://nol.yanolja.com/ticket/places/25000247/products/26015319"
+      ],
+      "checked": "2026-12-05"
     },
     {
       "slug": "taeyeon-fly-in-seoul",
@@ -425,7 +450,11 @@
       "tips": [
         "General sale has opened. Check the page for cancelled seats, often released just after midnight KST.",
         "Global bookings need passport verification on Melon Ticket Global."
-      ]
+      ],
+      "sources": [
+        "https://www.make2t.kr/2026/11/2027-taeyeon-fly-seoul-tickets.html"
+      ],
+      "checked": "2026-12-05"
     },
     {
       "slug": "epik-high-concert-2027",
@@ -485,7 +514,11 @@
       ],
       "tips": [
         "If passport verification fails, contact Melon Ticket through 1:1 inquiry."
-      ]
+      ],
+      "sources": [
+        "https://ticket.melon.com/performance/index.htm?prodId=213943"
+      ],
+      "checked": "2026-12-05"
     },
     {
       "slug": "ive-show-what-i-am-encore-seoul",
@@ -551,7 +584,11 @@
       "alert": {
         "text": "Global fan club presale Dec 17, 20:00 KST. General sale Dec 18, 20:00 KST.",
         "until": "2026-12-18T20:00:00+09:00"
-      }
+      },
+      "sources": [
+        "https://ticket.melon.com/csoon/detail.htm?csoonId=13340"
+      ],
+      "checked": "2026-12-05"
     },
     {
       "slug": "hanteo-music-awards-2026",
@@ -582,7 +619,11 @@
       ],
       "tips": [
         "Winners are picked from Hanteo Chart data and global fan voting on WhoFan, Mnet Plus and Coogoong."
-      ]
+      ],
+      "sources": [
+        "https://www.xportsnews.com/article/2224528"
+      ],
+      "checked": "2026-12-05"
     }
   ]
 }
