@@ -1,5 +1,9 @@
 # Update log
 
+## 2026-12-07 (check)
+- Fixed: removed a KATSEYE tip about "certain dates" (the show has one date only), in all languages.
+- Fixed: home page description no longer says "this month".
+
 ## 2026-12-06 (daily run)
 - Feedback: 1 new form row (owner's "test", no message). Nothing to fix. No open issues.
 - Added: KATSEYE: THE WILDWORLD TOUR, KSPO DOME, Feb 4 2027 (NOL Ticket / NOL World).
