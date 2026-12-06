@@ -1,5 +1,13 @@
 # Update log
 
+## 2026-12-07 (daily run)
+- Feedback: no new form rows. No open issues.
+- Added: Stray Kids RUN IT SEOUL SPECIAL, Gocheok Sky Dome, Jan 1–2 2027 (NOL Ticket / NOL World now open). Global presale Dec 8, general sale Dec 9, 19:00 KST.
+- Added: iKON FANCONCERT FOUREVER HOMECOMING, Sejong University Daeyang Hall, Jan 9–10 2027 (NOL). General sale Dec 7, 20:00 KST.
+- Added venues: Gocheok Sky Dome, Sejong University Daeyang Hall.
+- Not added: NCT WISH Gocheok (already sold out, no booking page confirmed); trot tour (not K-pop).
+- Updated: none (other shows checked within 3 days, no other sale opens in 7 days). Removed: none.
+
 ## 2026-12-07 (check)
 - Fixed: removed a KATSEYE tip about "certain dates" (the show has one date only), in all languages.
 - Fixed: home page description no longer says "this month".

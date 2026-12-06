@@ -93,6 +93,36 @@
           "subway": "Bukan gedung KBS di Yeouido. Cari 'KBS아레나' di Naver Map atau KakaoMap untuk rute terbaik."
         }
       }
+    },
+    "gocheok": {
+      "name": "Gocheok Sky Dome",
+      "ko": "고척스카이돔",
+      "addr": "430 Gyeongin-ro, Guro-gu, Seoul",
+      "addr_ko": "서울 구로구 경인로 430",
+      "subway": "Guil Station (Line 1), exit 2, then about a 5-minute walk.",
+      "tr": {
+        "vi": {
+          "subway": "Ga Guil (tuyến 1), lối ra 2, rồi đi bộ khoảng 5 phút."
+        },
+        "id": {
+          "subway": "Stasiun Guil (jalur 1), pintu keluar 2, lalu jalan kaki sekitar 5 menit."
+        }
+      }
+    },
+    "sejong": {
+      "name": "Sejong University Daeyang Hall",
+      "ko": "세종대학교 대양홀",
+      "addr": "209 Neungdong-ro, Gwangjin-gu, Seoul",
+      "addr_ko": "서울 광진구 능동로 209",
+      "subway": "Children's Grand Park Station (Line 7), exit 6, then about a 5-minute walk to the campus.",
+      "tr": {
+        "vi": {
+          "subway": "Ga Children's Grand Park (tuyến 7), lối ra 6, rồi đi bộ khoảng 5 phút tới trường."
+        },
+        "id": {
+          "subway": "Stasiun Children's Grand Park (jalur 7), pintu keluar 6, lalu jalan kaki sekitar 5 menit ke kampus."
+        }
+      }
     }
   },
   "shows": [
@@ -735,6 +765,179 @@
       }
     },
     {
+      "slug": "stray-kids-run-it-seoul-special-2027",
+      "who": "Stray Kids",
+      "title": "Stray Kids World Tour 〈RUN IT SEOUL SPECIAL〉",
+      "type": "Concert",
+      "venue": "gocheok",
+      "times": [
+        [
+          "2027-01-01",
+          "18:00"
+        ],
+        [
+          "2027-01-02",
+          "17:00"
+        ]
+      ],
+      "lineup": "Stray Kids bring their RUN IT world tour back to Seoul for two New Year shows at Gocheok Sky Dome.",
+      "prices": [
+        [
+          "SR seat",
+          "₩165,000"
+        ],
+        [
+          "R seat",
+          "₩143,000"
+        ],
+        [
+          "S seat",
+          "₩132,000"
+        ]
+      ],
+      "buy": "Sold on NOL Ticket. Foreign fans can book on the English NOL World site.",
+      "links": [
+        [
+          "Buy on NOL World (English)",
+          "https://world.nol.com/en/ticket/products/26016788"
+        ],
+        [
+          "NOL Ticket (Korean)",
+          "https://nol.yanolja.com/ticket/products/26016788"
+        ]
+      ],
+      "sale": [
+        [
+          "Fan club check",
+          "Dec 1 17:00 – Dec 6 23:59 KST (closed)"
+        ],
+        [
+          "Fan club presale (Korean page)",
+          "Dec 7, 2026 19:00–23:59 KST"
+        ],
+        [
+          "Fan club presale (global page)",
+          "Dec 8, 2026 19:00–23:59 KST"
+        ],
+        [
+          "General sale",
+          "Dec 9, 2026 19:00 KST"
+        ]
+      ],
+      "tips": [
+        "The fan club presale only works on the page where you did the fan club check. Checked on NOL World? Buy on Dec 8.",
+        "Presale is 1 ticket per person per show. General sale is 2 per show, counting presale tickets.",
+        "Book in your own name: the buyer must be the person who attends.",
+        "Bank transfer is not accepted. Ages 7 and up."
+      ],
+      "alert": {
+        "text": "Global fan club presale Dec 8, 19:00 KST. General sale Dec 9, 19:00 KST.",
+        "until": "2026-12-09T19:00:00+09:00"
+      },
+      "sources": [
+        "https://nol.yanolja.com/ticket/products/26016788",
+        "https://world.nol.com/en/ticket/products/26016788",
+        "https://sports.khan.co.kr/en/article/202611250900007"
+      ],
+      "checked": "2026-12-07",
+      "tr": {
+        "vi": {
+          "lineup": "Stray Kids đưa world tour RUN IT trở lại Seoul với hai đêm diễn đầu năm mới tại Gocheok Sky Dome.",
+          "buy": "Vé bán trên NOL Ticket. Fan nước ngoài có thể đặt vé trên trang tiếng Anh NOL World.",
+          "links": [
+            "Mua trên NOL World (tiếng Anh)",
+            "NOL Ticket (tiếng Hàn)"
+          ],
+          "prices": [
+            [
+              "Ghế SR",
+              "₩165,000"
+            ],
+            [
+              "Ghế R",
+              "₩143,000"
+            ],
+            [
+              "Ghế S",
+              "₩132,000"
+            ]
+          ],
+          "sale": [
+            [
+              "Xác minh fan club",
+              "1/12 17:00 – 6/12 23:59 KST (đã đóng)"
+            ],
+            [
+              "Mua trước fan club (trang tiếng Hàn)",
+              "7/12/2026 19:00–23:59 KST"
+            ],
+            [
+              "Mua trước fan club (trang global)",
+              "8/12/2026 19:00–23:59 KST"
+            ],
+            [
+              "Mở bán chung",
+              "9/12/2026 19:00 KST"
+            ]
+          ],
+          "tips": [
+            "Suất mua trước chỉ dùng được trên trang bạn đã xác minh fan club. Xác minh trên NOL World thì mua ngày 8/12 nhé.",
+            "Mua trước: 1 vé mỗi người mỗi đêm. Mở bán chung: 2 vé mỗi đêm, tính cả vé mua trước.",
+            "Đặt vé bằng tên của chính bạn: người mua phải là người đi xem.",
+            "Không nhận chuyển khoản ngân hàng. Từ 7 tuổi trở lên."
+          ],
+          "alert": "Mua trước fan club (global) 8/12, 19:00 KST. Mở bán chung 9/12, 19:00 KST."
+        },
+        "id": {
+          "lineup": "Stray Kids membawa world tour RUN IT kembali ke Seoul untuk dua konser Tahun Baru di Gocheok Sky Dome.",
+          "buy": "Dijual di NOL Ticket. Fans luar negeri bisa pesan lewat situs NOL World berbahasa Inggris.",
+          "links": [
+            "Beli di NOL World (Inggris)",
+            "NOL Ticket (Korea)"
+          ],
+          "prices": [
+            [
+              "Kursi SR",
+              "₩165,000"
+            ],
+            [
+              "Kursi R",
+              "₩143,000"
+            ],
+            [
+              "Kursi S",
+              "₩132,000"
+            ]
+          ],
+          "sale": [
+            [
+              "Verifikasi fan club",
+              "1 Des 17:00 – 6 Des 23:59 KST (sudah tutup)"
+            ],
+            [
+              "Presale fan club (halaman Korea)",
+              "7 Des 2026 19:00–23:59 KST"
+            ],
+            [
+              "Presale fan club (halaman global)",
+              "8 Des 2026 19:00–23:59 KST"
+            ],
+            [
+              "Penjualan umum",
+              "9 Des 2026 19:00 KST"
+            ]
+          ],
+          "tips": [
+            "Presale hanya bisa dipakai di halaman tempat kamu verifikasi fan club. Verifikasi di NOL World? Belilah tanggal 8 Des.",
+            "Presale 1 tiket per orang per show. Penjualan umum 2 tiket per show, termasuk tiket presale.",
+            "Pesan atas nama sendiri: pembeli harus orang yang menonton.",
+            "Tidak bisa bayar lewat transfer bank. Usia 7 tahun ke atas."
+          ],
+          "alert": "Presale fan club global 8 Des, 19:00 KST. Penjualan umum 9 Des, 19:00 KST."
+        }
+      }
+    },
+    {
       "slug": "simon-dominic-simon-says-concert",
       "who": "Simon Dominic",
       "title": "SIMON DOMINIC 1ST CONCERT 〈SIMON SAYS〉",
@@ -855,6 +1058,136 @@
             "Maksimal 4 tiket per orang per pertunjukan.",
             "Tiket fisik dikirim 21–22 Des ke alamat di Korea. Kalau tidak punya alamat di Korea, pilih ambil di lokasi."
           ]
+        }
+      }
+    },
+    {
+      "slug": "ikon-fourever-homecoming-seoul-2027",
+      "who": "iKON",
+      "title": "iKON FANCONCERT in SEOUL -FOUREVER HOMECOMING-",
+      "type": "Fan meeting",
+      "venue": "sejong",
+      "times": [
+        [
+          "2027-01-09",
+          "17:00"
+        ],
+        [
+          "2027-01-10",
+          "16:00"
+        ]
+      ],
+      "lineup": "iKON hold a fan concert in Seoul for their fans, iKONIC. Runs about 120 minutes.",
+      "prices": [
+        [
+          "VIP",
+          "₩165,000"
+        ],
+        [
+          "R seat",
+          "₩132,000"
+        ]
+      ],
+      "buy": "Sold on NOL Ticket. Foreign fans can book on the English NOL World site.",
+      "links": [
+        [
+          "Buy on NOL World (English)",
+          "https://world.nol.com/en/ticket/products/26017099"
+        ],
+        [
+          "NOL Ticket (Korean)",
+          "https://nol.yanolja.com/ticket/products/26017099"
+        ]
+      ],
+      "sale": [
+        [
+          "Fan club presale (iKONIC)",
+          "Dec 2 20:00 – Dec 5 23:59 KST (closed)"
+        ],
+        [
+          "General sale",
+          "Dec 7, 2026 20:00 KST – Jan 8, 2027 17:00 KST"
+        ]
+      ],
+      "tips": [
+        "The general sale sells the seats left after the fan club presale, so pick seats fast at 20:00 KST.",
+        "Some prices apply only to certain dates. Check the price list on the booking page before you pay."
+      ],
+      "alert": {
+        "text": "General sale Dec 7, 20:00 KST.",
+        "until": "2026-12-07T20:00:00+09:00"
+      },
+      "sources": [
+        "https://nol.yanolja.com/ticket/products/26017099",
+        "https://world.nol.com/en/ticket/products/26017099"
+      ],
+      "checked": "2026-12-07",
+      "tr": {
+        "vi": {
+          "lineup": "iKON tổ chức fan concert tại Seoul dành cho fan iKONIC. Khoảng 120 phút.",
+          "buy": "Vé bán trên NOL Ticket. Fan nước ngoài có thể đặt vé trên trang tiếng Anh NOL World.",
+          "links": [
+            "Mua trên NOL World (tiếng Anh)",
+            "NOL Ticket (tiếng Hàn)"
+          ],
+          "prices": [
+            [
+              "VIP",
+              "₩165,000"
+            ],
+            [
+              "Ghế R",
+              "₩132,000"
+            ]
+          ],
+          "sale": [
+            [
+              "Mua trước fan club (iKONIC)",
+              "2/12 20:00 – 5/12 23:59 KST (đã đóng)"
+            ],
+            [
+              "Mở bán chung",
+              "7/12/2026 20:00 KST – 8/1/2027 17:00 KST"
+            ]
+          ],
+          "tips": [
+            "Đợt mở bán chung chỉ còn những ghế dư sau đợt mua trước, nên hãy chọn ghế thật nhanh lúc 20:00 KST.",
+            "Một số mức giá chỉ áp dụng cho vài ngày nhất định. Xem bảng giá trên trang đặt vé trước khi thanh toán."
+          ],
+          "alert": "Mở bán chung 7/12, 20:00 KST."
+        },
+        "id": {
+          "lineup": "iKON menggelar fan concert di Seoul untuk para iKONIC. Sekitar 120 menit.",
+          "buy": "Dijual di NOL Ticket. Fans luar negeri bisa pesan lewat situs NOL World berbahasa Inggris.",
+          "links": [
+            "Beli di NOL World (Inggris)",
+            "NOL Ticket (Korea)"
+          ],
+          "prices": [
+            [
+              "VIP",
+              "₩165,000"
+            ],
+            [
+              "Kursi R",
+              "₩132,000"
+            ]
+          ],
+          "sale": [
+            [
+              "Presale fan club (iKONIC)",
+              "2 Des 20:00 – 5 Des 23:59 KST (sudah tutup)"
+            ],
+            [
+              "Penjualan umum",
+              "7 Des 2026 20:00 KST – 8 Jan 2027 17:00 KST"
+            ]
+          ],
+          "tips": [
+            "Penjualan umum menjual kursi sisa setelah presale fan club, jadi pilih kursi secepatnya pukul 20:00 KST.",
+            "Beberapa harga hanya berlaku untuk tanggal tertentu. Cek daftar harga di halaman pemesanan sebelum bayar."
+          ],
+          "alert": "Penjualan umum 7 Des, 20:00 KST."
         }
       }
     },
