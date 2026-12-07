@@ -123,6 +123,21 @@
           "subway": "Stasiun Children's Grand Park (jalur 7), pintu keluar 6, lalu jalan kaki sekitar 5 menit ke kampus."
         }
       }
+    },
+    "inspire": {
+      "name": "NAVER ARENA at INSPIRE",
+      "ko": "인스파이어 아레나",
+      "addr": "127 Gonghangmunhwa-ro, Jung-gu, Incheon (next to Incheon Airport, 1.5–2 hours from central Seoul)",
+      "addr_ko": "인천 중구 공항문화로 127",
+      "subway": "No subway stop at the arena. Take AREX to Incheon Airport, then the free INSPIRE shuttle: Terminal 1 near arrivals exit 3, Terminal 2 between exits 4 and 5.",
+      "tr": {
+        "vi": {
+          "subway": "Không có ga tàu điện ngầm ngay tại arena. Đi AREX đến sân bay Incheon, rồi bắt xe buýt miễn phí của INSPIRE: Nhà ga 1 gần lối ra 3 sảnh đến, Nhà ga 2 giữa lối ra 4 và 5."
+        },
+        "id": {
+          "subway": "Tidak ada stasiun subway di arena. Naik AREX ke Bandara Incheon, lalu naik shuttle gratis INSPIRE: Terminal 1 dekat pintu keluar 3 kedatangan, Terminal 2 di antara pintu keluar 4 dan 5."
+        }
+      }
     }
   },
   "shows": [
@@ -166,7 +181,7 @@
       "sources": [
         "https://www.topstarnews.net/news/articleView.html?idxno=16290513"
       ],
-      "checked": "2026-12-05",
+      "checked": "2026-12-08",
       "tr": {
         "vi": {
           "lineup": "Đã công bố Kim Jae-joong, CL, MAMAMOO, Soyeon, TXT, NMIXX, A2O MAY và nhiều nghệ sĩ khác.",
@@ -281,7 +296,7 @@
         "https://nol.yanolja.com/ticket/products/26015207",
         "https://world.nol.com/en/ticket/products/26015207"
       ],
-      "checked": "2026-12-05",
+      "checked": "2026-12-08",
       "tr": {
         "vi": {
           "lineup": "Ban nhạc rock huyền thoại của Hàn Quốc, ba đêm ở Seoul. Khoảng 120 phút, từ 8 tuổi.",
@@ -399,7 +414,7 @@
         "https://foxcg.com/2026-sbs-gayo-daejeon/",
         "https://www.trazy.com/experience/detail/2026-sbs-gayo-daejeon-music-award"
       ],
-      "checked": "2026-12-05",
+      "checked": "2026-12-08",
       "tr": {
         "vi": {
           "lineup": "44 nghệ sĩ trong hai ngày. Ngày 1 có BoA, Yunho, NCT 127, TXT, ENHYPEN và IVE. Ngày 2 có SHINee, Stray Kids, ATEEZ và TREASURE.",
@@ -525,7 +540,7 @@
       "sources": [
         "https://world.nol.com/en/ticket/products/26014222"
       ],
-      "checked": "2026-12-05",
+      "checked": "2026-12-08",
       "tr": {
         "vi": {
           "lineup": "Nhà sáng lập JYP Entertainment trình diễn dịp Giáng sinh. Từ 7 tuổi.",
@@ -672,7 +687,7 @@
         "https://nol.yanolja.com/ticket/products/26015783",
         "https://world.nol.com/en/ticket/products/26015783"
       ],
-      "checked": "2026-12-05",
+      "checked": "2026-12-08",
       "tr": {
         "vi": {
           "lineup": "Đêm diễn cuối năm nổi tiếng của 'ông hoàng ballad'. Đêm 31/12 đếm ngược sang năm mới. Hơn 120 phút.",
@@ -839,7 +854,7 @@
         "https://world.nol.com/en/ticket/products/26016788",
         "https://sports.khan.co.kr/en/article/202611250900007"
       ],
-      "checked": "2026-12-07",
+      "checked": "2026-12-08",
       "tr": {
         "vi": {
           "lineup": "Stray Kids đưa world tour RUN IT trở lại Seoul với hai đêm diễn đầu năm mới tại Gocheok Sky Dome.",
@@ -993,7 +1008,7 @@
         "https://nol.yanolja.com/ticket/places/25000247/products/26015319",
         "https://world.nol.com/en/ticket/products/26015319"
       ],
-      "checked": "2026-12-05",
+      "checked": "2026-12-08",
       "tr": {
         "vi": {
           "lineup": "Concert solo đầu tiên của rapper. Khoảng 120 phút, từ 7 tuổi.",
@@ -1110,18 +1125,13 @@
         ]
       ],
       "tips": [
-        "The general sale sells the seats left after the fan club presale, so pick seats fast at 20:00 KST.",
         "Some prices apply only to certain dates. Check the price list on the booking page before you pay."
       ],
-      "alert": {
-        "text": "General sale Dec 7, 20:00 KST.",
-        "until": "2026-12-07T20:00:00+09:00"
-      },
       "sources": [
         "https://nol.yanolja.com/ticket/products/26017099",
         "https://world.nol.com/en/ticket/products/26017099"
       ],
-      "checked": "2026-12-07",
+      "checked": "2026-12-08",
       "tr": {
         "vi": {
           "lineup": "iKON tổ chức fan concert tại Seoul dành cho fan iKONIC. Khoảng 120 phút.",
@@ -1151,10 +1161,8 @@
             ]
           ],
           "tips": [
-            "Đợt mở bán chung chỉ còn những ghế dư sau đợt mua trước, nên hãy chọn ghế thật nhanh lúc 20:00 KST.",
             "Một số mức giá chỉ áp dụng cho vài ngày nhất định. Xem bảng giá trên trang đặt vé trước khi thanh toán."
-          ],
-          "alert": "Mở bán chung 7/12, 20:00 KST."
+          ]
         },
         "id": {
           "lineup": "iKON menggelar fan concert di Seoul untuk para iKONIC. Sekitar 120 menit.",
@@ -1184,10 +1192,8 @@
             ]
           ],
           "tips": [
-            "Penjualan umum menjual kursi sisa setelah presale fan club, jadi pilih kursi secepatnya pukul 20:00 KST.",
             "Beberapa harga hanya berlaku untuk tanggal tertentu. Cek daftar harga di halaman pemesanan sebelum bayar."
-          ],
-          "alert": "Penjualan umum 7 Des, 20:00 KST."
+          ]
         }
       }
     },
@@ -1246,7 +1252,7 @@
       "sources": [
         "https://www.make2t.kr/2026/11/2027-taeyeon-fly-seoul-tickets.html"
       ],
-      "checked": "2026-12-05",
+      "checked": "2026-12-08",
       "tr": {
         "vi": {
           "lineup": "Giọng ca chính của Girls' Generation mở màn tour châu Á mới tại Seoul.",
@@ -1368,7 +1374,7 @@
       "sources": [
         "https://ticket.melon.com/performance/index.htm?prodId=213943"
       ],
-      "checked": "2026-12-05",
+      "checked": "2026-12-08",
       "tr": {
         "vi": {
           "lineup": "Lần đầu Epik High diễn ở KSPO DOME. Khoảng 120 phút, từ 12 tuổi.",
@@ -1443,6 +1449,149 @@
       }
     },
     {
+      "slug": "ateez-zero-to-all-incheon-2027",
+      "who": "ATEEZ",
+      "title": "2027 ATEEZ WORLD TOUR [ZERO TO ALL] IN INCHEON",
+      "type": "Concert",
+      "venue": "inspire",
+      "times": [
+        [
+          "2027-01-22",
+          "19:00"
+        ],
+        [
+          "2027-01-23",
+          "17:00"
+        ],
+        [
+          "2027-01-24",
+          "16:00"
+        ]
+      ],
+      "lineup": "ATEEZ kick off their 2027 ZERO TO ALL world tour with three shows at NAVER ARENA at INSPIRE, next to Incheon Airport.",
+      "prices": [
+        [
+          "Sailor seat",
+          "₩209,000"
+        ],
+        [
+          "General seat",
+          "₩165,000"
+        ]
+      ],
+      "buy": "Sold on NOL Ticket. Foreign fans can book on the English NOL World site.",
+      "links": [
+        [
+          "Buy on NOL World (English)",
+          "https://world.nol.com/en/ticket/products/26015983"
+        ],
+        [
+          "NOL Ticket (Korean)",
+          "https://nol.yanolja.com/ticket/products/26015983"
+        ]
+      ],
+      "sale": [
+        [
+          "Global ATINY presale",
+          "Dec 7, 2026 20:00–23:59 KST (closed)"
+        ],
+        [
+          "General sale",
+          "Dec 8, 2026 20:00 KST"
+        ]
+      ],
+      "tips": [
+        "Sign up for NOL World and verify your ID with your passport before 20:00. A Korean passport can't be used on the global site.",
+        "General sale is 2 tickets per person per show, counting any presale ticket.",
+        "Sections 202, 214 and 314 are held back for now. Their sale date will be announced later.",
+        "The arena is by Incheon Airport, not in Seoul. After the show the free shuttle only goes to Terminal 2 and taxis are hard to find, so plan your way back."
+      ],
+      "alert": {
+        "text": "General sale Dec 8, 20:00 KST.",
+        "until": "2026-12-08T20:00:00+09:00"
+      },
+      "sources": [
+        "https://nol.yanolja.com/ticket/products/26015983",
+        "https://world.nol.com/en/ticket/products/26015983",
+        "https://www.koreajoongangdaily.com/entertainment/ateez-to-open-2027-zero-to-all-world-tour-in-incheonnbsp/12913665",
+        "https://world.nol.com/en/content/pois/ab02dd97-2eb9-48b8-aa3a-d19c34730d46",
+        "https://blog.trazy.com/guide-to-inspire-entertainment-resort-in-incheon/"
+      ],
+      "checked": "2026-12-08",
+      "tr": {
+        "vi": {
+          "lineup": "ATEEZ mở màn world tour ZERO TO ALL 2027 bằng ba đêm diễn tại NAVER ARENA at INSPIRE, ngay cạnh sân bay Incheon.",
+          "buy": "Vé bán trên NOL Ticket. Fan nước ngoài có thể đặt vé trên trang tiếng Anh NOL World.",
+          "links": [
+            "Mua trên NOL World (tiếng Anh)",
+            "NOL Ticket (tiếng Hàn)"
+          ],
+          "prices": [
+            [
+              "Ghế Sailor",
+              "₩209,000"
+            ],
+            [
+              "Ghế thường",
+              "₩165,000"
+            ]
+          ],
+          "sale": [
+            [
+              "Mua trước cho ATINY toàn cầu",
+              "7/12/2026 20:00–23:59 KST (đã đóng)"
+            ],
+            [
+              "Mở bán chung",
+              "8/12/2026 20:00 KST"
+            ]
+          ],
+          "tips": [
+            "Hãy đăng ký NOL World và xác minh danh tính bằng hộ chiếu trước 20:00. Hộ chiếu Hàn Quốc không dùng được trên trang toàn cầu.",
+            "Đợt mở bán chung tối đa 2 vé mỗi người cho mỗi đêm, tính cả vé đã mua ở đợt trước.",
+            "Khu 202, 214 và 314 tạm thời chưa bán. Ngày mở bán sẽ được thông báo sau.",
+            "Arena nằm cạnh sân bay Incheon, không phải ở Seoul. Sau buổi diễn, xe buýt miễn phí chỉ về Nhà ga 2 và rất khó bắt taxi, nên hãy tính trước đường về."
+          ],
+          "alert": "Mở bán chung 8/12, 20:00 KST."
+        },
+        "id": {
+          "lineup": "ATEEZ membuka world tour ZERO TO ALL 2027 dengan tiga konser di NAVER ARENA at INSPIRE, tepat di sebelah Bandara Incheon.",
+          "buy": "Dijual di NOL Ticket. Fans luar negeri bisa pesan lewat situs NOL World berbahasa Inggris.",
+          "links": [
+            "Beli di NOL World (Inggris)",
+            "NOL Ticket (Korea)"
+          ],
+          "prices": [
+            [
+              "Kursi Sailor",
+              "₩209,000"
+            ],
+            [
+              "Kursi umum",
+              "₩165,000"
+            ]
+          ],
+          "sale": [
+            [
+              "Presale ATINY global",
+              "7 Des 2026 20:00–23:59 KST (sudah tutup)"
+            ],
+            [
+              "Penjualan umum",
+              "8 Des 2026 20:00 KST"
+            ]
+          ],
+          "tips": [
+            "Daftar NOL World dan verifikasi identitas dengan paspor sebelum pukul 20:00. Paspor Korea tidak bisa dipakai di situs global.",
+            "Penjualan umum maksimal 2 tiket per orang per konser, termasuk tiket presale.",
+            "Section 202, 214 dan 314 belum dijual. Jadwal penjualannya diumumkan nanti.",
+            "Arena ada di dekat Bandara Incheon, bukan di Seoul. Setelah konser, shuttle gratis hanya ke Terminal 2 dan taksi susah dicari, jadi rencanakan jalan pulang."
+          ],
+          "alert": "Penjualan umum 8 Des, 20:00 KST."
+        }
+      }
+    },
+    {
       "slug": "ive-show-what-i-am-encore-seoul",
       "who": "IVE",
       "title": "IVE WORLD TOUR 〈SHOW WHAT I AM〉 ENCORE",
@@ -1507,7 +1656,7 @@
       "sources": [
         "https://ticket.melon.com/csoon/detail.htm?csoonId=13340"
       ],
-      "checked": "2026-12-05",
+      "checked": "2026-12-08",
       "tr": {
         "vi": {
           "lineup": "IVE khép lại world tour tại quê nhà Seoul. Khoảng 120 phút.",
@@ -1620,7 +1769,7 @@
       "sources": [
         "https://www.xportsnews.com/article/2224528"
       ],
-      "checked": "2026-12-05",
+      "checked": "2026-12-08",
       "tr": {
         "vi": {
           "lineup": "Lễ trao giải mở màn H-CON 2027, lễ hội âm nhạc ba ngày tại KINTEX (29–31/1). Chưa công bố nghệ sĩ biểu diễn.",

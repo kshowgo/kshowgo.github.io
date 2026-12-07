@@ -1,5 +1,14 @@
 # Update log
 
+## 2026-12-08 (daily run)
+- Feedback: no new form rows. No open issues.
+- Added: ATEEZ ZERO TO ALL IN INCHEON, NAVER ARENA at INSPIRE, Jan 22–24 2027 (NOL Ticket / NOL World). General sale Dec 8, 20:00 KST.
+- Added venue: NAVER ARENA at INSPIRE (Incheon).
+- Updated: iKON fan concert, removed the sale alert and the "pick seats at 20:00" tip (general sale opened Dec 7).
+- Re-checked with no changes: KBS Song Festival, Jaurim, SBS Gayo Daejeon, J.Y. Park, Sung Si-kyung, Simon Dominic, TAEYEON, Epik High, IVE, Hanteo, Stray Kids.
+- Not added: ZEROBASEONE Seoul (Feb 5–7 2027, no venue or ticket site yet); EXO-KASE fancon and Lee Junho fan concert (could not confirm booking pages today).
+- Removed: none.
+
 ## 2026-12-07 (daily run)
 - Feedback: no new form rows. No open issues.
 - Added: Stray Kids RUN IT SEOUL SPECIAL, Gocheok Sky Dome, Jan 1–2 2027 (NOL Ticket / NOL World now open). Global presale Dec 8, general sale Dec 9, 19:00 KST.
