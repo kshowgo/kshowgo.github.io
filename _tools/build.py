@@ -290,7 +290,6 @@ def ticket(s, lang):
     <div class="meta"><span>{E(v['name'])} <span class="ko">{E(v['ko'])}</span></span><span>{E(span(s, lang))}</span></div>
     {alert_html(s, lang)}
   </div>
-  <div class="art" aria-hidden="true"><span>{E(s['who'])}</span></div>
   <div class="stub"><span class="mon">{E(L['mon'][a.month-1])}</span><span class="day">{a.day}</span><span class="go">{E(L['details'])}</span></div>
 </a>"""
 
