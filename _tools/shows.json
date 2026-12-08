@@ -828,11 +828,11 @@
         ],
         [
           "Fan club presale (Korean page)",
-          "Dec 7, 2026 19:00–23:59 KST"
+          "Dec 7, 2026 19:00–23:59 KST (closed)"
         ],
         [
           "Fan club presale (global page)",
-          "Dec 8, 2026 19:00–23:59 KST"
+          "Dec 8, 2026 19:00–23:59 KST (closed)"
         ],
         [
           "General sale",
@@ -840,13 +840,12 @@
         ]
       ],
       "tips": [
-        "The fan club presale only works on the page where you did the fan club check. Checked on NOL World? Buy on Dec 8.",
         "Presale is 1 ticket per person per show. General sale is 2 per show, counting presale tickets.",
         "Book in your own name: the buyer must be the person who attends.",
         "Bank transfer is not accepted. Ages 7 and up."
       ],
       "alert": {
-        "text": "Global fan club presale Dec 8, 19:00 KST. General sale Dec 9, 19:00 KST.",
+        "text": "General sale Dec 9, 19:00 KST.",
         "until": "2026-12-09T19:00:00+09:00"
       },
       "sources": [
@@ -854,7 +853,7 @@
         "https://world.nol.com/en/ticket/products/26016788",
         "https://sports.khan.co.kr/en/article/202611250900007"
       ],
-      "checked": "2026-12-08",
+      "checked": "2026-12-09",
       "tr": {
         "vi": {
           "lineup": "Stray Kids đưa world tour RUN IT trở lại Seoul với hai đêm diễn đầu năm mới tại Gocheok Sky Dome.",
@@ -884,11 +883,11 @@
             ],
             [
               "Mua trước fan club (trang tiếng Hàn)",
-              "7/12/2026 19:00–23:59 KST"
+              "7/12/2026 19:00–23:59 KST (đã đóng)"
             ],
             [
               "Mua trước fan club (trang global)",
-              "8/12/2026 19:00–23:59 KST"
+              "8/12/2026 19:00–23:59 KST (đã đóng)"
             ],
             [
               "Mở bán chung",
@@ -896,12 +895,11 @@
             ]
           ],
           "tips": [
-            "Suất mua trước chỉ dùng được trên trang bạn đã xác minh fan club. Xác minh trên NOL World thì mua ngày 8/12 nhé.",
             "Mua trước: 1 vé mỗi người mỗi đêm. Mở bán chung: 2 vé mỗi đêm, tính cả vé mua trước.",
             "Đặt vé bằng tên của chính bạn: người mua phải là người đi xem.",
             "Không nhận chuyển khoản ngân hàng. Từ 7 tuổi trở lên."
           ],
-          "alert": "Mua trước fan club (global) 8/12, 19:00 KST. Mở bán chung 9/12, 19:00 KST."
+          "alert": "Mở bán chung 9/12, 19:00 KST."
         },
         "id": {
           "lineup": "Stray Kids membawa world tour RUN IT kembali ke Seoul untuk dua konser Tahun Baru di Gocheok Sky Dome.",
@@ -931,11 +929,11 @@
             ],
             [
               "Presale fan club (halaman Korea)",
-              "7 Des 2026 19:00–23:59 KST"
+              "7 Des 2026 19:00–23:59 KST (sudah tutup)"
             ],
             [
               "Presale fan club (halaman global)",
-              "8 Des 2026 19:00–23:59 KST"
+              "8 Des 2026 19:00–23:59 KST (sudah tutup)"
             ],
             [
               "Penjualan umum",
@@ -943,12 +941,11 @@
             ]
           ],
           "tips": [
-            "Presale hanya bisa dipakai di halaman tempat kamu verifikasi fan club. Verifikasi di NOL World? Belilah tanggal 8 Des.",
             "Presale 1 tiket per orang per show. Penjualan umum 2 tiket per show, termasuk tiket presale.",
             "Pesan atas nama sendiri: pembeli harus orang yang menonton.",
             "Tidak bisa bayar lewat transfer bank. Usia 7 tahun ke atas."
           ],
-          "alert": "Presale fan club global 8 Des, 19:00 KST. Penjualan umum 9 Des, 19:00 KST."
+          "alert": "Penjualan umum 9 Des, 19:00 KST."
         }
       }
     },
@@ -1193,6 +1190,119 @@
           ],
           "tips": [
             "Beberapa harga hanya berlaku untuk tanggal tertentu. Cek daftar harga di halaman pemesanan sebelum bayar."
+          ]
+        }
+      }
+    },
+    {
+      "slug": "super-junior-de-destival-incheon-2027",
+      "who": "SUPER JUNIOR-D&E",
+      "title": "2027 SUPER JUNIOR-D&E LIVE TOUR D&ESTIVAL: The 15/15",
+      "type": "Concert",
+      "venue": "inspire",
+      "times": [
+        [
+          "2027-01-09",
+          "18:00"
+        ],
+        [
+          "2027-01-10",
+          "16:00"
+        ]
+      ],
+      "lineup": "Donghae and Eunhyuk of SUPER JUNIOR start their 2027 D&ESTIVAL tour with two shows at NAVER ARENA at INSPIRE in Incheon.",
+      "prices": [
+        [
+          "VIP seat",
+          "₩198,000"
+        ],
+        [
+          "General seat",
+          "₩168,000"
+        ]
+      ],
+      "buy": "Sold on NOL Ticket. Foreign fans can book on the English NOL World site.",
+      "links": [
+        [
+          "Buy on NOL World (English)",
+          "https://world.nol.com/en/ticket/products/26016656"
+        ],
+        [
+          "NOL Ticket (Korean)",
+          "https://nol.yanolja.com/ticket/products/26016656"
+        ]
+      ],
+      "sale": [
+        [
+          "Sale dates",
+          "Not announced yet"
+        ]
+      ],
+      "tips": [
+        "The show runs about 2 hours. Ages 7 and up.",
+        "The arena is by Incheon Airport, not in Seoul. Plan your way back before the show ends."
+      ],
+      "sources": [
+        "https://nol.yanolja.com/ticket/products/26016656",
+        "https://world.nol.com/en/ticket/products/26016656",
+        "https://www.soompi.com/article/1880039wpp/2027-k-pop-tour-masterlist-concerts-fan-meetings-and-more"
+      ],
+      "checked": "2026-12-09",
+      "tr": {
+        "vi": {
+          "lineup": "Donghae và Eunhyuk của SUPER JUNIOR mở màn tour D&ESTIVAL 2027 bằng hai đêm diễn tại NAVER ARENA at INSPIRE ở Incheon.",
+          "buy": "Vé bán trên NOL Ticket. Fan nước ngoài có thể đặt vé trên trang tiếng Anh NOL World.",
+          "links": [
+            "Mua trên NOL World (tiếng Anh)",
+            "NOL Ticket (tiếng Hàn)"
+          ],
+          "prices": [
+            [
+              "Ghế VIP",
+              "₩198,000"
+            ],
+            [
+              "Ghế thường",
+              "₩168,000"
+            ]
+          ],
+          "sale": [
+            [
+              "Ngày mở bán",
+              "Chưa công bố"
+            ]
+          ],
+          "tips": [
+            "Buổi diễn dài khoảng 2 tiếng. Từ 7 tuổi trở lên.",
+            "Arena nằm cạnh sân bay Incheon, không phải ở Seoul. Hãy tính trước đường về trước khi buổi diễn kết thúc."
+          ]
+        },
+        "id": {
+          "lineup": "Donghae dan Eunhyuk dari SUPER JUNIOR membuka tur D&ESTIVAL 2027 dengan dua konser di NAVER ARENA at INSPIRE, Incheon.",
+          "buy": "Dijual di NOL Ticket. Fans luar negeri bisa pesan lewat situs NOL World berbahasa Inggris.",
+          "links": [
+            "Beli di NOL World (Inggris)",
+            "NOL Ticket (Korea)"
+          ],
+          "prices": [
+            [
+              "Kursi VIP",
+              "₩198,000"
+            ],
+            [
+              "Kursi umum",
+              "₩168,000"
+            ]
+          ],
+          "sale": [
+            [
+              "Tanggal penjualan",
+              "Belum diumumkan"
+            ]
+          ],
+          "tips": [
+            "Konser berlangsung sekitar 2 jam. Usia 7 tahun ke atas.",
+            "Arena ada di dekat Bandara Incheon, bukan di Seoul. Rencanakan jalan pulang sebelum konser selesai."
           ]
         }
       }
@@ -1501,15 +1611,11 @@
         ]
       ],
       "tips": [
-        "Sign up for NOL World and verify your ID with your passport before 20:00. A Korean passport can't be used on the global site.",
+        "To book on NOL World, verify your ID with your passport first. A Korean passport can't be used on the global site.",
         "General sale is 2 tickets per person per show, counting any presale ticket.",
         "Sections 202, 214 and 314 are held back for now. Their sale date will be announced later.",
         "The arena is by Incheon Airport, not in Seoul. After the show the free shuttle only goes to Terminal 2 and taxis are hard to find, so plan your way back."
       ],
-      "alert": {
-        "text": "General sale Dec 8, 20:00 KST.",
-        "until": "2026-12-08T20:00:00+09:00"
-      },
       "sources": [
         "https://nol.yanolja.com/ticket/products/26015983",
         "https://world.nol.com/en/ticket/products/26015983",
@@ -1517,7 +1623,7 @@
         "https://world.nol.com/en/content/pois/ab02dd97-2eb9-48b8-aa3a-d19c34730d46",
         "https://blog.trazy.com/guide-to-inspire-entertainment-resort-in-incheon/"
       ],
-      "checked": "2026-12-08",
+      "checked": "2026-12-09",
       "tr": {
         "vi": {
           "lineup": "ATEEZ mở màn world tour ZERO TO ALL 2027 bằng ba đêm diễn tại NAVER ARENA at INSPIRE, ngay cạnh sân bay Incheon.",
@@ -1547,12 +1653,11 @@
             ]
           ],
           "tips": [
-            "Hãy đăng ký NOL World và xác minh danh tính bằng hộ chiếu trước 20:00. Hộ chiếu Hàn Quốc không dùng được trên trang toàn cầu.",
+            "Để đặt vé trên NOL World, hãy xác minh danh tính bằng hộ chiếu trước. Hộ chiếu Hàn Quốc không dùng được trên trang toàn cầu.",
             "Đợt mở bán chung tối đa 2 vé mỗi người cho mỗi đêm, tính cả vé đã mua ở đợt trước.",
             "Khu 202, 214 và 314 tạm thời chưa bán. Ngày mở bán sẽ được thông báo sau.",
             "Arena nằm cạnh sân bay Incheon, không phải ở Seoul. Sau buổi diễn, xe buýt miễn phí chỉ về Nhà ga 2 và rất khó bắt taxi, nên hãy tính trước đường về."
-          ],
-          "alert": "Mở bán chung 8/12, 20:00 KST."
+          ]
         },
         "id": {
           "lineup": "ATEEZ membuka world tour ZERO TO ALL 2027 dengan tiga konser di NAVER ARENA at INSPIRE, tepat di sebelah Bandara Incheon.",
@@ -1582,12 +1687,11 @@
             ]
           ],
           "tips": [
-            "Daftar NOL World dan verifikasi identitas dengan paspor sebelum pukul 20:00. Paspor Korea tidak bisa dipakai di situs global.",
+            "Untuk pesan di NOL World, verifikasi identitas dengan paspor dulu. Paspor Korea tidak bisa dipakai di situs global.",
             "Penjualan umum maksimal 2 tiket per orang per konser, termasuk tiket presale.",
             "Section 202, 214 dan 314 belum dijual. Jadwal penjualannya diumumkan nanti.",
             "Arena ada di dekat Bandara Incheon, bukan di Seoul. Setelah konser, shuttle gratis hanya ke Terminal 2 dan taksi susah dicari, jadi rencanakan jalan pulang."
-          ],
-          "alert": "Penjualan umum 8 Des, 20:00 KST."
+          ]
         }
       }
     },
@@ -1875,7 +1979,7 @@
         "https://world.nol.com/en/ticket/products/26015604",
         "https://sports.khan.co.kr/en/article/202610291233007"
       ],
-      "checked": "2026-12-06",
+      "checked": "2026-12-09",
       "tr": {
         "vi": {
           "lineup": "KATSEYE, nhóm nhạc nữ toàn cầu của HYBE và Geffen Records, tổ chức concert solo đầu tiên tại Hàn Quốc trong THE WILDWORLD TOUR.",

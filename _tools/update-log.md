@@ -1,5 +1,14 @@
 # Update log
 
+## 2026-12-09 (daily run)
+- Feedback: no new form rows. No open issues.
+- Added: SUPER JUNIOR-D&E D&ESTIVAL: The 15/15, NAVER ARENA at INSPIRE, Jan 9–10 2027 (NOL Ticket / NOL World). Sale dates not announced yet.
+- Updated: Stray Kids, presales marked closed, alert now only the general sale (Dec 9, 19:00 KST).
+- Updated: ATEEZ, removed the sale alert (general sale opened Dec 8) and the "before 20:00" wording.
+- Re-checked with no changes: KATSEYE. Others were checked within 3 days.
+- Not added: EXO-KASE fancon (booking page still can't be confirmed); RESCENE Olympic Hall Feb 19–21 (Coupang Play, sale date not out yet).
+- Removed: none.
+
 ## 2026-12-08 (daily run)
 - Feedback: no new form rows. No open issues.
 - Added: ATEEZ ZERO TO ALL IN INCHEON, NAVER ARENA at INSPIRE, Jan 22–24 2027 (NOL Ticket / NOL World). General sale Dec 8, 20:00 KST.

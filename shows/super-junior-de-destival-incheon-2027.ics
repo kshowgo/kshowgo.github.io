@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//KShowGo//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:super-junior-de-destival-incheon-2027-2027-01-09@kshowgo.github.io
+DTSTAMP:20261208T224902Z
+DTSTART:20270109T090000Z
+DTEND:20270109T120000Z
+SUMMARY:SUPER JUNIOR-D&E concert in Seoul
+DESCRIPTION:2027 SUPER JUNIOR-D&E LIVE TOUR D&ESTIVAL: The 15/15 at NAVER ARENA at INSPIRE (인천 중구 공항문화로 127) https://kshowgo.github.io/shows/super-junior-de-destival-incheon-2027.html
+LOCATION:NAVER ARENA at INSPIRE\, 127 Gonghangmunhwa-ro\, Jung-gu\, Incheon (next to Incheon Airport\, 1.5–2 hours from central Seoul)
+END:VEVENT
+BEGIN:VEVENT
+UID:super-junior-de-destival-incheon-2027-2027-01-10@kshowgo.github.io
+DTSTAMP:20261208T224902Z
+DTSTART:20270110T070000Z
+DTEND:20270110T100000Z
+SUMMARY:SUPER JUNIOR-D&E concert in Seoul
+DESCRIPTION:2027 SUPER JUNIOR-D&E LIVE TOUR D&ESTIVAL: The 15/15 at NAVER ARENA at INSPIRE (인천 중구 공항문화로 127) https://kshowgo.github.io/shows/super-junior-de-destival-incheon-2027.html
+LOCATION:NAVER ARENA at INSPIRE\, 127 Gonghangmunhwa-ro\, Jung-gu\, Incheon (next to Incheon Airport\, 1.5–2 hours from central Seoul)
+END:VEVENT
+END:VCALENDAR
