@@ -1,5 +1,14 @@
 # Update log
 
+## 2026-12-10 (daily run)
+- Feedback: no new form rows. No open issues.
+- Added: XLOV 2027 TOUR L:(O)v or (X) IN SEOUL, Sungshin Women's University Woonjung Green Campus Auditorium, Jan 9–10 2027 (NOL Ticket / NOL World). Sale already open.
+- Added venue: Sungshin Women's University Woonjung Green Campus Auditorium (Mia Station, Line 4).
+- Updated: Stray Kids, removed the sale alert (general sale opened Dec 9).
+- Re-checked with no changes: SUPER JUNIOR-D&E (sale dates still not on the booking page). Others were checked within 3 days.
+- Not added: ONF CITY OF ONF (KBS Arena, Jan 9–10, Ticketlink) and EXO-KASE SILENT CITY (Hwajeong Gym, Jan 8–10, Melon) because their booking page links could not be found.
+- Removed: none.
+
 ## 2026-12-09 (fix)
 - Fixed: page titles and calendar names said "Seoul" for shows outside Seoul. Venues now have an optional `city` (INSPIRE = Incheon, KINTEX = Goyang), in all languages.
 

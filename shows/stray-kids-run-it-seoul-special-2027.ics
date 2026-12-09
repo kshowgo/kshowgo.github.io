@@ -3,22 +3,8 @@ VERSION:2.0
 PRODID:-//KShowGo//EN
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
-UID:stray-kids-run-it-seoul-special-2027-sale@kshowgo.github.io
-DTSTAMP:20261209T044035Z
-DTSTART:20261209T100000Z
-DTEND:20261209T103000Z
-SUMMARY:Tickets open: Stray Kids
-DESCRIPTION:General sale Dec 9\, 19:00 KST. https://world.nol.com/en/ticket/products/26016788 https://kshowgo.github.io/shows/stray-kids-run-it-seoul-special-2027.html
-LOCATION:Gocheok Sky Dome\, 430 Gyeongin-ro\, Guro-gu\, Seoul
-BEGIN:VALARM
-TRIGGER:-PT30M
-ACTION:DISPLAY
-DESCRIPTION:Tickets open: Stray Kids
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:stray-kids-run-it-seoul-special-2027-2027-01-01@kshowgo.github.io
-DTSTAMP:20261209T044035Z
+DTSTAMP:20261209T224957Z
 DTSTART:20270101T090000Z
 DTEND:20270101T120000Z
 SUMMARY:Stray Kids concert in Seoul
@@ -27,7 +13,7 @@ LOCATION:Gocheok Sky Dome\, 430 Gyeongin-ro\, Guro-gu\, Seoul
 END:VEVENT
 BEGIN:VEVENT
 UID:stray-kids-run-it-seoul-special-2027-2027-01-02@kshowgo.github.io
-DTSTAMP:20261209T044035Z
+DTSTAMP:20261209T224957Z
 DTSTART:20270102T080000Z
 DTEND:20270102T110000Z
 SUMMARY:Stray Kids concert in Seoul

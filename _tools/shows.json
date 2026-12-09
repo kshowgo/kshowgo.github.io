@@ -140,6 +140,21 @@
         }
       },
       "city": "Incheon"
+    },
+    "sungshin": {
+      "name": "Sungshin Women's University Woonjung Green Campus Auditorium",
+      "ko": "성신여자대학교 운정그린캠퍼스 대강당",
+      "addr": "55 Dobong-ro 76ga-gil, Gangbuk-gu, Seoul",
+      "addr_ko": "서울 강북구 도봉로76가길 55",
+      "subway": "Mia Station (Line 4), Exit 1, then about an 8-minute walk to the main gate.",
+      "tr": {
+        "vi": {
+          "subway": "Ga Mia (tuyến 4), lối ra 1, rồi đi bộ khoảng 8 phút đến cổng chính."
+        },
+        "id": {
+          "subway": "Stasiun Mia (Line 4), pintu keluar 1, lalu jalan kaki sekitar 8 menit ke gerbang utama."
+        }
+      }
     }
   },
   "shows": [
@@ -838,7 +853,7 @@
         ],
         [
           "General sale",
-          "Dec 9, 2026 19:00 KST"
+          "Dec 9, 2026 19:00 KST (opened)"
         ]
       ],
       "tips": [
@@ -846,16 +861,12 @@
         "Book in your own name: the buyer must be the person who attends.",
         "Bank transfer is not accepted. Ages 7 and up."
       ],
-      "alert": {
-        "text": "General sale Dec 9, 19:00 KST.",
-        "until": "2026-12-09T19:00:00+09:00"
-      },
       "sources": [
         "https://nol.yanolja.com/ticket/products/26016788",
         "https://world.nol.com/en/ticket/products/26016788",
         "https://sports.khan.co.kr/en/article/202611250900007"
       ],
-      "checked": "2026-12-09",
+      "checked": "2026-12-10",
       "tr": {
         "vi": {
           "lineup": "Stray Kids đưa world tour RUN IT trở lại Seoul với hai đêm diễn đầu năm mới tại Gocheok Sky Dome.",
@@ -893,15 +904,14 @@
             ],
             [
               "Mở bán chung",
-              "9/12/2026 19:00 KST"
+              "9/12/2026 19:00 KST (đã mở)"
             ]
           ],
           "tips": [
             "Mua trước: 1 vé mỗi người mỗi đêm. Mở bán chung: 2 vé mỗi đêm, tính cả vé mua trước.",
             "Đặt vé bằng tên của chính bạn: người mua phải là người đi xem.",
             "Không nhận chuyển khoản ngân hàng. Từ 7 tuổi trở lên."
-          ],
-          "alert": "Mở bán chung 9/12, 19:00 KST."
+          ]
         },
         "id": {
           "lineup": "Stray Kids membawa world tour RUN IT kembali ke Seoul untuk dua konser Tahun Baru di Gocheok Sky Dome.",
@@ -939,15 +949,14 @@
             ],
             [
               "Penjualan umum",
-              "9 Des 2026 19:00 KST"
+              "9 Des 2026 19:00 KST (sudah dibuka)"
             ]
           ],
           "tips": [
             "Presale 1 tiket per orang per show. Penjualan umum 2 tiket per show, termasuk tiket presale.",
             "Pesan atas nama sendiri: pembeli harus orang yang menonton.",
             "Tidak bisa bayar lewat transfer bank. Usia 7 tahun ke atas."
-          ],
-          "alert": "Penjualan umum 9 Des, 19:00 KST."
+          ]
         }
       }
     },
@@ -1249,7 +1258,7 @@
         "https://world.nol.com/en/ticket/products/26016656",
         "https://www.soompi.com/article/1880039wpp/2027-k-pop-tour-masterlist-concerts-fan-meetings-and-more"
       ],
-      "checked": "2026-12-09",
+      "checked": "2026-12-10",
       "tr": {
         "vi": {
           "lineup": "Donghae và Eunhyuk của SUPER JUNIOR mở màn tour D&ESTIVAL 2027 bằng hai đêm diễn tại NAVER ARENA at INSPIRE ở Incheon.",
@@ -1305,6 +1314,159 @@
           "tips": [
             "Konser berlangsung sekitar 2 jam. Usia 7 tahun ke atas.",
             "Arena ada di dekat Bandara Incheon, bukan di Seoul. Rencanakan jalan pulang sebelum konser selesai."
+          ]
+        }
+      }
+    },
+    {
+      "slug": "xlov-l-ov-or-x-seoul-2027",
+      "who": "XLOV",
+      "title": "2027 XLOV TOUR 〈L:(O)v or (X)〉 IN SEOUL",
+      "type": "Concert",
+      "venue": "sungshin",
+      "times": [
+        [
+          "2027-01-09",
+          "18:00"
+        ],
+        [
+          "2027-01-10",
+          "17:00"
+        ]
+      ],
+      "lineup": "XLOV come home to Seoul for two shows of their 2027 tour, right after their North America run.",
+      "prices": [
+        [
+          "VVIP seat",
+          "₩176,000"
+        ],
+        [
+          "VIP seat",
+          "₩165,000"
+        ],
+        [
+          "R seat",
+          "₩154,000"
+        ],
+        [
+          "S seat",
+          "₩143,000"
+        ]
+      ],
+      "buy": "Sold only on NOL Ticket. Foreign fans can book on the English NOL World site.",
+      "links": [
+        [
+          "Buy on NOL World (English)",
+          "https://world.nol.com/en/ticket/products/26016164"
+        ],
+        [
+          "NOL Ticket (Korean)",
+          "https://nol.yanolja.com/ticket/products/26016164"
+        ]
+      ],
+      "sale": [
+        [
+          "Fan club presale",
+          "Nov 16, 2026 17:00 KST (closed)"
+        ],
+        [
+          "General sale",
+          "Nov 20, 2026 17:00 KST (opened)"
+        ]
+      ],
+      "tips": [
+        "VVIP tickets come with a chance at a 1:1 photo with one member. Places are first come, first served (20 per member), and you apply with your NOL booking number.",
+        "Booking closes at 17:00 KST the day before the Saturday show and at 11:00 KST the day before the Sunday show.",
+        "The show runs about 2 hours. Ages 8 and up."
+      ],
+      "sources": [
+        "https://nol.yanolja.com/ticket/products/26016164",
+        "https://world.nol.com/en/ticket/products/26016164",
+        "https://www.koreadaily.com/article/20261110171833666",
+        "https://www.sungshin.ac.kr/main_eng/15054/subview.do"
+      ],
+      "checked": "2026-12-10",
+      "tr": {
+        "vi": {
+          "lineup": "XLOV trở về Seoul với hai đêm diễn trong tour 2027, ngay sau chặng Bắc Mỹ.",
+          "buy": "Vé chỉ bán trên NOL Ticket. Fan nước ngoài có thể đặt vé trên trang tiếng Anh NOL World.",
+          "links": [
+            "Mua trên NOL World (tiếng Anh)",
+            "NOL Ticket (tiếng Hàn)"
+          ],
+          "prices": [
+            [
+              "Ghế VVIP",
+              "₩176,000"
+            ],
+            [
+              "Ghế VIP",
+              "₩165,000"
+            ],
+            [
+              "Ghế R",
+              "₩154,000"
+            ],
+            [
+              "Ghế S",
+              "₩143,000"
+            ]
+          ],
+          "sale": [
+            [
+              "Mua trước fan club",
+              "16/11/2026 17:00 KST (đã đóng)"
+            ],
+            [
+              "Mở bán chung",
+              "20/11/2026 17:00 KST (đã mở)"
+            ]
+          ],
+          "tips": [
+            "Vé VVIP có cơ hội chụp ảnh 1:1 với một thành viên. Ai đăng ký trước được trước (20 suất mỗi thành viên), đăng ký bằng mã đặt vé NOL.",
+            "Hạn đặt vé là 17:00 KST ngày trước đêm thứ Bảy và 11:00 KST ngày trước đêm Chủ nhật.",
+            "Buổi diễn dài khoảng 2 tiếng. Từ 8 tuổi trở lên."
+          ]
+        },
+        "id": {
+          "lineup": "XLOV pulang ke Seoul untuk dua konser tur 2027, tepat setelah tur Amerika Utara.",
+          "buy": "Hanya dijual di NOL Ticket. Fans luar negeri bisa pesan lewat situs NOL World berbahasa Inggris.",
+          "links": [
+            "Beli di NOL World (Inggris)",
+            "NOL Ticket (Korea)"
+          ],
+          "prices": [
+            [
+              "Kursi VVIP",
+              "₩176,000"
+            ],
+            [
+              "Kursi VIP",
+              "₩165,000"
+            ],
+            [
+              "Kursi R",
+              "₩154,000"
+            ],
+            [
+              "Kursi S",
+              "₩143,000"
+            ]
+          ],
+          "sale": [
+            [
+              "Presale fan club",
+              "16 Nov 2026 17:00 KST (sudah tutup)"
+            ],
+            [
+              "Penjualan umum",
+              "20 Nov 2026 17:00 KST (sudah dibuka)"
+            ]
+          ],
+          "tips": [
+            "Tiket VVIP dapat kesempatan foto 1:1 dengan satu member. Siapa cepat dia dapat (20 slot per member), daftar pakai nomor booking NOL.",
+            "Pemesanan ditutup 17:00 KST sehari sebelum show Sabtu dan 11:00 KST sehari sebelum show Minggu.",
+            "Konser berlangsung sekitar 2 jam. Usia 8 tahun ke atas."
           ]
         }
       }

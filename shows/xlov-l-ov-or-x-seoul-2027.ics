@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//KShowGo//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:xlov-l-ov-or-x-seoul-2027-2027-01-09@kshowgo.github.io
+DTSTAMP:20261209T224957Z
+DTSTART:20270109T090000Z
+DTEND:20270109T120000Z
+SUMMARY:XLOV concert in Seoul
+DESCRIPTION:2027 XLOV TOUR 〈L:(O)v or (X)〉 IN SEOUL at Sungshin Women's University Woonjung Green Campus Auditorium (서울 강북구 도봉로76가길 55) https://kshowgo.github.io/shows/xlov-l-ov-or-x-seoul-2027.html
+LOCATION:Sungshin Women's University Woonjung Green Campus Auditorium\, 55 Dobong-ro 76ga-gil\, Gangbuk-gu\, Seoul
+END:VEVENT
+BEGIN:VEVENT
+UID:xlov-l-ov-or-x-seoul-2027-2027-01-10@kshowgo.github.io
+DTSTAMP:20261209T224957Z
+DTSTART:20270110T080000Z
+DTEND:20270110T110000Z
+SUMMARY:XLOV concert in Seoul
+DESCRIPTION:2027 XLOV TOUR 〈L:(O)v or (X)〉 IN SEOUL at Sungshin Women's University Woonjung Green Campus Auditorium (서울 강북구 도봉로76가길 55) https://kshowgo.github.io/shows/xlov-l-ov-or-x-seoul-2027.html
+LOCATION:Sungshin Women's University Woonjung Green Campus Auditorium\, 55 Dobong-ro 76ga-gil\, Gangbuk-gu\, Seoul
+END:VEVENT
+END:VCALENDAR
