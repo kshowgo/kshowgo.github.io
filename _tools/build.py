@@ -137,7 +137,7 @@ def cal_events(s):
     for day, t in s["times"]:
         hh, mm = (int(x) for x in t.split(":")) if t else (19, 0)
         st = datetime.datetime.combine(d(day), datetime.time(hh, mm), KST)
-        out.append((day, f"{s['who']} concert in Seoul" if s["type"] == "Concert" else s["title"], st, st + datetime.timedelta(hours=3),
+        out.append((day, f"{s['who']} concert in {v.get('city', 'Seoul')}" if s["type"] == "Concert" else s["title"], st, st + datetime.timedelta(hours=3),
                     f"{s['title']} at {v['name']} ({v['addr_ko']})" + ("" if t else ". Start time not announced yet.")))
     return out
 
@@ -440,7 +440,7 @@ def build_show(s, lang):
   </section>
   <section><h2>{E(L['more_h'])}</h2><div class="list mini">{''.join(ticket(o, lang) for o in others)}</div></section>
 </main>"""
-    fmt = {"who": s["who"], "title": s["title"], "span": span(s, lang), "venue": v["name"]}
+    fmt = {"who": s["who"], "title": s["title"], "span": span(s, lang), "venue": v["name"], "city": v.get("city", "Seoul")}
     return page(lang, L["show_title"].format(**fmt), L["show_desc"].format(**fmt), f"shows/{s['slug']}.html", body, extra_head=head)
 
 

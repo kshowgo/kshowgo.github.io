@@ -1,5 +1,8 @@
 # Update log
 
+## 2026-12-09 (fix)
+- Fixed: page titles and calendar names said "Seoul" for shows outside Seoul. Venues now have an optional `city` (INSPIRE = Incheon, KINTEX = Goyang), in all languages.
+
 ## 2026-12-09 (daily run)
 - Feedback: no new form rows. No open issues.
 - Added: SUPER JUNIOR-D&E D&ESTIVAL: The 15/15, NAVER ARENA at INSPIRE, Jan 9–10 2027 (NOL Ticket / NOL World). Sale dates not announced yet.

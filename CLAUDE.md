@@ -40,7 +40,7 @@ Always work in ponytail mode (load the `ponytail` skill, level full) unless the 
 | `checked` | `YYYY-MM-DD` date the facts were last checked |
 | `tr` | translations, one block per non-English language in `i18n.json`: `{"vi": {"lineup", "buy", "tips": [...], "prices": [[label, value]...], "sale": [[label, value]...], "links": [label per link], "alert": text if there is an alert}, "id": {...}}`. Same rows as English. Dates inside text use the local style (vi `17/12/2026`, id `17 Des 2026`). Artist names, show titles, venue names, prices in ₩ and KST times stay as in English. `validate.py` fails if any translation is missing |
 
-Venues also need `tr.<lang>.subway`.
+Venues also need `tr.<lang>.subway`, and `city` when the venue is not in Seoul (used in page titles).
 
 ## Daily update routine
 

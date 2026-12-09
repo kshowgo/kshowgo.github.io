@@ -77,7 +77,8 @@
         "id": {
           "subway": "Dari Stasiun Seoul, naik GTX-A ke Stasiun KINTEX adalah cara tercepat. Berangkat lebih awal karena ramai."
         }
-      }
+      },
+      "city": "Goyang"
     },
     "kbsarena": {
       "name": "KBS Arena",
@@ -137,7 +138,8 @@
         "id": {
           "subway": "Tidak ada stasiun subway di arena. Naik AREX ke Bandara Incheon, lalu naik shuttle gratis INSPIRE: Terminal 1 dekat pintu keluar 3 kedatangan, Terminal 2 di antara pintu keluar 4 dan 5."
         }
-      }
+      },
+      "city": "Incheon"
     }
   },
   "shows": [

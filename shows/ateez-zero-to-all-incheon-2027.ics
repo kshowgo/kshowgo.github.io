@@ -4,28 +4,28 @@ PRODID:-//KShowGo//EN
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:ateez-zero-to-all-incheon-2027-2027-01-22@kshowgo.github.io
-DTSTAMP:20261208T224902Z
+DTSTAMP:20261209T044035Z
 DTSTART:20270122T100000Z
 DTEND:20270122T130000Z
-SUMMARY:ATEEZ concert in Seoul
+SUMMARY:ATEEZ concert in Incheon
 DESCRIPTION:2027 ATEEZ WORLD TOUR [ZERO TO ALL] IN INCHEON at NAVER ARENA at INSPIRE (인천 중구 공항문화로 127) https://kshowgo.github.io/shows/ateez-zero-to-all-incheon-2027.html
 LOCATION:NAVER ARENA at INSPIRE\, 127 Gonghangmunhwa-ro\, Jung-gu\, Incheon (next to Incheon Airport\, 1.5–2 hours from central Seoul)
 END:VEVENT
 BEGIN:VEVENT
 UID:ateez-zero-to-all-incheon-2027-2027-01-23@kshowgo.github.io
-DTSTAMP:20261208T224902Z
+DTSTAMP:20261209T044035Z
 DTSTART:20270123T080000Z
 DTEND:20270123T110000Z
-SUMMARY:ATEEZ concert in Seoul
+SUMMARY:ATEEZ concert in Incheon
 DESCRIPTION:2027 ATEEZ WORLD TOUR [ZERO TO ALL] IN INCHEON at NAVER ARENA at INSPIRE (인천 중구 공항문화로 127) https://kshowgo.github.io/shows/ateez-zero-to-all-incheon-2027.html
 LOCATION:NAVER ARENA at INSPIRE\, 127 Gonghangmunhwa-ro\, Jung-gu\, Incheon (next to Incheon Airport\, 1.5–2 hours from central Seoul)
 END:VEVENT
 BEGIN:VEVENT
 UID:ateez-zero-to-all-incheon-2027-2027-01-24@kshowgo.github.io
-DTSTAMP:20261208T224902Z
+DTSTAMP:20261209T044035Z
 DTSTART:20270124T070000Z
 DTEND:20270124T100000Z
-SUMMARY:ATEEZ concert in Seoul
+SUMMARY:ATEEZ concert in Incheon
 DESCRIPTION:2027 ATEEZ WORLD TOUR [ZERO TO ALL] IN INCHEON at NAVER ARENA at INSPIRE (인천 중구 공항문화로 127) https://kshowgo.github.io/shows/ateez-zero-to-all-incheon-2027.html
 LOCATION:NAVER ARENA at INSPIRE\, 127 Gonghangmunhwa-ro\, Jung-gu\, Incheon (next to Incheon Airport\, 1.5–2 hours from central Seoul)
 END:VEVENT
