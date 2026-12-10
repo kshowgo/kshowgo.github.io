@@ -172,6 +172,226 @@
     "taeyeon": "TAEYEON",
     "xlov": "XLOV"
   },
+  "spots": {
+    "popups": [
+      {
+        "name": "HOLIDAY HOUSE: 2027 Season's Greetings Pop-up",
+        "who": "SEVENTEEN, TXT, ENHYPEN, LE SSERAFIM, &TEAM, BOYNEXTDOOR, TWS, ILLIT, CORTIS, EVAN",
+        "start": "2026-12-03",
+        "end": "2026-12-13",
+        "place": "The Hyundai Seoul, B1",
+        "addr_ko": "서울 영등포구 여의대로 108 더현대 서울 B1",
+        "hours": "Mon–Thu 10:30–20:00, Fri–Sun 10:30–20:30",
+        "getting": "Yeouinaru Station (Line 5), Exit 1, about 8 minutes on foot",
+        "note": "HYBE's yearly pop-up for the 2027 season's greetings, with a zone for each group.",
+        "sources": [
+          "https://world.nol.com/en/content/festas/01a22ef6-23f9-7d78-86e0-0ddb22bf70e9",
+          "https://weverse.io/txt/notice/41349"
+        ],
+        "checked": "2026-12-10",
+        "tr": {
+          "vi": {
+            "hours": "Thứ 2–5 10:30–20:00, Thứ 6–CN 10:30–20:30",
+            "getting": "Ga Yeouinaru (tuyến 5), lối ra 1, đi bộ khoảng 8 phút",
+            "note": "Pop-up hằng năm của HYBE cho season's greetings 2027, mỗi nhóm có một khu riêng."
+          },
+          "id": {
+            "hours": "Sen–Kam 10:30–20:00, Jum–Min 10:30–20:30",
+            "getting": "Stasiun Yeouinaru (Line 5), Exit 1, sekitar 8 menit jalan kaki",
+            "note": "Pop-up tahunan HYBE untuk season's greetings 2027, dengan zona khusus untuk tiap grup."
+          }
+        }
+      },
+      {
+        "name": "PPULBATU COOKIE HAUS Pop-up",
+        "who": "TOMORROW X TOGETHER",
+        "start": "2026-12-04",
+        "end": "2026-12-13",
+        "place": "Shinsegae Department Store Gangnam",
+        "addr_ko": "신세계백화점 강남점",
+        "hours": "",
+        "getting": "",
+        "note": "A pop-up for PPULBATU, TXT's official characters. Entry needs a booking on Weverse Spot.",
+        "sources": [
+          "https://www.koreadaily.com/article/20261127004849938",
+          "https://tnnews.co.kr/archives/301136"
+        ],
+        "checked": "2026-12-10",
+        "tr": {
+          "vi": {
+            "hours": "",
+            "getting": "",
+            "note": "Pop-up của PPULBATU, nhân vật chính thức của TXT. Cần đặt chỗ trên Weverse Spot để vào."
+          },
+          "id": {
+            "hours": "",
+            "getting": "",
+            "note": "Pop-up PPULBATU, karakter resmi TXT. Masuknya harus booking lewat Weverse Spot."
+          }
+        }
+      },
+      {
+        "name": "Torriden Pop-up with CORTIS photo zone",
+        "who": "CORTIS",
+        "start": "2026-11-29",
+        "end": "2026-12-30",
+        "place": "Olive Young Beauty Mansion Seongsu",
+        "addr_ko": "서울 성동구 성수이로 108 올리브영 뷰티 맨션 성수",
+        "hours": "10:00–22:00, daily",
+        "getting": "Seongsu Station (Line 2), Exit 2, 1 minute on foot",
+        "note": "A skincare brand pop-up. CORTIS are the brand's models, and there is a CORTIS photo zone.",
+        "sources": [
+          "https://world.nol.com/en/content/festas/01a2344b-c8de-7c9a-b08a-fa515e7684e2",
+          "https://letter.wepick.kr/post/26916"
+        ],
+        "checked": "2026-12-10",
+        "tr": {
+          "vi": {
+            "hours": "10:00–22:00, mỗi ngày",
+            "getting": "Ga Seongsu (tuyến 2), lối ra 2, đi bộ 1 phút",
+            "note": "Pop-up của một thương hiệu dưỡng da. CORTIS là người mẫu của hãng và có khu chụp ảnh CORTIS."
+          },
+          "id": {
+            "hours": "10:00–22:00, setiap hari",
+            "getting": "Stasiun Seongsu (Line 2), Exit 2, 1 menit jalan kaki",
+            "note": "Pop-up brand skincare. CORTIS adalah model brand ini, dan ada photo zone CORTIS."
+          }
+        }
+      }
+    ],
+    "places": [
+      {
+        "name": "KWANGYA@SEOUL",
+        "who": "SM Entertainment official store",
+        "place": "Acro Seoul Forest D Tower, B1",
+        "addr_ko": "서울 성동구 왕십리로 83-21 B1",
+        "hours": "10:30–20:00, daily (closed on Seollal and Chuseok days)",
+        "getting": "Seoul Forest Station (Suin-Bundang Line), Exit 5",
+        "note": "SM's official store, in the same building as SM's offices. Official albums and merch.",
+        "sources": [
+          "https://english.visitseoul.net/shopping/KwangyaSeoul/ENPx2foc9",
+          "https://insideseoul.app/guides/seongsu-kpop-stores-and-idol-pop-ups"
+        ],
+        "checked": "2026-12-10",
+        "tr": {
+          "vi": {
+            "hours": "10:30–20:00, mỗi ngày (nghỉ ngày Tết Seollal và Chuseok)",
+            "getting": "Ga Seoul Forest (tuyến Suin-Bundang), lối ra 5",
+            "note": "Cửa hàng chính thức của SM, cùng tòa nhà với văn phòng SM. Bán album và merch chính hãng."
+          },
+          "id": {
+            "hours": "10:30–20:00, setiap hari (tutup saat hari Seollal dan Chuseok)",
+            "getting": "Stasiun Seoul Forest (Line Suin-Bundang), Exit 5",
+            "note": "Toko resmi SM, di gedung yang sama dengan kantor SM. Jual album dan merch resmi."
+          }
+        }
+      },
+      {
+        "name": "the SameE",
+        "who": "YG Entertainment official store and cafe",
+        "place": "Hapjeong, Mapo-gu",
+        "addr_ko": "서울 마포구 희우정로1길 6-3",
+        "hours": "10:30–20:00 (closed on Seollal day)",
+        "getting": "Hapjeong Station (Lines 2 and 6), Exit 8, about 500 m",
+        "note": "YG's official store and cafe, in front of YG's headquarters. Official merch, albums and light sticks. BLACKPINK's Korea Edition merch is sold here too.",
+        "sources": [
+          "https://english.visitseoul.net/area/the-SamE/ENPrnh215",
+          "https://blog.trazy.com/k-pop-entertainment-buildings-in-seoul-for-k-pop-fans/",
+          "https://world.nol.com/en/content/festas/019d6188-fab7-7721-86f0-5568cfe99741"
+        ],
+        "checked": "2026-12-10",
+        "tr": {
+          "vi": {
+            "hours": "10:30–20:00 (nghỉ ngày Tết Seollal)",
+            "getting": "Ga Hapjeong (tuyến 2 và 6), lối ra 8, khoảng 500 m",
+            "note": "Cửa hàng và quán cà phê chính thức của YG, ngay trước trụ sở YG. Có merch, album và lightstick chính hãng, cả bộ merch BLACKPINK Korea Edition."
+          },
+          "id": {
+            "hours": "10:30–20:00 (tutup saat hari Seollal)",
+            "getting": "Stasiun Hapjeong (Line 2 dan 6), Exit 8, sekitar 500 m",
+            "note": "Toko dan kafe resmi YG, di depan kantor pusat YG. Ada merch, album dan lightstick resmi, termasuk merch BLACKPINK Korea Edition."
+          }
+        }
+      },
+      {
+        "name": "Ktown4u COEX",
+        "who": "K-pop album and merch store (many agencies)",
+        "place": "COEX, 2F–4F",
+        "addr_ko": "서울 강남구 영동대로 513 케이타운포유 코엑스",
+        "hours": "Store (2F) 11:00–20:00, daily",
+        "getting": "Samseong Station (Line 2), Exit 6",
+        "note": "A big store for new albums, goods and magazines from many agencies. Free to enter.",
+        "sources": [
+          "https://english.visitseoul.net/entertainment/Ktown4u-COEX/ENP0rc3u4"
+        ],
+        "checked": "2026-12-10",
+        "tr": {
+          "vi": {
+            "hours": "Cửa hàng (tầng 2) 11:00–20:00, mỗi ngày",
+            "getting": "Ga Samseong (tuyến 2), lối ra 6",
+            "note": "Cửa hàng lớn bán album mới, goods và tạp chí của nhiều công ty. Vào cửa miễn phí."
+          },
+          "id": {
+            "hours": "Toko (lantai 2) 11:00–20:00, setiap hari",
+            "getting": "Stasiun Samseong (Line 2), Exit 6",
+            "note": "Toko besar untuk album baru, goods dan majalah dari banyak agensi. Masuk gratis."
+          }
+        }
+      },
+      {
+        "name": "HYBE headquarters",
+        "who": "HYBE",
+        "place": "Yongsan",
+        "addr_ko": "서울 용산구 한강대로 42",
+        "hours": "Office building",
+        "getting": "",
+        "note": "An office, not a visitor attraction. You can see it from outside. Go in only for an event HYBE or an artist has announced.",
+        "sources": [
+          "https://insideseoul.app/guides/seongsu-kpop-stores-and-idol-pop-ups",
+          "https://blog.trazy.com/k-pop-entertainment-buildings-in-seoul-for-k-pop-fans/"
+        ],
+        "checked": "2026-12-10",
+        "tr": {
+          "vi": {
+            "hours": "Tòa nhà văn phòng",
+            "getting": "",
+            "note": "Đây là văn phòng, không phải điểm tham quan. Bạn có thể ngắm từ bên ngoài. Chỉ vào trong khi HYBE hoặc nghệ sĩ có thông báo sự kiện."
+          },
+          "id": {
+            "hours": "Gedung kantor",
+            "getting": "",
+            "note": "Ini kantor, bukan tempat wisata. Kamu bisa melihatnya dari luar. Masuk hanya kalau HYBE atau artisnya mengumumkan acara."
+          }
+        }
+      },
+      {
+        "name": "JYP Entertainment headquarters",
+        "who": "JYP Entertainment",
+        "place": "Seongnae-dong, Gangdong-gu",
+        "addr_ko": "서울 강동구 강동대로 205",
+        "hours": "Office building",
+        "getting": "Gangdong-gu Office Station (Line 8), Exit 2, about 500 m",
+        "note": "An office, not a visitor attraction, and no shop for visitors is listed. You can see the building from outside.",
+        "sources": [
+          "https://english.visitseoul.net/entertainment/JYP-Entertainment-Headquarters/ENP011250",
+          "https://blog.trazy.com/k-pop-entertainment-buildings-in-seoul-for-k-pop-fans/"
+        ],
+        "checked": "2026-12-10",
+        "tr": {
+          "vi": {
+            "hours": "Tòa nhà văn phòng",
+            "getting": "Ga Gangdong-gu Office (tuyến 8), lối ra 2, khoảng 500 m",
+            "note": "Đây là văn phòng, không phải điểm tham quan, và không có cửa hàng cho khách. Bạn có thể ngắm tòa nhà từ bên ngoài."
+          },
+          "id": {
+            "hours": "Gedung kantor",
+            "getting": "Stasiun Gangdong-gu Office (Line 8), Exit 2, sekitar 500 m",
+            "note": "Ini kantor, bukan tempat wisata, dan tidak ada toko untuk pengunjung. Kamu bisa melihat gedungnya dari luar."
+          }
+        }
+      }
+    ]
+  },
   "shows": [
     {
       "slug": "kbs-song-festival-2026",

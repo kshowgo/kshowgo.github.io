@@ -18,12 +18,15 @@ I18N = json.load(open(os.path.join(ROOT, "_tools", "i18n.json"), encoding="utf-8
 LANGS = list(I18N)  # first one ("en") lives at the site root, others under /<lang>/
 SITE, VENUES, ALL_SHOWS, ARTISTS = DATA["site"], DATA["venues"], DATA["shows"], DATA["artists"]
 ART_SLUG = {name: slug for slug, name in ARTISTS.items()}
+SPOTS = DATA["spots"]
 KST = datetime.timezone(datetime.timedelta(hours=9))
 NOW = datetime.datetime.now(KST)
 TODAY = NOW.date()
 SITE["updated"] = TODAY.isoformat()
 # Shows whose last date is before today (KST) are left out of the list and the sitemap.
 SHOWS = sorted([s for s in ALL_SHOWS if datetime.date.fromisoformat(s["times"][-1][0]) >= TODAY], key=lambda s: s["times"][0][0])
+# Pop-ups that have closed (KST) are left out, like ended shows.
+POPUPS = sorted([x for x in SPOTS["popups"] if datetime.date.fromisoformat(x["end"]) >= TODAY], key=lambda x: x["end"])
 BASE = SITE["url"].rstrip("/")
 E = lambda s: html.escape(str(s), quote=True)
 
@@ -218,6 +221,7 @@ def page(lang, title, desc, path, body, extra_head="", noindex=False):
   <a class="logo" href="{p}">KShowGo</a>
   <a href="{p}#concerts">{E(L['nav_concerts'])}</a>
   <a href="{p}artists/">{E(L['nav_artists'])}</a>
+  <a href="{p}seoul.html">{E(L['nav_seoul'])}</a>
   <a href="{p}how-to-book.html">{E(L['nav_book'])}</a>
   <a href="{p}how-to-book.html#faq">{E(L['nav_faq'])}</a>
 </nav>
@@ -499,6 +503,44 @@ def build_artists(lang):
     return page(lang, L["arts_title"], L["arts_desc"], "artists/", body)
 
 
+def spot(x, lang, popup):
+    L = I18N[lang]
+    t = x["tr"].get(lang, {}) if lang != LANGS[0] else x
+    when = f'<span class="tag">{E(span({"times": [[x["start"]], [x["end"]]]}, lang))}</span>' if popup else ""
+    rows = f'<p><b>{E(L["hours_l"])}:</b> {E(t["hours"] or L["hours_tba"])}</p>'
+    if t["getting"]:
+        rows += f'<p><b>{E(L["getting_l"])}:</b> {E(t["getting"])}</p>'
+    src = " · ".join(f'<a href="{E(u)}" rel="noopener nofollow">{E(host(u))}</a>' for u in x["sources"])
+    return f"""<article class="spot">
+  {when}<h3>{E(x['name'])}</h3>
+  <p class="what">{E(x['who'])} · {E(x['place'])}</p>
+  <p>{E(t['note'])}</p>{rows}
+  <p>{E(L['taxi'])} <span class="big-ko">{E(x['addr_ko'])}</span></p>
+  <p class="note">{E(L['checked_on'].replace('{d}', nice(x['checked'], lang)))} {E(L['sources'])} {src}</p>
+</article>"""
+
+
+def build_seoul(lang):
+    L, p = I18N[lang], pre(lang)
+    pops = "".join(spot(x, lang, True) for x in POPUPS) or f'<p>{E(L["pop_none"])}</p>'
+    places = "".join(spot(x, lang, False) for x in SPOTS["places"])
+    terms = "".join(f'<li><b lang="ko">{E(k)}</b> ({E(m)})</li>' for k, m in L["bday_terms"])
+    body = f"""<header class="hero band small"><div class="wrap">
+    <h1>{E(L['seoul_h1'])}</h1>
+    <p class="lead">{E(L['seoul_lead'])}</p>
+    <p class="jump" aria-label="{E(L['jump'])}"><a href="#popups">{E(L['pop_h'])}</a> <a href="#stores">{E(L['place_h'])}</a> <a href="#birthday">{E(L['bday_h'])}</a></p>
+  </div></header>
+<main class="band wrap">
+  <section id="popups"><h2>{E(L['pop_h'])}</h2><p class="note">{E(L['pop_p'])}</p><div class="spots">{pops}</div></section>
+  <section id="stores"><h2>{E(L['place_h'])}</h2><p class="note">{E(L['place_p'])}</p><div class="spots">{places}</div></section>
+  <section id="birthday"><h2>{E(L['bday_h'])}</h2>
+    <p>{E(L['bday_p'])}</p><p>{E(L['bday_how'])}</p><ul class="tips">{terms}</ul>
+    <p>{E(L['bday_tip'])}</p><p class="note">{E(L['bday_why'])}</p>
+    <p>{L['report'].replace('{fb}', p + 'feedback.html#seoul')}</p></section>
+</main>"""
+    return page(lang, L["seoul_title"], L["seoul_desc"], "seoul.html", body)
+
+
 def build_guide(lang):
     L = I18N[lang]
     name = "guide_body.html" if lang == LANGS[0] else f"guide_body.{lang}.html"
@@ -570,6 +612,7 @@ def main():
         write(root + "index.html", build_index(lang))
         write(root + "how-to-book.html", build_guide(lang))
         write(root + "feedback.html", build_feedback(lang))
+        write(root + "seoul.html", build_seoul(lang))
         if lang == LANGS[0]:
             write("404.html", build_404(lang))
         urls += ["", "how-to-book.html"]
@@ -589,11 +632,12 @@ def main():
     # Subscribable feed: calendar apps re-download it, so new shows and ticket openings appear by themselves.
 
     # sitemap with hreflang alternates
-    paths = ["", "how-to-book.html", "artists/"] + [f"shows/{s['slug']}.html" for s in SHOWS] + [f"artists/{a}.html" for a in ARTISTS]
+    paths = ["", "how-to-book.html", "artists/", "seoul.html"] + [f"shows/{s['slug']}.html" for s in SHOWS] + [f"artists/{a}.html" for a in ARTISTS]
     # lastmod = the day the facts on that page were last checked, so Google can trust it
     # (a date that changes every day for every page gets ignored).
     newest = max([s["checked"] for s in SHOWS], default=SITE["updated"])
-    mod = {"": newest, "how-to-book.html": newest, "artists/": newest} | {f"shows/{s['slug']}.html": s["checked"] for s in SHOWS}
+    mod = {"": newest, "how-to-book.html": newest, "artists/": newest,
+           "seoul.html": max(x["checked"] for x in POPUPS + SPOTS["places"])} | {f"shows/{s['slug']}.html": s["checked"] for s in SHOWS}
     mod |= {f"artists/{a}.html": max([s["checked"] for s in art_shows(n)], default=newest) for a, n in ARTISTS.items()}
     entries = ""
     for path in paths:

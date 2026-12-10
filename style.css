@@ -117,3 +117,8 @@ td.num{white-space:normal;text-align:right;min-width:40%}
 .accbox{border-radius:12px;padding:14px 16px;margin:4px 0 16px;max-width:70ch;color:var(--ink)}
 .accbox span{display:block;font-size:14px;color:var(--soft)}.accbox b{display:block;font-size:20px}
 .artists{columns:16rem;padding-left:20px;font-size:18px}.artists li{margin:8px 0}
+.spots{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:16px}
+.spot{background:var(--tk);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+.spot h3{font-family:"Archivo Black",sans-serif;font-weight:400;font-size:20px;line-height:1.2;margin:0 0 4px}
+.spot p{margin:6px 0}.spot .note{margin-top:10px}
+.jump{display:flex;flex-wrap:wrap;gap:8px}.jump a{border:2px solid #fff;border-radius:999px;padding:8px 14px;font-weight:600;text-decoration:none}

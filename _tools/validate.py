@@ -67,6 +67,22 @@ for s in d["shows"]:
     if s.get("type") in ("Concert", "Fan meeting") and s.get("who") not in names:
         errs.append(f"{s.get('slug')}: add \"<slug>\": \"{s.get('who')}\" to artists (never remove an artist; its page stays up)")
 
+for kind in ("popups", "places"):
+    for x in d.get("spots", {}).get(kind, []):
+        tag = f"{kind}: {x.get('name')}"
+        for f in ["name", "who", "place", "addr_ko", "note", "sources", "checked"] + (["start", "end"] if kind == "popups" else []):
+            if not x.get(f):
+                errs.append(f"{tag}: missing {f}")
+        for f in ("hours", "getting"):
+            if f not in x:
+                errs.append(f"{tag}: missing {f} (use \"\" if unknown)")
+        if kind == "popups" and x.get("start", "") > x.get("end", ""):
+            errs.append(f"{tag}: start is after end")
+        for lang in list(json.load(open(os.path.join(ROOT, "_tools", "i18n.json"), encoding="utf-8")))[1:]:
+            t = x.get("tr", {}).get(lang, {})
+            if not t.get("note") or "hours" not in t or "getting" not in t:
+                errs.append(f"{tag}: tr.{lang} needs note, hours and getting")
+
 # Translations: every show and venue needs every language in _tools/i18n.json
 LANGS = list(json.load(open(os.path.join(ROOT, "_tools", "i18n.json"), encoding="utf-8")))[1:]
 for k, v in d["venues"].items():
