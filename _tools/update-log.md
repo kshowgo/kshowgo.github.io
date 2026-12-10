@@ -1,5 +1,12 @@
 # Update log
 
+## 2026-12-11 (daily run)
+- Feedback: no new form rows. No open issues.
+- Added: EVAN FAN LIVE 'EVERLASTING' IN KOREA, NAVER ARENA at INSPIRE, Jan 30–31 2027 (NOL Ticket / NOL World). Global presale Dec 16, general sale Dec 17, 20:00 KST.
+- Re-checked with no changes: KBS Song Festival, Jaurim, SBS Gayo Daejeon, J.Y. Park, Sung Si-kyung, Simon Dominic, iKON, TAEYEON, Epik High, IVE (sale dates match the Melon notice), Hanteo (tickets still not announced).
+- Not added: ONF CITY OF ONF (KBS Arena, Jan 9–10, Ticketlink) because the booking page link still can't be found.
+- Removed: none.
+
 ## 2026-12-10 (daily run)
 - Feedback: no new form rows. No open issues.
 - Added: XLOV 2027 TOUR L:(O)v or (X) IN SEOUL, Sungshin Women's University Woonjung Green Campus Auditorium, Jan 9–10 2027 (NOL Ticket / NOL World). Sale already open.

@@ -1,0 +1,50 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//KShowGo//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:EVAN in Korea (KShowGo)
+X-WR-TIMEZONE:Asia/Seoul
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:Asia/Seoul
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0900
+TZOFFSETTO:+0900
+TZNAME:KST
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:evan-everlasting-fan-live-incheon-2027-sale@kshowgo.github.io
+DTSTAMP:20261210T225004Z
+DTSTART:20261217T110000Z
+DTEND:20261217T113000Z
+SUMMARY:Tickets open: EVAN
+DESCRIPTION:Global EVER Membership presale Dec 16\, 20:00 KST. General sale Dec 17\, 20:00 KST. https://world.nol.com/en/ticket/products/26016904 https://kshowgo.github.io/shows/evan-everlasting-fan-live-incheon-2027.html
+LOCATION:NAVER ARENA at INSPIRE\, 127 Gonghangmunhwa-ro\, Jung-gu\, Incheon (next to Incheon Airport\, 1.5–2 hours from central Seoul)
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Tickets open: EVAN
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:evan-everlasting-fan-live-incheon-2027-2027-01-30@kshowgo.github.io
+DTSTAMP:20261210T225004Z
+DTSTART:20270130T090000Z
+DTEND:20270130T120000Z
+SUMMARY:EVAN FAN LIVE 'EVERLASTING' IN KOREA
+DESCRIPTION:EVAN FAN LIVE 'EVERLASTING' IN KOREA at NAVER ARENA at INSPIRE (인천 중구 공항문화로 127) https://kshowgo.github.io/shows/evan-everlasting-fan-live-incheon-2027.html
+LOCATION:NAVER ARENA at INSPIRE\, 127 Gonghangmunhwa-ro\, Jung-gu\, Incheon (next to Incheon Airport\, 1.5–2 hours from central Seoul)
+END:VEVENT
+BEGIN:VEVENT
+UID:evan-everlasting-fan-live-incheon-2027-2027-01-31@kshowgo.github.io
+DTSTAMP:20261210T225004Z
+DTSTART:20270131T080000Z
+DTEND:20270131T110000Z
+SUMMARY:EVAN FAN LIVE 'EVERLASTING' IN KOREA
+DESCRIPTION:EVAN FAN LIVE 'EVERLASTING' IN KOREA at NAVER ARENA at INSPIRE (인천 중구 공항문화로 127) https://kshowgo.github.io/shows/evan-everlasting-fan-live-incheon-2027.html
+LOCATION:NAVER ARENA at INSPIRE\, 127 Gonghangmunhwa-ro\, Jung-gu\, Incheon (next to Incheon Airport\, 1.5–2 hours from central Seoul)
+END:VEVENT
+END:VCALENDAR

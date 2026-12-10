@@ -160,6 +160,7 @@
   "artists": {
     "ateez": "ATEEZ",
     "epik-high": "Epik High",
+    "evan": "EVAN",
     "ikon": "iKON",
     "ive": "IVE",
     "j-y-park": "J.Y. Park",
@@ -433,7 +434,7 @@
       "sources": [
         "https://www.topstarnews.net/news/articleView.html?idxno=16290513"
       ],
-      "checked": "2026-12-08",
+      "checked": "2026-12-11",
       "tr": {
         "vi": {
           "lineup": "Đã công bố Kim Jae-joong, CL, MAMAMOO, Soyeon, TXT, NMIXX, A2O MAY và nhiều nghệ sĩ khác.",
@@ -549,7 +550,7 @@
         "https://nol.yanolja.com/ticket/products/26015207",
         "https://world.nol.com/en/ticket/products/26015207"
       ],
-      "checked": "2026-12-08",
+      "checked": "2026-12-11",
       "tr": {
         "vi": {
           "lineup": "Ban nhạc rock huyền thoại của Hàn Quốc, ba đêm ở Seoul. Khoảng 120 phút, từ 8 tuổi.",
@@ -668,7 +669,7 @@
         "https://foxcg.com/2026-sbs-gayo-daejeon/",
         "https://www.trazy.com/experience/detail/2026-sbs-gayo-daejeon-music-award"
       ],
-      "checked": "2026-12-08",
+      "checked": "2026-12-11",
       "tr": {
         "vi": {
           "lineup": "44 nghệ sĩ trong hai ngày. Ngày 1 có BoA, Yunho, NCT 127, TXT, ENHYPEN và IVE. Ngày 2 có SHINee, Stray Kids, ATEEZ và TREASURE.",
@@ -795,7 +796,7 @@
       "sources": [
         "https://world.nol.com/en/ticket/products/26014222"
       ],
-      "checked": "2026-12-08",
+      "checked": "2026-12-11",
       "tr": {
         "vi": {
           "lineup": "Nhà sáng lập JYP Entertainment trình diễn dịp Giáng sinh. Từ 7 tuổi.",
@@ -943,7 +944,7 @@
         "https://nol.yanolja.com/ticket/products/26015783",
         "https://world.nol.com/en/ticket/products/26015783"
       ],
-      "checked": "2026-12-08",
+      "checked": "2026-12-11",
       "tr": {
         "vi": {
           "lineup": "Đêm diễn cuối năm nổi tiếng của 'ông hoàng ballad'. Đêm 31/12 đếm ngược sang năm mới. Hơn 120 phút.",
@@ -1257,7 +1258,7 @@
         "https://nol.yanolja.com/ticket/places/25000247/products/26015319",
         "https://world.nol.com/en/ticket/products/26015319"
       ],
-      "checked": "2026-12-08",
+      "checked": "2026-12-11",
       "tr": {
         "vi": {
           "lineup": "Concert solo đầu tiên của rapper. Khoảng 120 phút, từ 7 tuổi.",
@@ -1381,7 +1382,7 @@
         "https://nol.yanolja.com/ticket/products/26017099",
         "https://world.nol.com/en/ticket/products/26017099"
       ],
-      "checked": "2026-12-08",
+      "checked": "2026-12-11",
       "tr": {
         "vi": {
           "lineup": "iKON tổ chức fan concert tại Seoul dành cho fan iKONIC. Khoảng 120 phút.",
@@ -1771,7 +1772,7 @@
       "sources": [
         "https://www.make2t.kr/2026/11/2027-taeyeon-fly-seoul-tickets.html"
       ],
-      "checked": "2026-12-08",
+      "checked": "2026-12-11",
       "tr": {
         "vi": {
           "lineup": "Giọng ca chính của Girls' Generation mở màn tour châu Á mới tại Seoul.",
@@ -1894,7 +1895,7 @@
       "sources": [
         "https://ticket.melon.com/performance/index.htm?prodId=213943"
       ],
-      "checked": "2026-12-08",
+      "checked": "2026-12-11",
       "tr": {
         "vi": {
           "lineup": "Lần đầu Epik High diễn ở KSPO DOME. Khoảng 120 phút, từ 12 tuổi.",
@@ -2172,7 +2173,7 @@
       "sources": [
         "https://ticket.melon.com/csoon/detail.htm?csoonId=13340"
       ],
-      "checked": "2026-12-08",
+      "checked": "2026-12-11",
       "tr": {
         "vi": {
           "lineup": "IVE khép lại world tour tại quê nhà Seoul. Khoảng 120 phút.",
@@ -2286,7 +2287,7 @@
       "sources": [
         "https://www.xportsnews.com/article/2224528"
       ],
-      "checked": "2026-12-08",
+      "checked": "2026-12-11",
       "tr": {
         "vi": {
           "lineup": "Lễ trao giải mở màn H-CON 2027, lễ hội âm nhạc ba ngày tại KINTEX (29–31/1). Chưa công bố nghệ sĩ biểu diễn.",
@@ -2328,6 +2329,162 @@
         }
       },
       "access": "tba"
+    },
+    {
+      "slug": "evan-everlasting-fan-live-incheon-2027",
+      "who": "EVAN",
+      "title": "EVAN FAN LIVE 'EVERLASTING' IN KOREA",
+      "type": "Fan meeting",
+      "venue": "inspire",
+      "times": [
+        [
+          "2027-01-30",
+          "18:00"
+        ],
+        [
+          "2027-01-31",
+          "17:00"
+        ]
+      ],
+      "lineup": "EVAN, the BELIFT LAB solo singer, brings his first fan live tour EVERLASTING to Korea with two shows at NAVER ARENA at INSPIRE in Incheon.",
+      "prices": [
+        [
+          "M&G seat",
+          "₩242,000"
+        ],
+        [
+          "SOUND CHECK seat",
+          "₩198,000"
+        ],
+        [
+          "General seat",
+          "₩143,000"
+        ]
+      ],
+      "buy": "Sold on NOL Ticket. Foreign fans can book on the English NOL World site with a passport check.",
+      "links": [
+        [
+          "Buy on NOL World (English)",
+          "https://world.nol.com/en/ticket/products/26016904"
+        ],
+        [
+          "NOL Ticket (Korean)",
+          "https://nol.yanolja.com/ticket/products/26016904"
+        ]
+      ],
+      "sale": [
+        [
+          "EVER Membership presale (Korea)",
+          "Dec 15, 2026 20:00 KST"
+        ],
+        [
+          "EVER Membership presale (global)",
+          "Dec 16, 2026 20:00 KST"
+        ],
+        [
+          "General sale",
+          "Dec 17, 2026 20:00 KST"
+        ]
+      ],
+      "tips": [
+        "Ages 9 and up. Tickets are mobile only, and the name on the booking must match the fan who goes in.",
+        "The arena is by Incheon Airport, not in Seoul. Plan your way back before the show ends."
+      ],
+      "alert": {
+        "text": "Global EVER Membership presale Dec 16, 20:00 KST. General sale Dec 17, 20:00 KST.",
+        "until": "2026-12-17T20:00:00+09:00"
+      },
+      "access": "yes",
+      "sources": [
+        "https://nol.yanolja.com/ticket/products/26016904",
+        "https://world.nol.com/en/ticket/products/26016904",
+        "https://sports.khan.co.kr/en/article/202612020222007"
+      ],
+      "checked": "2026-12-11",
+      "tr": {
+        "vi": {
+          "lineup": "EVAN, ca sĩ solo của BELIFT LAB, mang tour fan live đầu tiên EVERLASTING đến Hàn Quốc với hai buổi diễn tại NAVER ARENA at INSPIRE ở Incheon.",
+          "buy": "Vé bán trên NOL Ticket. Fan nước ngoài có thể đặt vé trên trang tiếng Anh NOL World, cần xác minh bằng hộ chiếu.",
+          "links": [
+            "Mua trên NOL World (tiếng Anh)",
+            "NOL Ticket (tiếng Hàn)"
+          ],
+          "prices": [
+            [
+              "Ghế M&G",
+              "₩242,000"
+            ],
+            [
+              "Ghế SOUND CHECK",
+              "₩198,000"
+            ],
+            [
+              "Ghế thường",
+              "₩143,000"
+            ]
+          ],
+          "sale": [
+            [
+              "Mua trước EVER Membership (Hàn Quốc)",
+              "15/12/2026 20:00 KST"
+            ],
+            [
+              "Mua trước EVER Membership (global)",
+              "16/12/2026 20:00 KST"
+            ],
+            [
+              "Mở bán chung",
+              "17/12/2026 20:00 KST"
+            ]
+          ],
+          "tips": [
+            "Từ 9 tuổi trở lên. Chỉ có vé điện tử, và tên người đặt phải trùng với người vào xem.",
+            "Arena nằm cạnh sân bay Incheon, không phải ở Seoul. Hãy tính trước đường về trước khi buổi diễn kết thúc."
+          ],
+          "alert": "Mua trước EVER Membership (global) 16/12, 20:00 KST. Mở bán chung 17/12, 20:00 KST."
+        },
+        "id": {
+          "lineup": "EVAN, penyanyi solo BELIFT LAB, membawa tur fan live pertamanya EVERLASTING ke Korea dengan dua pertunjukan di NAVER ARENA at INSPIRE, Incheon.",
+          "buy": "Dijual di NOL Ticket. Fans luar negeri bisa pesan lewat situs NOL World berbahasa Inggris dengan verifikasi paspor.",
+          "links": [
+            "Beli di NOL World (Inggris)",
+            "NOL Ticket (Korea)"
+          ],
+          "prices": [
+            [
+              "Kursi M&G",
+              "₩242,000"
+            ],
+            [
+              "Kursi SOUND CHECK",
+              "₩198,000"
+            ],
+            [
+              "Kursi umum",
+              "₩143,000"
+            ]
+          ],
+          "sale": [
+            [
+              "Presale EVER Membership (Korea)",
+              "15 Des 2026 20:00 KST"
+            ],
+            [
+              "Presale EVER Membership (global)",
+              "16 Des 2026 20:00 KST"
+            ],
+            [
+              "Penjualan umum",
+              "17 Des 2026 20:00 KST"
+            ]
+          ],
+          "tips": [
+            "Usia 9 tahun ke atas. Tiket hanya mobile, dan nama pemesan harus sama dengan penonton yang masuk.",
+            "Arena ada di dekat Bandara Incheon, bukan di Seoul. Rencanakan jalan pulang sebelum acara selesai."
+          ],
+          "alert": "Presale EVER Membership global 16 Des, 20:00 KST. Penjualan umum 17 Des, 20:00 KST."
+        }
+      }
     },
     {
       "slug": "katseye-wildworld-tour-seoul-2027",
