@@ -8,7 +8,7 @@ Always work in ponytail mode (load the `ponytail` skill, level full) unless the 
 ## Files
 
 - `_tools/shows.json`: the only data file. Every page is generated from it. Never edit the generated HTML by hand.
-- `_tools/build.py`: builds every page in every language: English at the root (`index.html`, `how-to-book.html`, `feedback.html`, `404.html`, `shows/*.html`, `shows/*.ics`), other languages under `/<lang>/` (now `vi/` Vietnamese and `id/` Indonesian), plus `sitemap.xml` with hreflang and `robots.txt`. It stamps today's KST date and leaves out shows whose last date has passed. Needs Python 3.12+.
+- `_tools/build.py`: builds every page in every language: English at the root (`index.html`, `how-to-book.html`, `feedback.html`, `404.html`, `shows/*.html`, `shows/*.ics`, `calendar.ics` = one subscribable calendar with every show and ticket opening, linked from the home page), other languages under `/<lang>/` (now `vi/` Vietnamese and `id/` Indonesian), plus `sitemap.xml` with hreflang and `robots.txt`. It stamps today's KST date and leaves out shows whose last date has passed. Needs Python 3.12+.
 - `_tools/i18n.json`: all fixed interface text per language. Adding a language = add a block here (copy `en`), add `_tools/guide_body.<lang>.html`, and add `tr.<lang>` to every show and venue.
 - `_tools/guide_body.html` / `guide_body.<lang>.html`: booking guide body per language.
 - `_tools/validate.py`: checks `shows.json`. Run it before every build.

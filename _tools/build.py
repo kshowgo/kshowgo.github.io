@@ -150,11 +150,12 @@ def gcal(ev, s, lang):
     return "https://calendar.google.com/calendar/render?" + "&".join(f"{k}={quote(str(x), safe='')}" for k, x in q.items())
 
 
-def ics(s):
-    v = VENUES[s["venue"]]
+def ics(shows, head=()):
+    """One show's .ics, or the subscribable calendar.ics with every show (head adds calendar name lines)."""
     esc = lambda t: str(t).replace("\\", "\\\\").replace(",", "\\,").replace(";", "\\;").replace("\n", "\\n")
-    lines = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//KShowGo//EN", "CALSCALE:GREGORIAN"]
-    for key, title, st, en, details in cal_events(s):
+    lines = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//KShowGo//EN", "CALSCALE:GREGORIAN", *head]
+    for s, (key, title, st, en, details) in ((s, ev) for s in shows for ev in cal_events(s)):
+        v = VENUES[s["venue"]]
         lines += ["BEGIN:VEVENT", f"UID:{s['slug']}-{key}@kshowgo.github.io", f"DTSTAMP:{utc_stamp(NOW)}",
                   f"DTSTART:{utc_stamp(st)}", f"DTEND:{utc_stamp(en)}", f"SUMMARY:{esc(title)}",
                   f"DESCRIPTION:{esc(details + ' ' + BASE + '/shows/' + s['slug'] + '.html')}", f"LOCATION:{esc(v['name'] + ', ' + v['addr'])}"]
@@ -311,6 +312,9 @@ def trip_box(s, lang):
 
 # ---------- pages ----------
 
+CAL_FEED = "webcal://" + host(BASE) + "/calendar.ics"
+
+
 def build_index(lang):
     L, p = I18N[lang], pre(lang)
     months = []
@@ -343,6 +347,11 @@ def build_index(lang):
     <p class="note">{E(L['tap_note'])}</p>
   </section>
   {soon}
+  <section class="band wrap sub">
+    <h2>{E(L['sub_h'])}</h2>
+    <p>{E(L['sub_p'])}</p>
+    <p><a class="btn" href="https://calendar.google.com/calendar/render?cid={quote(CAL_FEED, safe='')}" rel="noopener">Google Calendar</a> <a class="btn" href="{CAL_FEED}">Apple / Outlook</a></p>
+  </section>
   <section class="band wrap cta">
     <h2>{E(L['cta_h'])}</h2>
     <p class="lead">{E(L['cta_p'])}</p>
@@ -521,7 +530,10 @@ def main():
         for s in SHOWS:
             write(f"{root}shows/{s['slug']}.html", build_show(s, lang))
     for s in SHOWS:
-        write(f"shows/{s['slug']}.ics", ics(s))
+        write(f"shows/{s['slug']}.ics", ics([s]))
+    # Subscribable feed: calendar apps re-download it, so new shows and ticket openings appear by themselves.
+    write("calendar.ics", ics(SHOWS, ["X-WR-CALNAME:KShowGo K-pop concerts in Korea", "X-WR-TIMEZONE:Asia/Seoul",
+                                      "REFRESH-INTERVAL;VALUE=DURATION:PT12H", "X-PUBLISHED-TTL:PT12H"]))
     # sitemap with hreflang alternates
     paths = ["", "how-to-book.html"] + [f"shows/{s['slug']}.html" for s in SHOWS]
     # lastmod = the day the facts on that page were last checked, so Google can trust it

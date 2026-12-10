@@ -109,3 +109,4 @@ td.num{white-space:normal;text-align:right;min-width:40%}
 .langbar a{color:var(--bg);text-decoration:none;padding:8px 0}
 .langbar a[aria-current]{font-weight:700;text-decoration:underline;text-underline-offset:4px}
 .langbar a:focus-visible{outline:2px solid var(--bg);outline-offset:2px}
+.sub{border-top:1px solid var(--line)}.sub .btn{margin:4px 8px 4px 0}

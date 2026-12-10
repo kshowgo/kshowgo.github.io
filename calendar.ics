@@ -1,0 +1,356 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//KShowGo//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:KShowGo K-pop concerts in Korea
+X-WR-TIMEZONE:Asia/Seoul
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:kbs-song-festival-2026-2026-12-18@kshowgo.github.io
+DTSTAMP:20261210T042623Z
+DTSTART:20261218T100000Z
+DTEND:20261218T130000Z
+SUMMARY:2026 KBS Song Festival (KBS 가요대축제)
+DESCRIPTION:2026 KBS Song Festival (KBS 가요대축제) at KBS Arena (서울 강서구 공항대로 376 KBS아레나) https://kshowgo.github.io/shows/kbs-song-festival-2026.html
+LOCATION:KBS Arena\, 376 Gonghang-daero\, Gangseo-gu\, Seoul
+END:VEVENT
+BEGIN:VEVENT
+UID:jaurim-midnight-express-seoul-2026-12-18@kshowgo.github.io
+DTSTAMP:20261210T042623Z
+DTSTART:20261218T110000Z
+DTEND:20261218T140000Z
+SUMMARY:Jaurim concert in Seoul
+DESCRIPTION:Jaurim Concert [MIDNIGHT EXPRESS 2026-2027] – Seoul at Olympic Hall (서울 송파구 올림픽로 424 올림픽공원 올림픽홀) https://kshowgo.github.io/shows/jaurim-midnight-express-seoul.html
+LOCATION:Olympic Hall\, 424 Olympic-ro\, Songpa-gu\, Seoul (inside Olympic Park)
+END:VEVENT
+BEGIN:VEVENT
+UID:jaurim-midnight-express-seoul-2026-12-19@kshowgo.github.io
+DTSTAMP:20261210T042623Z
+DTSTART:20261219T090000Z
+DTEND:20261219T120000Z
+SUMMARY:Jaurim concert in Seoul
+DESCRIPTION:Jaurim Concert [MIDNIGHT EXPRESS 2026-2027] – Seoul at Olympic Hall (서울 송파구 올림픽로 424 올림픽공원 올림픽홀) https://kshowgo.github.io/shows/jaurim-midnight-express-seoul.html
+LOCATION:Olympic Hall\, 424 Olympic-ro\, Songpa-gu\, Seoul (inside Olympic Park)
+END:VEVENT
+BEGIN:VEVENT
+UID:jaurim-midnight-express-seoul-2026-12-20@kshowgo.github.io
+DTSTAMP:20261210T042623Z
+DTSTART:20261220T080000Z
+DTEND:20261220T110000Z
+SUMMARY:Jaurim concert in Seoul
+DESCRIPTION:Jaurim Concert [MIDNIGHT EXPRESS 2026-2027] – Seoul at Olympic Hall (서울 송파구 올림픽로 424 올림픽공원 올림픽홀) https://kshowgo.github.io/shows/jaurim-midnight-express-seoul.html
+LOCATION:Olympic Hall\, 424 Olympic-ro\, Songpa-gu\, Seoul (inside Olympic Park)
+END:VEVENT
+BEGIN:VEVENT
+UID:sbs-gayo-daejeon-2026-2026-12-24@kshowgo.github.io
+DTSTAMP:20261210T042623Z
+DTSTART:20261224T073000Z
+DTEND:20261224T103000Z
+SUMMARY:2026 SBS Gayo Daejeon (SBS 가요대전)
+DESCRIPTION:2026 SBS Gayo Daejeon (SBS 가요대전) at KINTEX (경기 고양시 일산서구 킨텍스) https://kshowgo.github.io/shows/sbs-gayo-daejeon-2026.html
+LOCATION:KINTEX\, Ilsanseo-gu\, Goyang\, Gyeonggi-do (about 1 hour from central Seoul)
+END:VEVENT
+BEGIN:VEVENT
+UID:sbs-gayo-daejeon-2026-2026-12-25@kshowgo.github.io
+DTSTAMP:20261210T042623Z
+DTSTART:20261225T083000Z
+DTEND:20261225T113000Z
+SUMMARY:2026 SBS Gayo Daejeon (SBS 가요대전)
+DESCRIPTION:2026 SBS Gayo Daejeon (SBS 가요대전) at KINTEX (경기 고양시 일산서구 킨텍스) https://kshowgo.github.io/shows/sbs-gayo-daejeon-2026.html
+LOCATION:KINTEX\, Ilsanseo-gu\, Goyang\, Gyeonggi-do (about 1 hour from central Seoul)
+END:VEVENT
+BEGIN:VEVENT
+UID:jy-park-wet-concert-2026-2026-12-24@kshowgo.github.io
+DTSTAMP:20261210T042623Z
+DTSTART:20261224T100000Z
+DTEND:20261224T130000Z
+SUMMARY:J.Y. Park concert in Seoul
+DESCRIPTION:2026 J.Y. PARK CONCERT 〈WET〉 at Olympic Hall (서울 송파구 올림픽로 424 올림픽공원 올림픽홀). Start time not announced yet. https://kshowgo.github.io/shows/jy-park-wet-concert-2026.html
+LOCATION:Olympic Hall\, 424 Olympic-ro\, Songpa-gu\, Seoul (inside Olympic Park)
+END:VEVENT
+BEGIN:VEVENT
+UID:jy-park-wet-concert-2026-2026-12-25@kshowgo.github.io
+DTSTAMP:20261210T042623Z
+DTSTART:20261225T100000Z
+DTEND:20261225T130000Z
+SUMMARY:J.Y. Park concert in Seoul
+DESCRIPTION:2026 J.Y. PARK CONCERT 〈WET〉 at Olympic Hall (서울 송파구 올림픽로 424 올림픽공원 올림픽홀). Start time not announced yet. https://kshowgo.github.io/shows/jy-park-wet-concert-2026.html
+LOCATION:Olympic Hall\, 424 Olympic-ro\, Songpa-gu\, Seoul (inside Olympic Park)
+END:VEVENT
+BEGIN:VEVENT
+UID:jy-park-wet-concert-2026-2026-12-26@kshowgo.github.io
+DTSTAMP:20261210T042623Z
+DTSTART:20261226T100000Z
+DTEND:20261226T130000Z
+SUMMARY:J.Y. Park concert in Seoul
+DESCRIPTION:2026 J.Y. PARK CONCERT 〈WET〉 at Olympic Hall (서울 송파구 올림픽로 424 올림픽공원 올림픽홀). Start time not announced yet. https://kshowgo.github.io/shows/jy-park-wet-concert-2026.html
+LOCATION:Olympic Hall\, 424 Olympic-ro\, Songpa-gu\, Seoul (inside Olympic Park)
+END:VEVENT
+BEGIN:VEVENT
+UID:sung-si-kyung-year-end-concert-2026-2026-12-31@kshowgo.github.io
+DTSTAMP:20261210T042623Z
+DTSTART:20261231T120000Z
+DTEND:20261231T150000Z
+SUMMARY:Sung Si-kyung concert in Seoul
+DESCRIPTION:2026 Sung Si-kyung Year-End Concert at KSPO DOME (서울 송파구 올림픽로 424 올림픽공원) https://kshowgo.github.io/shows/sung-si-kyung-year-end-concert-2026.html
+LOCATION:KSPO DOME\, 424 Olympic-ro\, Songpa-gu\, Seoul
+END:VEVENT
+BEGIN:VEVENT
+UID:sung-si-kyung-year-end-concert-2026-2027-01-01@kshowgo.github.io
+DTSTAMP:20261210T042623Z
+DTSTART:20270101T100000Z
+DTEND:20270101T130000Z
+SUMMARY:Sung Si-kyung concert in Seoul
+DESCRIPTION:2026 Sung Si-kyung Year-End Concert at KSPO DOME (서울 송파구 올림픽로 424 올림픽공원) https://kshowgo.github.io/shows/sung-si-kyung-year-end-concert-2026.html
+LOCATION:KSPO DOME\, 424 Olympic-ro\, Songpa-gu\, Seoul
+END:VEVENT
+BEGIN:VEVENT
+UID:sung-si-kyung-year-end-concert-2026-2027-01-02@kshowgo.github.io
+DTSTAMP:20261210T042623Z
+DTSTART:20270102T090000Z
+DTEND:20270102T120000Z
+SUMMARY:Sung Si-kyung concert in Seoul
+DESCRIPTION:2026 Sung Si-kyung Year-End Concert at KSPO DOME (서울 송파구 올림픽로 424 올림픽공원) https://kshowgo.github.io/shows/sung-si-kyung-year-end-concert-2026.html
+LOCATION:KSPO DOME\, 424 Olympic-ro\, Songpa-gu\, Seoul
+END:VEVENT
+BEGIN:VEVENT
+UID:sung-si-kyung-year-end-concert-2026-2027-01-03@kshowgo.github.io
+DTSTAMP:20261210T042623Z
+DTSTART:20270103T090000Z
+DTEND:20270103T120000Z
+SUMMARY:Sung Si-kyung concert in Seoul
+DESCRIPTION:2026 Sung Si-kyung Year-End Concert at KSPO DOME (서울 송파구 올림픽로 424 올림픽공원) https://kshowgo.github.io/shows/sung-si-kyung-year-end-concert-2026.html
+LOCATION:KSPO DOME\, 424 Olympic-ro\, Songpa-gu\, Seoul
+END:VEVENT
+BEGIN:VEVENT
+UID:stray-kids-run-it-seoul-special-2027-2027-01-01@kshowgo.github.io
+DTSTAMP:20261210T042623Z
+DTSTART:20270101T090000Z
+DTEND:20270101T120000Z
+SUMMARY:Stray Kids concert in Seoul
+DESCRIPTION:Stray Kids World Tour 〈RUN IT SEOUL SPECIAL〉 at Gocheok Sky Dome (서울 구로구 경인로 430) https://kshowgo.github.io/shows/stray-kids-run-it-seoul-special-2027.html
+LOCATION:Gocheok Sky Dome\, 430 Gyeongin-ro\, Guro-gu\, Seoul
+END:VEVENT
+BEGIN:VEVENT
+UID:stray-kids-run-it-seoul-special-2027-2027-01-02@kshowgo.github.io
+DTSTAMP:20261210T042623Z
+DTSTART:20270102T080000Z
+DTEND:20270102T110000Z
+SUMMARY:Stray Kids concert in Seoul
+DESCRIPTION:Stray Kids World Tour 〈RUN IT SEOUL SPECIAL〉 at Gocheok Sky Dome (서울 구로구 경인로 430) https://kshowgo.github.io/shows/stray-kids-run-it-seoul-special-2027.html
+LOCATION:Gocheok Sky Dome\, 430 Gyeongin-ro\, Guro-gu\, Seoul
+END:VEVENT
+BEGIN:VEVENT
+UID:simon-dominic-simon-says-concert-2027-01-09@kshowgo.github.io
+DTSTAMP:20261210T042623Z
+DTSTART:20270109T090000Z
+DTEND:20270109T120000Z
+SUMMARY:Simon Dominic concert in Seoul
+DESCRIPTION:SIMON DOMINIC 1ST CONCERT 〈SIMON SAYS〉 at YES24 LIVE HALL (서울 광진구 광장동 YES24 라이브홀) https://kshowgo.github.io/shows/simon-dominic-simon-says-concert.html
+LOCATION:YES24 LIVE HALL\, Gwangjang-dong\, Gwangjin-gu\, Seoul
+END:VEVENT
+BEGIN:VEVENT
+UID:simon-dominic-simon-says-concert-2027-01-10@kshowgo.github.io
+DTSTAMP:20261210T042623Z
+DTSTART:20270110T080000Z
+DTEND:20270110T110000Z
+SUMMARY:Simon Dominic concert in Seoul
+DESCRIPTION:SIMON DOMINIC 1ST CONCERT 〈SIMON SAYS〉 at YES24 LIVE HALL (서울 광진구 광장동 YES24 라이브홀) https://kshowgo.github.io/shows/simon-dominic-simon-says-concert.html
+LOCATION:YES24 LIVE HALL\, Gwangjang-dong\, Gwangjin-gu\, Seoul
+END:VEVENT
+BEGIN:VEVENT
+UID:ikon-fourever-homecoming-seoul-2027-2027-01-09@kshowgo.github.io
+DTSTAMP:20261210T042623Z
+DTSTART:20270109T080000Z
+DTEND:20270109T110000Z
+SUMMARY:iKON FANCONCERT in SEOUL -FOUREVER HOMECOMING-
+DESCRIPTION:iKON FANCONCERT in SEOUL -FOUREVER HOMECOMING- at Sejong University Daeyang Hall (서울 광진구 능동로 209) https://kshowgo.github.io/shows/ikon-fourever-homecoming-seoul-2027.html
+LOCATION:Sejong University Daeyang Hall\, 209 Neungdong-ro\, Gwangjin-gu\, Seoul
+END:VEVENT
+BEGIN:VEVENT
+UID:ikon-fourever-homecoming-seoul-2027-2027-01-10@kshowgo.github.io
+DTSTAMP:20261210T042623Z
+DTSTART:20270110T070000Z
+DTEND:20270110T100000Z
+SUMMARY:iKON FANCONCERT in SEOUL -FOUREVER HOMECOMING-
+DESCRIPTION:iKON FANCONCERT in SEOUL -FOUREVER HOMECOMING- at Sejong University Daeyang Hall (서울 광진구 능동로 209) https://kshowgo.github.io/shows/ikon-fourever-homecoming-seoul-2027.html
+LOCATION:Sejong University Daeyang Hall\, 209 Neungdong-ro\, Gwangjin-gu\, Seoul
+END:VEVENT
+BEGIN:VEVENT
+UID:super-junior-de-destival-incheon-2027-2027-01-09@kshowgo.github.io
+DTSTAMP:20261210T042623Z
+DTSTART:20270109T090000Z
+DTEND:20270109T120000Z
+SUMMARY:SUPER JUNIOR-D&E concert in Incheon
+DESCRIPTION:2027 SUPER JUNIOR-D&E LIVE TOUR D&ESTIVAL: The 15/15 at NAVER ARENA at INSPIRE (인천 중구 공항문화로 127) https://kshowgo.github.io/shows/super-junior-de-destival-incheon-2027.html
+LOCATION:NAVER ARENA at INSPIRE\, 127 Gonghangmunhwa-ro\, Jung-gu\, Incheon (next to Incheon Airport\, 1.5–2 hours from central Seoul)
+END:VEVENT
+BEGIN:VEVENT
+UID:super-junior-de-destival-incheon-2027-2027-01-10@kshowgo.github.io
+DTSTAMP:20261210T042623Z
+DTSTART:20270110T070000Z
+DTEND:20270110T100000Z
+SUMMARY:SUPER JUNIOR-D&E concert in Incheon
+DESCRIPTION:2027 SUPER JUNIOR-D&E LIVE TOUR D&ESTIVAL: The 15/15 at NAVER ARENA at INSPIRE (인천 중구 공항문화로 127) https://kshowgo.github.io/shows/super-junior-de-destival-incheon-2027.html
+LOCATION:NAVER ARENA at INSPIRE\, 127 Gonghangmunhwa-ro\, Jung-gu\, Incheon (next to Incheon Airport\, 1.5–2 hours from central Seoul)
+END:VEVENT
+BEGIN:VEVENT
+UID:xlov-l-ov-or-x-seoul-2027-2027-01-09@kshowgo.github.io
+DTSTAMP:20261210T042623Z
+DTSTART:20270109T090000Z
+DTEND:20270109T120000Z
+SUMMARY:XLOV concert in Seoul
+DESCRIPTION:2027 XLOV TOUR 〈L:(O)v or (X)〉 IN SEOUL at Sungshin Women's University Woonjung Green Campus Auditorium (서울 강북구 도봉로76가길 55) https://kshowgo.github.io/shows/xlov-l-ov-or-x-seoul-2027.html
+LOCATION:Sungshin Women's University Woonjung Green Campus Auditorium\, 55 Dobong-ro 76ga-gil\, Gangbuk-gu\, Seoul
+END:VEVENT
+BEGIN:VEVENT
+UID:xlov-l-ov-or-x-seoul-2027-2027-01-10@kshowgo.github.io
+DTSTAMP:20261210T042623Z
+DTSTART:20270110T080000Z
+DTEND:20270110T110000Z
+SUMMARY:XLOV concert in Seoul
+DESCRIPTION:2027 XLOV TOUR 〈L:(O)v or (X)〉 IN SEOUL at Sungshin Women's University Woonjung Green Campus Auditorium (서울 강북구 도봉로76가길 55) https://kshowgo.github.io/shows/xlov-l-ov-or-x-seoul-2027.html
+LOCATION:Sungshin Women's University Woonjung Green Campus Auditorium\, 55 Dobong-ro 76ga-gil\, Gangbuk-gu\, Seoul
+END:VEVENT
+BEGIN:VEVENT
+UID:taeyeon-fly-in-seoul-2027-01-15@kshowgo.github.io
+DTSTAMP:20261210T042623Z
+DTSTART:20270115T100000Z
+DTEND:20270115T130000Z
+SUMMARY:TAEYEON concert in Seoul
+DESCRIPTION:TAEYEON CONCERT – F.L.Y. in Seoul at KSPO DOME (서울 송파구 올림픽로 424 올림픽공원) https://kshowgo.github.io/shows/taeyeon-fly-in-seoul.html
+LOCATION:KSPO DOME\, 424 Olympic-ro\, Songpa-gu\, Seoul
+END:VEVENT
+BEGIN:VEVENT
+UID:taeyeon-fly-in-seoul-2027-01-16@kshowgo.github.io
+DTSTAMP:20261210T042623Z
+DTSTART:20270116T080000Z
+DTEND:20270116T110000Z
+SUMMARY:TAEYEON concert in Seoul
+DESCRIPTION:TAEYEON CONCERT – F.L.Y. in Seoul at KSPO DOME (서울 송파구 올림픽로 424 올림픽공원) https://kshowgo.github.io/shows/taeyeon-fly-in-seoul.html
+LOCATION:KSPO DOME\, 424 Olympic-ro\, Songpa-gu\, Seoul
+END:VEVENT
+BEGIN:VEVENT
+UID:taeyeon-fly-in-seoul-2027-01-17@kshowgo.github.io
+DTSTAMP:20261210T042623Z
+DTSTART:20270117T080000Z
+DTEND:20270117T110000Z
+SUMMARY:TAEYEON concert in Seoul
+DESCRIPTION:TAEYEON CONCERT – F.L.Y. in Seoul at KSPO DOME (서울 송파구 올림픽로 424 올림픽공원) https://kshowgo.github.io/shows/taeyeon-fly-in-seoul.html
+LOCATION:KSPO DOME\, 424 Olympic-ro\, Songpa-gu\, Seoul
+END:VEVENT
+BEGIN:VEVENT
+UID:epik-high-concert-2027-2027-01-22@kshowgo.github.io
+DTSTAMP:20261210T042623Z
+DTSTART:20270122T110000Z
+DTEND:20270122T140000Z
+SUMMARY:Epik High concert in Seoul
+DESCRIPTION:2027 Epik High Concert at KSPO DOME (서울 송파구 올림픽로 424 올림픽공원) https://kshowgo.github.io/shows/epik-high-concert-2027.html
+LOCATION:KSPO DOME\, 424 Olympic-ro\, Songpa-gu\, Seoul
+END:VEVENT
+BEGIN:VEVENT
+UID:epik-high-concert-2027-2027-01-23@kshowgo.github.io
+DTSTAMP:20261210T042623Z
+DTSTART:20270123T090000Z
+DTEND:20270123T120000Z
+SUMMARY:Epik High concert in Seoul
+DESCRIPTION:2027 Epik High Concert at KSPO DOME (서울 송파구 올림픽로 424 올림픽공원) https://kshowgo.github.io/shows/epik-high-concert-2027.html
+LOCATION:KSPO DOME\, 424 Olympic-ro\, Songpa-gu\, Seoul
+END:VEVENT
+BEGIN:VEVENT
+UID:epik-high-concert-2027-2027-01-24@kshowgo.github.io
+DTSTAMP:20261210T042623Z
+DTSTART:20270124T070000Z
+DTEND:20270124T100000Z
+SUMMARY:Epik High concert in Seoul
+DESCRIPTION:2027 Epik High Concert at KSPO DOME (서울 송파구 올림픽로 424 올림픽공원) https://kshowgo.github.io/shows/epik-high-concert-2027.html
+LOCATION:KSPO DOME\, 424 Olympic-ro\, Songpa-gu\, Seoul
+END:VEVENT
+BEGIN:VEVENT
+UID:ateez-zero-to-all-incheon-2027-2027-01-22@kshowgo.github.io
+DTSTAMP:20261210T042623Z
+DTSTART:20270122T100000Z
+DTEND:20270122T130000Z
+SUMMARY:ATEEZ concert in Incheon
+DESCRIPTION:2027 ATEEZ WORLD TOUR [ZERO TO ALL] IN INCHEON at NAVER ARENA at INSPIRE (인천 중구 공항문화로 127) https://kshowgo.github.io/shows/ateez-zero-to-all-incheon-2027.html
+LOCATION:NAVER ARENA at INSPIRE\, 127 Gonghangmunhwa-ro\, Jung-gu\, Incheon (next to Incheon Airport\, 1.5–2 hours from central Seoul)
+END:VEVENT
+BEGIN:VEVENT
+UID:ateez-zero-to-all-incheon-2027-2027-01-23@kshowgo.github.io
+DTSTAMP:20261210T042623Z
+DTSTART:20270123T080000Z
+DTEND:20270123T110000Z
+SUMMARY:ATEEZ concert in Incheon
+DESCRIPTION:2027 ATEEZ WORLD TOUR [ZERO TO ALL] IN INCHEON at NAVER ARENA at INSPIRE (인천 중구 공항문화로 127) https://kshowgo.github.io/shows/ateez-zero-to-all-incheon-2027.html
+LOCATION:NAVER ARENA at INSPIRE\, 127 Gonghangmunhwa-ro\, Jung-gu\, Incheon (next to Incheon Airport\, 1.5–2 hours from central Seoul)
+END:VEVENT
+BEGIN:VEVENT
+UID:ateez-zero-to-all-incheon-2027-2027-01-24@kshowgo.github.io
+DTSTAMP:20261210T042623Z
+DTSTART:20270124T070000Z
+DTEND:20270124T100000Z
+SUMMARY:ATEEZ concert in Incheon
+DESCRIPTION:2027 ATEEZ WORLD TOUR [ZERO TO ALL] IN INCHEON at NAVER ARENA at INSPIRE (인천 중구 공항문화로 127) https://kshowgo.github.io/shows/ateez-zero-to-all-incheon-2027.html
+LOCATION:NAVER ARENA at INSPIRE\, 127 Gonghangmunhwa-ro\, Jung-gu\, Incheon (next to Incheon Airport\, 1.5–2 hours from central Seoul)
+END:VEVENT
+BEGIN:VEVENT
+UID:ive-show-what-i-am-encore-seoul-sale@kshowgo.github.io
+DTSTAMP:20261210T042623Z
+DTSTART:20261218T110000Z
+DTEND:20261218T113000Z
+SUMMARY:Tickets open: IVE
+DESCRIPTION:Global fan club presale Dec 17\, 20:00 KST. General sale Dec 18\, 20:00 KST. https://ticket.melon.com/csoon/detail.htm?csoonId=13340 https://kshowgo.github.io/shows/ive-show-what-i-am-encore-seoul.html
+LOCATION:KSPO DOME\, 424 Olympic-ro\, Songpa-gu\, Seoul
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Tickets open: IVE
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ive-show-what-i-am-encore-seoul-2027-01-29@kshowgo.github.io
+DTSTAMP:20261210T042623Z
+DTSTART:20270129T103000Z
+DTEND:20270129T133000Z
+SUMMARY:IVE concert in Seoul
+DESCRIPTION:IVE WORLD TOUR 〈SHOW WHAT I AM〉 ENCORE at KSPO DOME (서울 송파구 올림픽로 424 올림픽공원) https://kshowgo.github.io/shows/ive-show-what-i-am-encore-seoul.html
+LOCATION:KSPO DOME\, 424 Olympic-ro\, Songpa-gu\, Seoul
+END:VEVENT
+BEGIN:VEVENT
+UID:ive-show-what-i-am-encore-seoul-2027-01-30@kshowgo.github.io
+DTSTAMP:20261210T042623Z
+DTSTART:20270130T090000Z
+DTEND:20270130T120000Z
+SUMMARY:IVE concert in Seoul
+DESCRIPTION:IVE WORLD TOUR 〈SHOW WHAT I AM〉 ENCORE at KSPO DOME (서울 송파구 올림픽로 424 올림픽공원) https://kshowgo.github.io/shows/ive-show-what-i-am-encore-seoul.html
+LOCATION:KSPO DOME\, 424 Olympic-ro\, Songpa-gu\, Seoul
+END:VEVENT
+BEGIN:VEVENT
+UID:ive-show-what-i-am-encore-seoul-2027-01-31@kshowgo.github.io
+DTSTAMP:20261210T042623Z
+DTSTART:20270131T070000Z
+DTEND:20270131T100000Z
+SUMMARY:IVE concert in Seoul
+DESCRIPTION:IVE WORLD TOUR 〈SHOW WHAT I AM〉 ENCORE at KSPO DOME (서울 송파구 올림픽로 424 올림픽공원) https://kshowgo.github.io/shows/ive-show-what-i-am-encore-seoul.html
+LOCATION:KSPO DOME\, 424 Olympic-ro\, Songpa-gu\, Seoul
+END:VEVENT
+BEGIN:VEVENT
+UID:hanteo-music-awards-2026-2027-01-29@kshowgo.github.io
+DTSTAMP:20261210T042623Z
+DTSTART:20270129T100000Z
+DTEND:20270129T130000Z
+SUMMARY:Hanteo Music Awards 2026 (HMA)
+DESCRIPTION:Hanteo Music Awards 2026 (HMA) at KINTEX (경기 고양시 일산서구 킨텍스). Start time not announced yet. https://kshowgo.github.io/shows/hanteo-music-awards-2026.html
+LOCATION:KINTEX\, Ilsanseo-gu\, Goyang\, Gyeonggi-do (about 1 hour from central Seoul)
+END:VEVENT
+BEGIN:VEVENT
+UID:katseye-wildworld-tour-seoul-2027-2027-02-04@kshowgo.github.io
+DTSTAMP:20261210T042623Z
+DTSTART:20270204T110000Z
+DTEND:20270204T140000Z
+SUMMARY:KATSEYE concert in Seoul
+DESCRIPTION:KATSEYE: THE WILDWORLD TOUR at KSPO DOME (서울 송파구 올림픽로 424 올림픽공원) https://kshowgo.github.io/shows/katseye-wildworld-tour-seoul-2027.html
+LOCATION:KSPO DOME\, 424 Olympic-ro\, Songpa-gu\, Seoul
+END:VEVENT
+END:VCALENDAR
