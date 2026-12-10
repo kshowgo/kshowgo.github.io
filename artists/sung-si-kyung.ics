@@ -1,0 +1,54 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//KShowGo//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Sung Si-kyung in Korea (KShowGo)
+X-WR-TIMEZONE:Asia/Seoul
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:Asia/Seoul
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0900
+TZOFFSETTO:+0900
+TZNAME:KST
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:sung-si-kyung-year-end-concert-2026-2026-12-31@kshowgo.github.io
+DTSTAMP:20261210T044350Z
+DTSTART:20261231T120000Z
+DTEND:20261231T150000Z
+SUMMARY:Sung Si-kyung concert in Seoul
+DESCRIPTION:2026 Sung Si-kyung Year-End Concert at KSPO DOME (서울 송파구 올림픽로 424 올림픽공원) https://kshowgo.github.io/shows/sung-si-kyung-year-end-concert-2026.html
+LOCATION:KSPO DOME\, 424 Olympic-ro\, Songpa-gu\, Seoul
+END:VEVENT
+BEGIN:VEVENT
+UID:sung-si-kyung-year-end-concert-2026-2027-01-01@kshowgo.github.io
+DTSTAMP:20261210T044350Z
+DTSTART:20270101T100000Z
+DTEND:20270101T130000Z
+SUMMARY:Sung Si-kyung concert in Seoul
+DESCRIPTION:2026 Sung Si-kyung Year-End Concert at KSPO DOME (서울 송파구 올림픽로 424 올림픽공원) https://kshowgo.github.io/shows/sung-si-kyung-year-end-concert-2026.html
+LOCATION:KSPO DOME\, 424 Olympic-ro\, Songpa-gu\, Seoul
+END:VEVENT
+BEGIN:VEVENT
+UID:sung-si-kyung-year-end-concert-2026-2027-01-02@kshowgo.github.io
+DTSTAMP:20261210T044350Z
+DTSTART:20270102T090000Z
+DTEND:20270102T120000Z
+SUMMARY:Sung Si-kyung concert in Seoul
+DESCRIPTION:2026 Sung Si-kyung Year-End Concert at KSPO DOME (서울 송파구 올림픽로 424 올림픽공원) https://kshowgo.github.io/shows/sung-si-kyung-year-end-concert-2026.html
+LOCATION:KSPO DOME\, 424 Olympic-ro\, Songpa-gu\, Seoul
+END:VEVENT
+BEGIN:VEVENT
+UID:sung-si-kyung-year-end-concert-2026-2027-01-03@kshowgo.github.io
+DTSTAMP:20261210T044350Z
+DTSTART:20270103T090000Z
+DTEND:20270103T120000Z
+SUMMARY:Sung Si-kyung concert in Seoul
+DESCRIPTION:2026 Sung Si-kyung Year-End Concert at KSPO DOME (서울 송파구 올림픽로 424 올림픽공원) https://kshowgo.github.io/shows/sung-si-kyung-year-end-concert-2026.html
+LOCATION:KSPO DOME\, 424 Olympic-ro\, Songpa-gu\, Seoul
+END:VEVENT
+END:VCALENDAR

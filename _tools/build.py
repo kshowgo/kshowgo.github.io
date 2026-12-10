@@ -16,7 +16,8 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = json.load(open(os.path.join(ROOT, "_tools", "shows.json"), encoding="utf-8"))
 I18N = json.load(open(os.path.join(ROOT, "_tools", "i18n.json"), encoding="utf-8"))
 LANGS = list(I18N)  # first one ("en") lives at the site root, others under /<lang>/
-SITE, VENUES, ALL_SHOWS = DATA["site"], DATA["venues"], DATA["shows"]
+SITE, VENUES, ALL_SHOWS, ARTISTS = DATA["site"], DATA["venues"], DATA["shows"], DATA["artists"]
+ART_SLUG = {name: slug for slug, name in ARTISTS.items()}
 KST = datetime.timezone(datetime.timedelta(hours=9))
 NOW = datetime.datetime.now(KST)
 TODAY = NOW.date()
@@ -216,6 +217,7 @@ def page(lang, title, desc, path, body, extra_head="", noindex=False):
 <nav aria-label="Main">
   <a class="logo" href="{p}">KShowGo</a>
   <a href="{p}#concerts">{E(L['nav_concerts'])}</a>
+  <a href="{p}artists/">{E(L['nav_artists'])}</a>
   <a href="{p}how-to-book.html">{E(L['nav_book'])}</a>
   <a href="{p}how-to-book.html#faq">{E(L['nav_faq'])}</a>
 </nav>
@@ -285,7 +287,7 @@ def ticket(s, lang):
     q = (s["who"] + " " + s["title"] + " " + v["name"] + " " + v["ko"]).lower()
     return f"""<a class="ticket" href="{pre(lang)}shows/{E(s['slug'])}.html" data-end="{E(s['times'][-1][0])}" data-m="{a.year}-{a.month}" data-t="{E(s['type'])}" data-q="{E(q)}">
   <div class="main">
-    <span class="tag">{E(tag(s, lang))}</span>
+    <span class="tag">{E(tag(s, lang))}</span> <span class="acc acc-{E(s['access'])}">{E(acc(s, lang)[0])}</span>
     <h3 class="who">{E(s['who'])}</h3>
     <p class="what">{E(s['title'])}</p>
     <div class="meta"><span>{E(v['name'])} <span class="ko">{E(v['ko'])}</span></span><span>{E(span(s, lang))}</span></div>
@@ -312,7 +314,15 @@ def trip_box(s, lang):
 
 # ---------- pages ----------
 
-CAL_FEED = "webcal://" + host(BASE) + "/calendar.ics"
+def sub_btns(feed):
+    """Google + Apple/Outlook buttons that subscribe to a calendar feed path like /calendar.ics."""
+    url = "webcal://" + host(BASE) + feed
+    return (f'<p><a class="btn" href="https://calendar.google.com/calendar/render?cid={quote(url, safe="")}" rel="noopener">Google Calendar</a> '
+            f'<a class="btn" href="{url}">Apple / Outlook</a></p>')
+
+
+def acc(s, lang):
+    return I18N[lang]["acc_" + s["access"]]
 
 
 def build_index(lang):
@@ -350,7 +360,7 @@ def build_index(lang):
   <section class="band wrap sub">
     <h2>{E(L['sub_h'])}</h2>
     <p>{E(L['sub_p'])}</p>
-    <p><a class="btn" href="https://calendar.google.com/calendar/render?cid={quote(CAL_FEED, safe='')}" rel="noopener">Google Calendar</a> <a class="btn" href="{CAL_FEED}">Apple / Outlook</a></p>
+    {sub_btns("/calendar.ics")}
   </section>
   <section class="band wrap cta">
     <h2>{E(L['cta_h'])}</h2>
@@ -423,8 +433,10 @@ def build_show(s, lang):
 </header>
 <main class="band wrap detail" data-end="{E(s['times'][-1][0])}">
   <span class="tag">{E(tag(s, lang))}</span>
+  <p class="accbox acc-{E(s['access'])}"><span>{E(L['acc_h'])}</span> <b>{E(acc(s, lang)[0])}</b> {E(acc(s, lang)[1])}</p>
   {alert_html(s, lang)}
   <p class="lead">{E(tx(s, lang, 'lineup'))}</p>
+  {f'<p><a href="{p}artists/{ART_SLUG[s["who"]]}.html">{E(L["art_link"].format(a=s["who"]))}</a></p>' if s["who"] in ART_SLUG else ''}
   <div class="grid">
     <section><h2>{E(L['show_times'])}</h2><table><tbody>{times}</tbody></table></section>
     <section><h2>{E(L['prices_h'])}</h2><table><tbody>{prices}</tbody></table><p class="note">{E(L['fees_note'])}</p></section>
@@ -451,6 +463,40 @@ def build_show(s, lang):
 </main>"""
     fmt = {"who": s["who"], "title": s["title"], "span": span(s, lang), "venue": v["name"], "city": v.get("city", "Seoul")}
     return page(lang, L["show_title"].format(**fmt), L["show_desc"].format(**fmt), f"shows/{s['slug']}.html", body, extra_head=head)
+
+
+def art_shows(name):
+    return [s for s in SHOWS if s["who"] == name]
+
+
+def build_artist(slug, lang):
+    L, p, name = I18N[lang], pre(lang), ARTISTS[slug]
+    shows = art_shows(name)
+    lst = "".join(ticket(s, lang) for s in shows) or f'<p class="lead">{E(L["art_none"])}</p>'
+    body = f"""<header class="hero band small"><div class="wrap">
+    <p class="crumb"><a href="{p}artists/">{E(L['nav_artists'])}</a></p>
+    <h1>{E(L['art_h1'].format(a=name))}</h1>
+    <p class="lead">{E(L['art_lead'])}</p>
+  </div></header>
+<main class="band wrap">
+  <div class="list mini">{lst}</div>
+  <section class="sub"><h2>{E(L['art_sub_h'].format(a=name))}</h2><p>{E(L['art_sub_p'].format(a=name))}</p>{sub_btns(f"/artists/{slug}.ics")}</section>
+</main>"""
+    return page(lang, L["art_title"].format(a=name), L["art_desc"].format(a=name), f"artists/{slug}.html", body)
+
+
+def build_artists(lang):
+    L, p = I18N[lang], pre(lang)
+    items = ""
+    for slug, name in sorted(ARTISTS.items(), key=lambda x: x[1].lower()):
+        n = len(art_shows(name))
+        items += f'<li><a href="{p}artists/{slug}.html"><b>{E(name)}</b></a> <span class="ko">{E(L["arts_n"].format(n=n) if n else L["arts_zero"])}</span></li>'
+    body = f"""<header class="hero band small"><div class="wrap">
+    <h1>{E(L['arts_h1'])}</h1>
+    <p class="lead">{E(L['arts_lead'])}</p>
+  </div></header>
+<main class="band wrap"><ul class="artists">{items}</ul></main>"""
+    return page(lang, L["arts_title"], L["arts_desc"], "artists/", body)
 
 
 def build_guide(lang):
@@ -501,7 +547,7 @@ def llms_txt():
     for s in SHOWS:
         v = VENUES[s["venue"]]
         price = "; ".join(f"{a} {b}" for a, b in s["prices"])
-        out.append(f"- [{s['title']}]({BASE}/shows/{s['slug']}.html): {span(s, LANGS[0])}, {v['name']} ({v['addr']}). {s['type']}. Prices: {price}. Facts checked {s['checked']}.")
+        out.append(f"- [{s['title']}]({BASE}/shows/{s['slug']}.html): {span(s, LANGS[0])}, {v['name']} ({v['addr']}). {s['type']}. Overseas fans: {I18N['en']['acc_' + s['access']][0]}. Prices: {price}. Facts checked {s['checked']}.")
     return "\n".join(out) + "\n"
 
 
@@ -515,9 +561,9 @@ def write(rel, text):
 def main():
     for lang in LANGS:
         root = "" if lang == LANGS[0] else lang + "/"
-        showdir = os.path.join(ROOT, root, "shows")
-        if os.path.isdir(showdir):
-            shutil.rmtree(showdir)
+        for sub in ("shows", "artists"):
+            if os.path.isdir(os.path.join(ROOT, root, sub)):
+                shutil.rmtree(os.path.join(ROOT, root, sub))
     urls = []
     for lang in LANGS:
         root = "" if lang == LANGS[0] else lang + "/"
@@ -529,17 +575,26 @@ def main():
         urls += ["", "how-to-book.html"]
         for s in SHOWS:
             write(f"{root}shows/{s['slug']}.html", build_show(s, lang))
+        write(root + "artists/index.html", build_artists(lang))
+        for slug in ARTISTS:
+            write(f"{root}artists/{slug}.html", build_artist(slug, lang))
     for s in SHOWS:
         write(f"shows/{s['slug']}.ics", ics([s]))
+    # The VTIMEZONE keeps a feed valid when an artist has no dates (a calendar needs at least one component).
+    feed = ["X-WR-TIMEZONE:Asia/Seoul", "REFRESH-INTERVAL;VALUE=DURATION:PT12H", "X-PUBLISHED-TTL:PT12H", "BEGIN:VTIMEZONE", "TZID:Asia/Seoul",
+            "BEGIN:STANDARD", "DTSTART:19700101T000000", "TZOFFSETFROM:+0900", "TZOFFSETTO:+0900", "TZNAME:KST", "END:STANDARD", "END:VTIMEZONE"]
+    for slug, name in ARTISTS.items():
+        write(f"artists/{slug}.ics", ics(art_shows(name), [f"X-WR-CALNAME:{name} in Korea (KShowGo)", *feed]))
+    write("calendar.ics", ics(SHOWS, ["X-WR-CALNAME:KShowGo K-pop concerts in Korea", *feed]))
     # Subscribable feed: calendar apps re-download it, so new shows and ticket openings appear by themselves.
-    write("calendar.ics", ics(SHOWS, ["X-WR-CALNAME:KShowGo K-pop concerts in Korea", "X-WR-TIMEZONE:Asia/Seoul",
-                                      "REFRESH-INTERVAL;VALUE=DURATION:PT12H", "X-PUBLISHED-TTL:PT12H"]))
+
     # sitemap with hreflang alternates
-    paths = ["", "how-to-book.html"] + [f"shows/{s['slug']}.html" for s in SHOWS]
+    paths = ["", "how-to-book.html", "artists/"] + [f"shows/{s['slug']}.html" for s in SHOWS] + [f"artists/{a}.html" for a in ARTISTS]
     # lastmod = the day the facts on that page were last checked, so Google can trust it
     # (a date that changes every day for every page gets ignored).
     newest = max([s["checked"] for s in SHOWS], default=SITE["updated"])
-    mod = {"": newest, "how-to-book.html": newest} | {f"shows/{s['slug']}.html": s["checked"] for s in SHOWS}
+    mod = {"": newest, "how-to-book.html": newest, "artists/": newest} | {f"shows/{s['slug']}.html": s["checked"] for s in SHOWS}
+    mod |= {f"artists/{a}.html": max([s["checked"] for s in art_shows(n)], default=newest) for a, n in ARTISTS.items()}
     entries = ""
     for path in paths:
         alts = "".join(f'<xhtml:link rel="alternate" hreflang="{E(I18N[l]["html_lang"])}" href="{E(BASE + pre(l) + path)}"/>' for l in LANGS)

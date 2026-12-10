@@ -110,3 +110,10 @@ td.num{white-space:normal;text-align:right;min-width:40%}
 .langbar a[aria-current]{font-weight:700;text-decoration:underline;text-underline-offset:4px}
 .langbar a:focus-visible{outline:2px solid var(--bg);outline-offset:2px}
 .sub{border-top:1px solid var(--line)}.sub .btn{margin:4px 8px 4px 0}
+.acc{display:inline-block;font-size:13px;font-weight:700;padding:3px 10px;border-radius:999px;margin-bottom:8px}
+.acc-yes{background:light-dark(#e3f7ea,#143323);color:light-dark(#0b6b34,#7fe0a6)}
+.acc-limited,.acc-tba{background:var(--warn);color:light-dark(#7a5200,#f1c96a)}
+.acc-no{background:light-dark(#fde5e5,#3a1616);color:light-dark(#a21b1b,#ff9c9c)}
+.accbox{border-radius:12px;padding:14px 16px;margin:4px 0 16px;max-width:70ch;color:var(--ink)}
+.accbox span{display:block;font-size:14px;color:var(--soft)}.accbox b{display:block;font-size:20px}
+.artists{columns:16rem;padding-left:20px;font-size:18px}.artists li{margin:8px 0}

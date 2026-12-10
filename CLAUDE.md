@@ -36,9 +36,12 @@ Always work in ponytail mode (load the `ponytail` skill, level full) unless the 
 | `sale` | `[["Stage", "Date and time KST"]]` fan club check, presale, general sale |
 | `tips` | short, specific tips for foreign fans |
 | `alert` | optional `{"text": "...", "until": "2026-12-18T20:00:00+09:00"}` for a ticket sale that has not opened yet. It shows in "Ticket sales opening soon" until `until`. End `text` with the sale time that equals `until`, because the page converts that time to the visitor's time zone right after the text |
+| `access` | can overseas fans buy? `yes` (an English/global booking site sells it), `limited` (only a travel package, or needs a Korean phone/fan club), `no` (no way for overseas fans now), `tba` (sales not announced). Shown as a badge on cards and a box at the top of the show page. Re-check it with the other facts |
 | `sources` | URLs where every fact above was checked. Required |
 | `checked` | `YYYY-MM-DD` date the facts were last checked |
 | `tr` | translations, one block per non-English language in `i18n.json`: `{"vi": {"lineup", "buy", "tips": [...], "prices": [[label, value]...], "sale": [[label, value]...], "links": [label per link], "alert": text if there is an alert}, "id": {...}}`. Same rows as English. Dates inside text use the local style (vi `17/12/2026`, id `17 Des 2026`). Artist names, show titles, venue names, prices in ₩ and KST times stay as in English. `validate.py` fails if any translation is missing |
+
+Top-level `artists` maps artist page slug to the exact `who` name (`"ive": "IVE"`). Every `Concert` or `Fan meeting` needs its `who` there (`validate.py` checks). Never remove or rename an artist: `artists/<slug>.html` stays up with "no dates right now" and its calendar feed `artists/<slug>.ics`, so fans who follow it get the next show.
 
 Venues also need `tr.<lang>.subway`, and `city` when the venue is not in Seoul (used in page titles).
 

@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//KShowGo//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Epik High in Korea (KShowGo)
+X-WR-TIMEZONE:Asia/Seoul
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:Asia/Seoul
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0900
+TZOFFSETTO:+0900
+TZNAME:KST
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:epik-high-concert-2027-2027-01-22@kshowgo.github.io
+DTSTAMP:20261210T044350Z
+DTSTART:20270122T110000Z
+DTEND:20270122T140000Z
+SUMMARY:Epik High concert in Seoul
+DESCRIPTION:2027 Epik High Concert at KSPO DOME (서울 송파구 올림픽로 424 올림픽공원) https://kshowgo.github.io/shows/epik-high-concert-2027.html
+LOCATION:KSPO DOME\, 424 Olympic-ro\, Songpa-gu\, Seoul
+END:VEVENT
+BEGIN:VEVENT
+UID:epik-high-concert-2027-2027-01-23@kshowgo.github.io
+DTSTAMP:20261210T044350Z
+DTSTART:20270123T090000Z
+DTEND:20270123T120000Z
+SUMMARY:Epik High concert in Seoul
+DESCRIPTION:2027 Epik High Concert at KSPO DOME (서울 송파구 올림픽로 424 올림픽공원) https://kshowgo.github.io/shows/epik-high-concert-2027.html
+LOCATION:KSPO DOME\, 424 Olympic-ro\, Songpa-gu\, Seoul
+END:VEVENT
+BEGIN:VEVENT
+UID:epik-high-concert-2027-2027-01-24@kshowgo.github.io
+DTSTAMP:20261210T044350Z
+DTSTART:20270124T070000Z
+DTEND:20270124T100000Z
+SUMMARY:Epik High concert in Seoul
+DESCRIPTION:2027 Epik High Concert at KSPO DOME (서울 송파구 올림픽로 424 올림픽공원) https://kshowgo.github.io/shows/epik-high-concert-2027.html
+LOCATION:KSPO DOME\, 424 Olympic-ro\, Songpa-gu\, Seoul
+END:VEVENT
+END:VCALENDAR

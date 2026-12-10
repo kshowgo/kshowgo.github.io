@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//KShowGo//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Stray Kids in Korea (KShowGo)
+X-WR-TIMEZONE:Asia/Seoul
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:Asia/Seoul
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0900
+TZOFFSETTO:+0900
+TZNAME:KST
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:stray-kids-run-it-seoul-special-2027-2027-01-01@kshowgo.github.io
+DTSTAMP:20261210T044350Z
+DTSTART:20270101T090000Z
+DTEND:20270101T120000Z
+SUMMARY:Stray Kids concert in Seoul
+DESCRIPTION:Stray Kids World Tour 〈RUN IT SEOUL SPECIAL〉 at Gocheok Sky Dome (서울 구로구 경인로 430) https://kshowgo.github.io/shows/stray-kids-run-it-seoul-special-2027.html
+LOCATION:Gocheok Sky Dome\, 430 Gyeongin-ro\, Guro-gu\, Seoul
+END:VEVENT
+BEGIN:VEVENT
+UID:stray-kids-run-it-seoul-special-2027-2027-01-02@kshowgo.github.io
+DTSTAMP:20261210T044350Z
+DTSTART:20270102T080000Z
+DTEND:20270102T110000Z
+SUMMARY:Stray Kids concert in Seoul
+DESCRIPTION:Stray Kids World Tour 〈RUN IT SEOUL SPECIAL〉 at Gocheok Sky Dome (서울 구로구 경인로 430) https://kshowgo.github.io/shows/stray-kids-run-it-seoul-special-2027.html
+LOCATION:Gocheok Sky Dome\, 430 Gyeongin-ro\, Guro-gu\, Seoul
+END:VEVENT
+END:VCALENDAR

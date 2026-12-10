@@ -56,6 +56,17 @@ for i, s in enumerate(d["shows"]):
         except Exception:
             errs.append(f"{tag}: alert.until must be like 2026-12-18T20:00:00+09:00")
 
+ACCESS = {"yes", "limited", "no", "tba"}
+names = set(d.get("artists", {}).values())
+for k in d.get("artists", {}):
+    if not re.fullmatch(r"[a-z0-9]+(-[a-z0-9]+)*", k):
+        errs.append(f"artist slug {k}: must be lowercase letters, digits and hyphens")
+for s in d["shows"]:
+    if s.get("access") not in ACCESS:
+        errs.append(f"{s.get('slug')}: access must be one of {sorted(ACCESS)}")
+    if s.get("type") in ("Concert", "Fan meeting") and s.get("who") not in names:
+        errs.append(f"{s.get('slug')}: add \"<slug>\": \"{s.get('who')}\" to artists (never remove an artist; its page stays up)")
+
 # Translations: every show and venue needs every language in _tools/i18n.json
 LANGS = list(json.load(open(os.path.join(ROOT, "_tools", "i18n.json"), encoding="utf-8")))[1:]
 for k, v in d["venues"].items():

@@ -157,6 +157,21 @@
       }
     }
   },
+  "artists": {
+    "ateez": "ATEEZ",
+    "epik-high": "Epik High",
+    "ikon": "iKON",
+    "ive": "IVE",
+    "j-y-park": "J.Y. Park",
+    "jaurim": "Jaurim",
+    "katseye": "KATSEYE",
+    "simon-dominic": "Simon Dominic",
+    "stray-kids": "Stray Kids",
+    "sung-si-kyung": "Sung Si-kyung",
+    "super-junior-d-e": "SUPER JUNIOR-D&E",
+    "taeyeon": "TAEYEON",
+    "xlov": "XLOV"
+  },
   "shows": [
     {
       "slug": "kbs-song-festival-2026",
@@ -252,7 +267,8 @@
             "Tidak bisa datang? Acara tayang langsung di KBS2 pukul 19:00 KST."
           ]
         }
-      }
+      },
+      "access": "no"
     },
     {
       "slug": "jaurim-midnight-express-seoul",
@@ -377,7 +393,8 @@
             "Pembatalan dalam 7 hari setelah pemesanan dapat refund penuh dikurangi biaya pemesanan. Setelah itu, biaya pembatalan naik makin dekat hari konser."
           ]
         }
-      }
+      },
+      "access": "yes"
     },
     {
       "slug": "sbs-gayo-daejeon-2026",
@@ -495,7 +512,8 @@
             "Beli paket hanya dari situs tepercaya. Kursi undian tidak bisa dipindahtangankan, jadi kursi 'resale' itu penipuan."
           ]
         }
-      }
+      },
+      "access": "limited"
     },
     {
       "slug": "jy-park-wet-concert-2026",
@@ -625,7 +643,8 @@
             "Satu akun hanya satu antrean. Membuka browser kedua akan menutup antrean pertama."
           ]
         }
-      }
+      },
+      "access": "yes"
     },
     {
       "slug": "sung-si-kyung-year-end-concert-2026",
@@ -794,7 +813,8 @@
             "Tiket presale diambil di venue, jadi bawa paspor dan datang lebih awal."
           ]
         }
-      }
+      },
+      "access": "yes"
     },
     {
       "slug": "stray-kids-run-it-seoul-special-2027",
@@ -958,7 +978,8 @@
             "Tidak bisa bayar lewat transfer bank. Usia 7 tahun ke atas."
           ]
         }
-      }
+      },
+      "access": "yes"
     },
     {
       "slug": "simon-dominic-simon-says-concert",
@@ -1082,7 +1103,8 @@
             "Tiket fisik dikirim 21–22 Des ke alamat di Korea. Kalau tidak punya alamat di Korea, pilih ambil di lokasi."
           ]
         }
-      }
+      },
+      "access": "yes"
     },
     {
       "slug": "ikon-fourever-homecoming-seoul-2027",
@@ -1203,7 +1225,8 @@
             "Beberapa harga hanya berlaku untuk tanggal tertentu. Cek daftar harga di halaman pemesanan sebelum bayar."
           ]
         }
-      }
+      },
+      "access": "yes"
     },
     {
       "slug": "super-junior-de-destival-incheon-2027",
@@ -1316,7 +1339,8 @@
             "Arena ada di dekat Bandara Incheon, bukan di Seoul. Rencanakan jalan pulang sebelum konser selesai."
           ]
         }
-      }
+      },
+      "access": "yes"
     },
     {
       "slug": "xlov-l-ov-or-x-seoul-2027",
@@ -1469,7 +1493,8 @@
             "Konser berlangsung sekitar 2 jam. Usia 8 tahun ke atas."
           ]
         }
-      }
+      },
+      "access": "yes"
     },
     {
       "slug": "taeyeon-fly-in-seoul",
@@ -1584,7 +1609,8 @@
             "Pemesanan global perlu verifikasi paspor di Melon Ticket Global."
           ]
         }
-      }
+      },
+      "access": "yes"
     },
     {
       "slug": "epik-high-concert-2027",
@@ -1720,7 +1746,8 @@
             "Kalau verifikasi paspor gagal, hubungi Melon Ticket lewat pertanyaan 1:1."
           ]
         }
-      }
+      },
+      "access": "yes"
     },
     {
       "slug": "ateez-zero-to-all-incheon-2027",
@@ -1857,7 +1884,8 @@
             "Arena ada di dekat Bandara Incheon, bukan di Seoul. Setelah konser, shuttle gratis hanya ke Terminal 2 dan taksi susah dicari, jadi rencanakan jalan pulang."
           ]
         }
-      }
+      },
+      "access": "yes"
     },
     {
       "slug": "ive-show-what-i-am-encore-seoul",
@@ -2002,7 +2030,8 @@
           ],
           "alert": "Presale fan club global 17 Des, 20:00 KST. Penjualan umum 18 Des, 20:00 KST."
         }
-      }
+      },
+      "access": "yes"
     },
     {
       "slug": "hanteo-music-awards-2026",
@@ -2077,7 +2106,8 @@
             "Pemenang dipilih dari data Hanteo Chart dan voting fans global di WhoFan, Mnet Plus, dan Coogoong."
           ]
         }
-      }
+      },
+      "access": "tba"
     },
     {
       "slug": "katseye-wildworld-tour-seoul-2027",
@@ -2231,7 +2261,8 @@
             "NOL Ticket (Korea)"
           ]
         }
-      }
+      },
+      "access": "yes"
     }
   ]
 }
