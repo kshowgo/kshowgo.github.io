@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//KShowGo//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:jeonghan-joshua-journey-into-dreaming-busan-2027-sale@kshowgo.github.io
+DTSTAMP:20261211T225121Z
+DTSTART:20261223T110000Z
+DTEND:20261223T113000Z
+SUMMARY:Tickets open: JEONGHAN X JOSHUA
+DESCRIPTION:Global CARAT Membership presale Dec 21\, 20:00 KST. General sale Dec 23\, 20:00 KST. https://world.nol.com/en/ticket/products/26017337 https://kshowgo.github.io/shows/jeonghan-joshua-journey-into-dreaming-busan-2027.html
+LOCATION:BEXCO Exhibition Center 1\, 55 APEC-ro\, Haeundae-gu\, Busan
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Tickets open: JEONGHAN X JOSHUA
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:jeonghan-joshua-journey-into-dreaming-busan-2027-2027-01-30@kshowgo.github.io
+DTSTAMP:20261211T225121Z
+DTSTART:20270130T090000Z
+DTEND:20270130T120000Z
+SUMMARY:JEONGHAN X JOSHUA concert in Busan
+DESCRIPTION:JEONGHAN X JOSHUA JOURNEY INTO [DREAMING] - BUSAN at BEXCO Exhibition Center 1 (부산 해운대구 APEC로 55 벡스코 제1전시장) https://kshowgo.github.io/shows/jeonghan-joshua-journey-into-dreaming-busan-2027.html
+LOCATION:BEXCO Exhibition Center 1\, 55 APEC-ro\, Haeundae-gu\, Busan
+END:VEVENT
+BEGIN:VEVENT
+UID:jeonghan-joshua-journey-into-dreaming-busan-2027-2027-01-31@kshowgo.github.io
+DTSTAMP:20261211T225121Z
+DTSTART:20270131T080000Z
+DTEND:20270131T110000Z
+SUMMARY:JEONGHAN X JOSHUA concert in Busan
+DESCRIPTION:JEONGHAN X JOSHUA JOURNEY INTO [DREAMING] - BUSAN at BEXCO Exhibition Center 1 (부산 해운대구 APEC로 55 벡스코 제1전시장) https://kshowgo.github.io/shows/jeonghan-joshua-journey-into-dreaming-busan-2027.html
+LOCATION:BEXCO Exhibition Center 1\, 55 APEC-ro\, Haeundae-gu\, Busan
+END:VEVENT
+END:VCALENDAR

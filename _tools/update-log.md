@@ -1,5 +1,16 @@
 # Update log
 
+## 2026-12-12 (daily run)
+- Feedback: no new form rows. No open issues.
+- Added: JEONGHAN X JOSHUA JOURNEY INTO [DREAMING] - BUSAN, BEXCO, Jan 30–31 2027 (NOL Ticket / NOL World). Global CARAT presale Dec 21, general sale Dec 23, 20:00 KST.
+- Added: Lee Changsub (BTOB) Onknown, Jangchung Arena, Jan 30–31 2027 (NOL Ticket / NOL World). General sale Dec 15, 20:00 KST.
+- Added: Seo Eunkwang (BTOB) LIGHTS ON, Olympic Hall, Jan 2–3 2027 (NOL Ticket / NOL World). Sale already open.
+- Added venues: BEXCO Exhibition Center 1 (Busan), Jangchung Arena.
+- Updated: ATEEZ, all three Incheon shows sold out on Dec 8 (KQ via Sports Kyunghyang).
+- Re-checked with no changes: IVE (sale dates match the Melon notice), EVAN, KATSEYE. Others were checked within 3 days.
+- Not added: EXO-KASE SILENT CITY (Weverse notice can't be read here, no booking page found); ZEROBASEONE Seoul Feb 5–7 (no venue or ticket site yet).
+- Removed: none.
+
 ## 2026-12-11 (daily run)
 - Feedback: no new form rows. No open issues.
 - Added: EVAN FAN LIVE 'EVERLASTING' IN KOREA, NAVER ARENA at INSPIRE, Jan 30–31 2027 (NOL Ticket / NOL World). Global presale Dec 16, general sale Dec 17, 20:00 KST.

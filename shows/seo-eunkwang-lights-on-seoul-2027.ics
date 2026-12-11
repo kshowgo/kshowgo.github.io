@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//KShowGo//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:seo-eunkwang-lights-on-seoul-2027-2027-01-02@kshowgo.github.io
+DTSTAMP:20261211T225121Z
+DTSTART:20270102T090000Z
+DTEND:20270102T120000Z
+SUMMARY:Seo Eunkwang concert in Seoul
+DESCRIPTION:2027 SEO EUNKWANG CONCERT <LIGHTS ON> in Seoul at Olympic Hall (서울 송파구 올림픽로 424 올림픽공원 올림픽홀) https://kshowgo.github.io/shows/seo-eunkwang-lights-on-seoul-2027.html
+LOCATION:Olympic Hall\, 424 Olympic-ro\, Songpa-gu\, Seoul (inside Olympic Park)
+END:VEVENT
+BEGIN:VEVENT
+UID:seo-eunkwang-lights-on-seoul-2027-2027-01-03@kshowgo.github.io
+DTSTAMP:20261211T225121Z
+DTSTART:20270103T080000Z
+DTEND:20270103T110000Z
+SUMMARY:Seo Eunkwang concert in Seoul
+DESCRIPTION:2027 SEO EUNKWANG CONCERT <LIGHTS ON> in Seoul at Olympic Hall (서울 송파구 올림픽로 424 올림픽공원 올림픽홀) https://kshowgo.github.io/shows/seo-eunkwang-lights-on-seoul-2027.html
+LOCATION:Olympic Hall\, 424 Olympic-ro\, Songpa-gu\, Seoul (inside Olympic Park)
+END:VEVENT
+END:VCALENDAR

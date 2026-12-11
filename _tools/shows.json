@@ -155,6 +155,37 @@
           "subway": "Stasiun Mia (Line 4), pintu keluar 1, lalu jalan kaki sekitar 8 menit ke gerbang utama."
         }
       }
+    },
+    "bexco": {
+      "name": "BEXCO Exhibition Center 1",
+      "ko": "벡스코 제1전시장",
+      "addr": "55 APEC-ro, Haeundae-gu, Busan",
+      "addr_ko": "부산 해운대구 APEC로 55 벡스코 제1전시장",
+      "subway": "Centum City Station (Busan Line 2), exit 1, about 50 m. Busan Museum of Art Station exit 7 also works.",
+      "city": "Busan",
+      "tr": {
+        "vi": {
+          "subway": "Ga Centum City (tuyến 2 Busan), lối ra 1, khoảng 50 m. Cũng có thể đi từ ga Busan Museum of Art, lối ra 7."
+        },
+        "id": {
+          "subway": "Stasiun Centum City (jalur 2 Busan), pintu keluar 1, sekitar 50 m. Bisa juga dari Stasiun Busan Museum of Art, pintu keluar 7."
+        }
+      }
+    },
+    "jangchung": {
+      "name": "Jangchung Arena",
+      "ko": "장충체육관",
+      "addr": "241 Dongho-ro, Jung-gu, Seoul",
+      "addr_ko": "서울 중구 동호로 241 장충체육관",
+      "subway": "Dongguk Univ. Station (Line 3), exit 5. The arena is right in front of the exit.",
+      "tr": {
+        "vi": {
+          "subway": "Ga Dongguk Univ. (tuyến 3), lối ra 5. Nhà thi đấu nằm ngay trước lối ra."
+        },
+        "id": {
+          "subway": "Stasiun Dongguk Univ. (jalur 3), pintu keluar 5. Arena ada tepat di depan pintu keluar."
+        }
+      }
     }
   },
   "artists": {
@@ -165,7 +196,10 @@
     "ive": "IVE",
     "j-y-park": "J.Y. Park",
     "jaurim": "Jaurim",
+    "jeonghan-x-joshua": "JEONGHAN X JOSHUA",
     "katseye": "KATSEYE",
+    "lee-changsub": "Lee Changsub",
+    "seo-eunkwang": "Seo Eunkwang",
     "simon-dominic": "Simon Dominic",
     "stray-kids": "Stray Kids",
     "sung-si-kyung": "Sung Si-kyung",
@@ -1203,6 +1237,131 @@
       "access": "yes"
     },
     {
+      "slug": "seo-eunkwang-lights-on-seoul-2027",
+      "who": "Seo Eunkwang",
+      "title": "2027 SEO EUNKWANG CONCERT <LIGHTS ON> in Seoul",
+      "type": "Concert",
+      "venue": "olympichall",
+      "times": [
+        [
+          "2027-01-02",
+          "18:00"
+        ],
+        [
+          "2027-01-03",
+          "17:00"
+        ]
+      ],
+      "lineup": "BTOB leader Seo Eunkwang starts 2027 with two solo concerts at Olympic Hall.",
+      "prices": [
+        [
+          "VIP seat",
+          "₩187,000"
+        ],
+        [
+          "General seat",
+          "₩154,000"
+        ]
+      ],
+      "buy": "Sold on NOL Ticket. Foreign fans can book on the English NOL World site.",
+      "links": [
+        [
+          "Buy on NOL World (English)",
+          "https://world.nol.com/en/ticket/products/26017443"
+        ],
+        [
+          "NOL Ticket (Korean)",
+          "https://nol.yanolja.com/ticket/products/26017443"
+        ]
+      ],
+      "sale": [
+        [
+          "Fan club presale",
+          "Dec 9–10, 2026 (closed)"
+        ],
+        [
+          "General sale",
+          "Dec 11, 2026 19:00 KST (opened)"
+        ]
+      ],
+      "tips": [
+        "Up to 4 tickets per person per show.",
+        "The show runs about 2 hours. Ages 8 and up."
+      ],
+      "access": "yes",
+      "sources": [
+        "https://nol.yanolja.com/ticket/products/26017443",
+        "https://world.nol.com/en/ticket/products/26017443"
+      ],
+      "checked": "2026-12-12",
+      "tr": {
+        "vi": {
+          "lineup": "Trưởng nhóm BTOB Seo Eunkwang mở đầu năm 2027 với hai đêm concert solo tại Olympic Hall.",
+          "buy": "Vé bán trên NOL Ticket. Fan nước ngoài có thể đặt vé trên trang tiếng Anh NOL World.",
+          "links": [
+            "Mua trên NOL World (tiếng Anh)",
+            "NOL Ticket (tiếng Hàn)"
+          ],
+          "prices": [
+            [
+              "Ghế VIP",
+              "₩187,000"
+            ],
+            [
+              "Ghế thường",
+              "₩154,000"
+            ]
+          ],
+          "sale": [
+            [
+              "Mua trước fan club",
+              "9–10/12/2026 (đã đóng)"
+            ],
+            [
+              "Mở bán chung",
+              "11/12/2026 19:00 KST (đã mở)"
+            ]
+          ],
+          "tips": [
+            "Tối đa 4 vé mỗi người cho mỗi đêm.",
+            "Buổi diễn dài khoảng 2 tiếng. Từ 8 tuổi trở lên."
+          ]
+        },
+        "id": {
+          "lineup": "Leader BTOB Seo Eunkwang membuka 2027 dengan dua konser solo di Olympic Hall.",
+          "buy": "Dijual di NOL Ticket. Fans luar negeri bisa pesan lewat situs NOL World berbahasa Inggris.",
+          "links": [
+            "Beli di NOL World (Inggris)",
+            "NOL Ticket (Korea)"
+          ],
+          "prices": [
+            [
+              "Kursi VIP",
+              "₩187,000"
+            ],
+            [
+              "Kursi umum",
+              "₩154,000"
+            ]
+          ],
+          "sale": [
+            [
+              "Presale fan club",
+              "9–10 Des 2026 (sudah tutup)"
+            ],
+            [
+              "Penjualan umum",
+              "11 Des 2026 19:00 KST (sudah dibuka)"
+            ]
+          ],
+          "tips": [
+            "Maksimal 4 tiket per orang per show.",
+            "Konser berlangsung sekitar 2 jam. Usia 8 tahun ke atas."
+          ]
+        }
+      }
+    },
+    {
       "slug": "simon-dominic-simon-says-concert",
       "who": "Simon Dominic",
       "title": "SIMON DOMINIC 1ST CONCERT 〈SIMON SAYS〉",
@@ -2001,7 +2160,7 @@
           "₩165,000"
         ]
       ],
-      "buy": "Sold on NOL Ticket. Foreign fans can book on the English NOL World site.",
+      "buy": "Sold on NOL Ticket. Foreign fans can book on the English NOL World site. All three shows sold out as soon as the general sale opened.",
       "links": [
         [
           "Buy on NOL World (English)",
@@ -2019,10 +2178,11 @@
         ],
         [
           "General sale",
-          "Dec 8, 2026 20:00 KST"
+          "Dec 8, 2026 20:00 KST (sold out)"
         ]
       ],
       "tips": [
+        "All seats sold out on Dec 8. Only cancelled tickets may come back on NOL World, so check the page now and then.",
         "To book on NOL World, verify your ID with your passport first. A Korean passport can't be used on the global site.",
         "General sale is 2 tickets per person per show, counting any presale ticket.",
         "Sections 202, 214 and 314 are held back for now. Their sale date will be announced later.",
@@ -2033,13 +2193,14 @@
         "https://world.nol.com/en/ticket/products/26015983",
         "https://www.koreajoongangdaily.com/entertainment/ateez-to-open-2027-zero-to-all-world-tour-in-incheonnbsp/12913665",
         "https://world.nol.com/en/content/pois/ab02dd97-2eb9-48b8-aa3a-d19c34730d46",
-        "https://blog.trazy.com/guide-to-inspire-entertainment-resort-in-incheon/"
+        "https://blog.trazy.com/guide-to-inspire-entertainment-resort-in-incheon/",
+        "https://sports.khan.co.kr/en/article/202612090820007"
       ],
-      "checked": "2026-12-09",
+      "checked": "2026-12-12",
       "tr": {
         "vi": {
           "lineup": "ATEEZ mở màn world tour ZERO TO ALL 2027 bằng ba đêm diễn tại NAVER ARENA at INSPIRE, ngay cạnh sân bay Incheon.",
-          "buy": "Vé bán trên NOL Ticket. Fan nước ngoài có thể đặt vé trên trang tiếng Anh NOL World.",
+          "buy": "Vé bán trên NOL Ticket. Fan nước ngoài có thể đặt vé trên trang tiếng Anh NOL World. Cả ba đêm đã hết vé ngay khi mở bán chung.",
           "links": [
             "Mua trên NOL World (tiếng Anh)",
             "NOL Ticket (tiếng Hàn)"
@@ -2061,10 +2222,11 @@
             ],
             [
               "Mở bán chung",
-              "8/12/2026 20:00 KST"
+              "8/12/2026 20:00 KST (hết vé)"
             ]
           ],
           "tips": [
+            "Tất cả ghế đã hết vào 8/12. Chỉ có vé bị hủy mới có thể quay lại trên NOL World, nên thỉnh thoảng hãy vào xem.",
             "Để đặt vé trên NOL World, hãy xác minh danh tính bằng hộ chiếu trước. Hộ chiếu Hàn Quốc không dùng được trên trang toàn cầu.",
             "Đợt mở bán chung tối đa 2 vé mỗi người cho mỗi đêm, tính cả vé đã mua ở đợt trước.",
             "Khu 202, 214 và 314 tạm thời chưa bán. Ngày mở bán sẽ được thông báo sau.",
@@ -2073,7 +2235,7 @@
         },
         "id": {
           "lineup": "ATEEZ membuka world tour ZERO TO ALL 2027 dengan tiga konser di NAVER ARENA at INSPIRE, tepat di sebelah Bandara Incheon.",
-          "buy": "Dijual di NOL Ticket. Fans luar negeri bisa pesan lewat situs NOL World berbahasa Inggris.",
+          "buy": "Dijual di NOL Ticket. Fans luar negeri bisa pesan lewat situs NOL World berbahasa Inggris. Ketiga show langsung habis begitu penjualan umum dibuka.",
           "links": [
             "Beli di NOL World (Inggris)",
             "NOL Ticket (Korea)"
@@ -2095,161 +2257,16 @@
             ],
             [
               "Penjualan umum",
-              "8 Des 2026 20:00 KST"
+              "8 Des 2026 20:00 KST (habis)"
             ]
           ],
           "tips": [
+            "Semua kursi habis pada 8 Des. Hanya tiket yang dibatalkan yang mungkin muncul lagi di NOL World, jadi cek halamannya sesekali.",
             "Untuk pesan di NOL World, verifikasi identitas dengan paspor dulu. Paspor Korea tidak bisa dipakai di situs global.",
             "Penjualan umum maksimal 2 tiket per orang per konser, termasuk tiket presale.",
             "Section 202, 214 dan 314 belum dijual. Jadwal penjualannya diumumkan nanti.",
             "Arena ada di dekat Bandara Incheon, bukan di Seoul. Setelah konser, shuttle gratis hanya ke Terminal 2 dan taksi susah dicari, jadi rencanakan jalan pulang."
           ]
-        }
-      },
-      "access": "yes"
-    },
-    {
-      "slug": "ive-show-what-i-am-encore-seoul",
-      "who": "IVE",
-      "title": "IVE WORLD TOUR 〈SHOW WHAT I AM〉 ENCORE",
-      "type": "Concert",
-      "venue": "kspo",
-      "times": [
-        [
-          "2027-01-29",
-          "19:30"
-        ],
-        [
-          "2027-01-30",
-          "18:00"
-        ],
-        [
-          "2027-01-31",
-          "16:00"
-        ]
-      ],
-      "lineup": "IVE closes their world tour back home in Seoul. Runs about 120 minutes.",
-      "prices": [
-        [
-          "VIP (includes sound check)",
-          "₩198,000"
-        ],
-        [
-          "General",
-          "₩154,000"
-        ]
-      ],
-      "buy": "Sold on Melon Ticket. Foreign fans use Melon Ticket Global. Tickets are NOT on sale yet.",
-      "links": [
-        [
-          "IVE ticket notice on Melon Ticket",
-          "https://ticket.melon.com/csoon/detail.htm?csoonId=13340"
-        ]
-      ],
-      "sale": [
-        [
-          "DIVE membership check (global)",
-          "Dec 10 14:00 – Dec 17 23:59 KST"
-        ],
-        [
-          "Global fan club presale",
-          "Dec 17, 2026 20:00 KST"
-        ],
-        [
-          "General sale",
-          "Dec 18, 2026 20:00 KST"
-        ]
-      ],
-      "tips": [
-        "You need a DIVE (official fan club) membership number for the presale.",
-        "Verify on the global page if you want to buy on the global page. A check on one page only works there.",
-        "Presale is 1 ticket per person. General sale is 2 per person, including presale tickets.",
-        "The booking page opens on Melon Ticket Global when sales start. Until then, the notice above has all the details."
-      ],
-      "alert": {
-        "text": "Global fan club presale Dec 17, 20:00 KST. General sale Dec 18, 20:00 KST.",
-        "until": "2026-12-18T20:00:00+09:00"
-      },
-      "sources": [
-        "https://ticket.melon.com/csoon/detail.htm?csoonId=13340"
-      ],
-      "checked": "2026-12-11",
-      "tr": {
-        "vi": {
-          "lineup": "IVE khép lại world tour tại quê nhà Seoul. Khoảng 120 phút.",
-          "buy": "Bán trên Melon Ticket. Fan nước ngoài dùng Melon Ticket Global. Vé CHƯA mở bán.",
-          "links": [
-            "Thông báo vé IVE trên Melon Ticket"
-          ],
-          "prices": [
-            [
-              "VIP (gồm buổi soundcheck)",
-              "₩198,000"
-            ],
-            [
-              "Thường",
-              "₩154,000"
-            ]
-          ],
-          "sale": [
-            [
-              "Xác minh thẻ DIVE (global)",
-              "10/12 14:00 – 17/12 23:59 KST"
-            ],
-            [
-              "Mua trước fan club (global)",
-              "17/12/2026 20:00 KST"
-            ],
-            [
-              "Mở bán chung",
-              "18/12/2026 20:00 KST"
-            ]
-          ],
-          "tips": [
-            "Cần mã thành viên DIVE (fan club chính thức) để mua trước.",
-            "Muốn mua trên trang global thì xác minh trên trang global. Xác minh ở trang nào chỉ dùng được ở trang đó.",
-            "Mua trước: 1 vé mỗi người. Mở bán chung: 2 vé mỗi người, tính cả vé mua trước.",
-            "Trang đặt vé sẽ mở trên Melon Ticket Global khi bắt đầu bán. Trước đó, thông báo ở trên có đủ thông tin."
-          ],
-          "alert": "Mua trước fan club (global) 17/12, 20:00 KST. Mở bán chung 18/12, 20:00 KST."
-        },
-        "id": {
-          "lineup": "IVE menutup world tour di kampung halaman, Seoul. Sekitar 120 menit.",
-          "buy": "Dijual di Melon Ticket. Fans luar negeri pakai Melon Ticket Global. Tiket BELUM dijual.",
-          "links": [
-            "Pengumuman tiket IVE di Melon Ticket"
-          ],
-          "prices": [
-            [
-              "VIP (termasuk soundcheck)",
-              "₩198,000"
-            ],
-            [
-              "Reguler",
-              "₩154,000"
-            ]
-          ],
-          "sale": [
-            [
-              "Cek membership DIVE (global)",
-              "10 Des 14:00 – 17 Des 23:59 KST"
-            ],
-            [
-              "Presale fan club global",
-              "17 Des 2026 20:00 KST"
-            ],
-            [
-              "Penjualan umum",
-              "18 Des 2026 20:00 KST"
-            ]
-          ],
-          "tips": [
-            "Perlu nomor membership DIVE (fan club resmi) untuk presale.",
-            "Kalau mau beli di halaman global, verifikasi di halaman global. Verifikasi di satu halaman hanya berlaku di halaman itu.",
-            "Presale 1 tiket per orang. Penjualan umum 2 tiket per orang, termasuk tiket presale.",
-            "Halaman pemesanan dibuka di Melon Ticket Global saat penjualan dimulai. Sebelum itu, pengumuman di atas berisi semua detail."
-          ],
-          "alert": "Presale fan club global 17 Des, 20:00 KST. Penjualan umum 18 Des, 20:00 KST."
         }
       },
       "access": "yes"
@@ -2331,6 +2348,152 @@
       "access": "tba"
     },
     {
+      "slug": "ive-show-what-i-am-encore-seoul",
+      "who": "IVE",
+      "title": "IVE WORLD TOUR 〈SHOW WHAT I AM〉 ENCORE",
+      "type": "Concert",
+      "venue": "kspo",
+      "times": [
+        [
+          "2027-01-29",
+          "19:30"
+        ],
+        [
+          "2027-01-30",
+          "18:00"
+        ],
+        [
+          "2027-01-31",
+          "16:00"
+        ]
+      ],
+      "lineup": "IVE closes their world tour back home in Seoul. Runs about 120 minutes.",
+      "prices": [
+        [
+          "VIP (includes sound check)",
+          "₩198,000"
+        ],
+        [
+          "General",
+          "₩154,000"
+        ]
+      ],
+      "buy": "Sold on Melon Ticket. Foreign fans use Melon Ticket Global. Tickets are NOT on sale yet.",
+      "links": [
+        [
+          "IVE ticket notice on Melon Ticket",
+          "https://ticket.melon.com/csoon/detail.htm?csoonId=13340"
+        ]
+      ],
+      "sale": [
+        [
+          "DIVE membership check (global)",
+          "Dec 10 14:00 – Dec 17 23:59 KST"
+        ],
+        [
+          "Global fan club presale",
+          "Dec 17, 2026 20:00 KST"
+        ],
+        [
+          "General sale",
+          "Dec 18, 2026 20:00 KST"
+        ]
+      ],
+      "tips": [
+        "You need a DIVE (official fan club) membership number for the presale.",
+        "Verify on the global page if you want to buy on the global page. A check on one page only works there.",
+        "Presale is 1 ticket per person. General sale is 2 per person, including presale tickets.",
+        "The booking page opens on Melon Ticket Global when sales start. Until then, the notice above has all the details."
+      ],
+      "alert": {
+        "text": "Global fan club presale Dec 17, 20:00 KST. General sale Dec 18, 20:00 KST.",
+        "until": "2026-12-18T20:00:00+09:00"
+      },
+      "sources": [
+        "https://ticket.melon.com/csoon/detail.htm?csoonId=13340"
+      ],
+      "checked": "2026-12-12",
+      "tr": {
+        "vi": {
+          "lineup": "IVE khép lại world tour tại quê nhà Seoul. Khoảng 120 phút.",
+          "buy": "Bán trên Melon Ticket. Fan nước ngoài dùng Melon Ticket Global. Vé CHƯA mở bán.",
+          "links": [
+            "Thông báo vé IVE trên Melon Ticket"
+          ],
+          "prices": [
+            [
+              "VIP (gồm buổi soundcheck)",
+              "₩198,000"
+            ],
+            [
+              "Thường",
+              "₩154,000"
+            ]
+          ],
+          "sale": [
+            [
+              "Xác minh thẻ DIVE (global)",
+              "10/12 14:00 – 17/12 23:59 KST"
+            ],
+            [
+              "Mua trước fan club (global)",
+              "17/12/2026 20:00 KST"
+            ],
+            [
+              "Mở bán chung",
+              "18/12/2026 20:00 KST"
+            ]
+          ],
+          "tips": [
+            "Cần mã thành viên DIVE (fan club chính thức) để mua trước.",
+            "Muốn mua trên trang global thì xác minh trên trang global. Xác minh ở trang nào chỉ dùng được ở trang đó.",
+            "Mua trước: 1 vé mỗi người. Mở bán chung: 2 vé mỗi người, tính cả vé mua trước.",
+            "Trang đặt vé sẽ mở trên Melon Ticket Global khi bắt đầu bán. Trước đó, thông báo ở trên có đủ thông tin."
+          ],
+          "alert": "Mua trước fan club (global) 17/12, 20:00 KST. Mở bán chung 18/12, 20:00 KST."
+        },
+        "id": {
+          "lineup": "IVE menutup world tour di kampung halaman, Seoul. Sekitar 120 menit.",
+          "buy": "Dijual di Melon Ticket. Fans luar negeri pakai Melon Ticket Global. Tiket BELUM dijual.",
+          "links": [
+            "Pengumuman tiket IVE di Melon Ticket"
+          ],
+          "prices": [
+            [
+              "VIP (termasuk soundcheck)",
+              "₩198,000"
+            ],
+            [
+              "Reguler",
+              "₩154,000"
+            ]
+          ],
+          "sale": [
+            [
+              "Cek membership DIVE (global)",
+              "10 Des 14:00 – 17 Des 23:59 KST"
+            ],
+            [
+              "Presale fan club global",
+              "17 Des 2026 20:00 KST"
+            ],
+            [
+              "Penjualan umum",
+              "18 Des 2026 20:00 KST"
+            ]
+          ],
+          "tips": [
+            "Perlu nomor membership DIVE (fan club resmi) untuk presale.",
+            "Kalau mau beli di halaman global, verifikasi di halaman global. Verifikasi di satu halaman hanya berlaku di halaman itu.",
+            "Presale 1 tiket per orang. Penjualan umum 2 tiket per orang, termasuk tiket presale.",
+            "Halaman pemesanan dibuka di Melon Ticket Global saat penjualan dimulai. Sebelum itu, pengumuman di atas berisi semua detail."
+          ],
+          "alert": "Presale fan club global 17 Des, 20:00 KST. Penjualan umum 18 Des, 20:00 KST."
+        }
+      },
+      "access": "yes"
+    },
+    {
       "slug": "evan-everlasting-fan-live-incheon-2027",
       "who": "EVAN",
       "title": "EVAN FAN LIVE 'EVERLASTING' IN KOREA",
@@ -2400,7 +2563,7 @@
         "https://world.nol.com/en/ticket/products/26016904",
         "https://sports.khan.co.kr/en/article/202612020222007"
       ],
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "tr": {
         "vi": {
           "lineup": "EVAN, ca sĩ solo của BELIFT LAB, mang tour fan live đầu tiên EVERLASTING đến Hàn Quốc với hai buổi diễn tại NAVER ARENA at INSPIRE ở Incheon.",
@@ -2487,6 +2650,274 @@
       }
     },
     {
+      "slug": "lee-changsub-onknown-seoul-2027",
+      "who": "Lee Changsub",
+      "title": "2027 LEECHANGSUB SOLO CONCERT 〈Onknown〉",
+      "type": "Concert",
+      "venue": "jangchung",
+      "times": [
+        [
+          "2027-01-30",
+          "18:00"
+        ],
+        [
+          "2027-01-31",
+          "17:00"
+        ]
+      ],
+      "lineup": "BTOB's Lee Changsub holds two solo concerts at Jangchung Arena in Seoul.",
+      "prices": [
+        [
+          "Sound Check VIP seat",
+          "₩187,000"
+        ],
+        [
+          "2F reserved seat",
+          "₩154,000"
+        ]
+      ],
+      "buy": "Sold on NOL Ticket. Foreign fans can book on the English NOL World site.",
+      "links": [
+        [
+          "Buy on NOL World (English)",
+          "https://world.nol.com/en/ticket/products/26017268"
+        ],
+        [
+          "NOL Ticket (Korean)",
+          "https://nol.yanolja.com/ticket/products/26017268"
+        ]
+      ],
+      "sale": [
+        [
+          "Fan club presale",
+          "Dec 14, 2026 20:00 KST"
+        ],
+        [
+          "General sale",
+          "Dec 15, 2026 20:00 KST"
+        ]
+      ],
+      "tips": [
+        "No global fan club presale is listed, so overseas fans should aim for the general sale.",
+        "The show runs about 2 hours. Preschool children can't enter."
+      ],
+      "alert": {
+        "text": "General sale Dec 15, 20:00 KST.",
+        "until": "2026-12-15T20:00:00+09:00"
+      },
+      "access": "yes",
+      "sources": [
+        "https://nol.yanolja.com/ticket/products/26017268",
+        "https://world.nol.com/en/ticket/products/26017268",
+        "https://sisul.or.kr/global/main/en/sub/gymnasium.jsp"
+      ],
+      "checked": "2026-12-12",
+      "tr": {
+        "vi": {
+          "lineup": "Lee Changsub của BTOB tổ chức hai đêm concert solo tại Jangchung Arena, Seoul.",
+          "buy": "Vé bán trên NOL Ticket. Fan nước ngoài có thể đặt vé trên trang tiếng Anh NOL World.",
+          "links": [
+            "Mua trên NOL World (tiếng Anh)",
+            "NOL Ticket (tiếng Hàn)"
+          ],
+          "prices": [
+            [
+              "Ghế Sound Check VIP",
+              "₩187,000"
+            ],
+            [
+              "Ghế tầng 2",
+              "₩154,000"
+            ]
+          ],
+          "sale": [
+            [
+              "Mua trước fan club",
+              "14/12/2026 20:00 KST"
+            ],
+            [
+              "Mở bán chung",
+              "15/12/2026 20:00 KST"
+            ]
+          ],
+          "tips": [
+            "Không có đợt mua trước cho fan club quốc tế, nên fan nước ngoài hãy canh đợt mở bán chung.",
+            "Buổi diễn dài khoảng 2 tiếng. Trẻ chưa đi học không được vào."
+          ],
+          "alert": "Mở bán chung 15/12, 20:00 KST."
+        },
+        "id": {
+          "lineup": "Lee Changsub dari BTOB menggelar dua konser solo di Jangchung Arena, Seoul.",
+          "buy": "Dijual di NOL Ticket. Fans luar negeri bisa pesan lewat situs NOL World berbahasa Inggris.",
+          "links": [
+            "Beli di NOL World (Inggris)",
+            "NOL Ticket (Korea)"
+          ],
+          "prices": [
+            [
+              "Kursi Sound Check VIP",
+              "₩187,000"
+            ],
+            [
+              "Kursi lantai 2",
+              "₩154,000"
+            ]
+          ],
+          "sale": [
+            [
+              "Presale fan club",
+              "14 Des 2026 20:00 KST"
+            ],
+            [
+              "Penjualan umum",
+              "15 Des 2026 20:00 KST"
+            ]
+          ],
+          "tips": [
+            "Tidak ada presale fan club global, jadi fans luar negeri sebaiknya incar penjualan umum.",
+            "Konser berlangsung sekitar 2 jam. Anak usia prasekolah tidak boleh masuk."
+          ],
+          "alert": "Penjualan umum 15 Des, 20:00 KST."
+        }
+      }
+    },
+    {
+      "slug": "jeonghan-joshua-journey-into-dreaming-busan-2027",
+      "who": "JEONGHAN X JOSHUA",
+      "title": "JEONGHAN X JOSHUA JOURNEY INTO [DREAMING] - BUSAN",
+      "type": "Concert",
+      "venue": "bexco",
+      "times": [
+        [
+          "2027-01-30",
+          "18:00"
+        ],
+        [
+          "2027-01-31",
+          "17:00"
+        ]
+      ],
+      "lineup": "SEVENTEEN's Jeonghan and Joshua bring their unit tour JOURNEY INTO [DREAMING] to Busan for two shows at BEXCO.",
+      "prices": [
+        [
+          "All seats",
+          "₩143,000"
+        ]
+      ],
+      "buy": "Sold on NOL Ticket. Foreign fans can book on the English NOL World site, which has its own CARAT presale.",
+      "links": [
+        [
+          "Buy on NOL World (English)",
+          "https://world.nol.com/en/ticket/products/26017337"
+        ],
+        [
+          "NOL Ticket (Korean)",
+          "https://nol.yanolja.com/ticket/products/26017337"
+        ]
+      ],
+      "sale": [
+        [
+          "CARAT Membership presale (Korea)",
+          "Dec 18, 2026 20:00 KST"
+        ],
+        [
+          "CARAT Membership presale (global)",
+          "Dec 21, 2026 20:00 KST"
+        ],
+        [
+          "General sale",
+          "Dec 23, 2026 20:00 KST"
+        ]
+      ],
+      "tips": [
+        "Mobile tickets only. Your NOL account name and your ID must match the ticket holder.",
+        "Seats in sections 101, 102, 105 and 106 may have a blocked view or sound. Those tickets can't be swapped or refunded.",
+        "The venue is in Busan, not Seoul. The Busan show may differ a little from the Incheon show, so read the notice on the booking page."
+      ],
+      "alert": {
+        "text": "Global CARAT Membership presale Dec 21, 20:00 KST. General sale Dec 23, 20:00 KST.",
+        "until": "2026-12-23T20:00:00+09:00"
+      },
+      "access": "yes",
+      "sources": [
+        "https://nol.yanolja.com/ticket/products/26017337",
+        "https://world.nol.com/en/ticket/products/26017337",
+        "https://topstarnews.net/news/articleView.html?idxno=16265780",
+        "https://www.gstar.or.kr/eng/gstar/gstar_traffic_info.do"
+      ],
+      "checked": "2026-12-12",
+      "tr": {
+        "vi": {
+          "lineup": "Jeonghan và Joshua của SEVENTEEN mang tour JOURNEY INTO [DREAMING] đến Busan với hai đêm diễn tại BEXCO.",
+          "buy": "Vé bán trên NOL Ticket. Fan nước ngoài có thể đặt vé trên trang tiếng Anh NOL World, có đợt mua trước riêng cho CARAT quốc tế.",
+          "links": [
+            "Mua trên NOL World (tiếng Anh)",
+            "NOL Ticket (tiếng Hàn)"
+          ],
+          "prices": [
+            [
+              "Tất cả ghế",
+              "₩143,000"
+            ]
+          ],
+          "sale": [
+            [
+              "Mua trước CARAT Membership (Hàn Quốc)",
+              "18/12/2026 20:00 KST"
+            ],
+            [
+              "Mua trước CARAT Membership (global)",
+              "21/12/2026 20:00 KST"
+            ],
+            [
+              "Mở bán chung",
+              "23/12/2026 20:00 KST"
+            ]
+          ],
+          "tips": [
+            "Chỉ có vé điện tử. Tên tài khoản NOL và giấy tờ tùy thân phải trùng với người giữ vé.",
+            "Ghế ở khu 101, 102, 105 và 106 có thể bị che tầm nhìn hoặc âm thanh. Vé này không đổi hay hoàn được.",
+            "Địa điểm ở Busan, không phải Seoul. Buổi diễn ở Busan có thể hơi khác buổi ở Incheon, hãy đọc thông báo trên trang đặt vé."
+          ],
+          "alert": "Mua trước CARAT Membership (global) 21/12, 20:00 KST. Mở bán chung 23/12, 20:00 KST."
+        },
+        "id": {
+          "lineup": "Jeonghan dan Joshua dari SEVENTEEN membawa tur JOURNEY INTO [DREAMING] ke Busan dengan dua show di BEXCO.",
+          "buy": "Dijual di NOL Ticket. Fans luar negeri bisa pesan lewat situs NOL World berbahasa Inggris, yang punya presale CARAT sendiri.",
+          "links": [
+            "Beli di NOL World (Inggris)",
+            "NOL Ticket (Korea)"
+          ],
+          "prices": [
+            [
+              "Semua kursi",
+              "₩143,000"
+            ]
+          ],
+          "sale": [
+            [
+              "Presale CARAT Membership (Korea)",
+              "18 Des 2026 20:00 KST"
+            ],
+            [
+              "Presale CARAT Membership (global)",
+              "21 Des 2026 20:00 KST"
+            ],
+            [
+              "Penjualan umum",
+              "23 Des 2026 20:00 KST"
+            ]
+          ],
+          "tips": [
+            "Tiket hanya mobile. Nama akun NOL dan ID kamu harus sama dengan pemegang tiket.",
+            "Kursi di section 101, 102, 105 dan 106 bisa terhalang pandangan atau suara. Tiket ini tidak bisa ditukar atau di-refund.",
+            "Lokasinya di Busan, bukan Seoul. Show Busan bisa sedikit berbeda dari show Incheon, jadi baca pengumuman di halaman booking."
+          ],
+          "alert": "Presale CARAT Membership global 21 Des, 20:00 KST. Penjualan umum 23 Des, 20:00 KST."
+        }
+      }
+    },
+    {
       "slug": "katseye-wildworld-tour-seoul-2027",
       "who": "KATSEYE",
       "title": "KATSEYE: THE WILDWORLD TOUR",
@@ -2550,7 +2981,7 @@
         "https://world.nol.com/en/ticket/products/26015604",
         "https://sports.khan.co.kr/en/article/202610291233007"
       ],
-      "checked": "2026-12-09",
+      "checked": "2026-12-12",
       "tr": {
         "vi": {
           "lineup": "KATSEYE, nhóm nhạc nữ toàn cầu của HYBE và Geffen Records, tổ chức concert solo đầu tiên tại Hàn Quốc trong THE WILDWORLD TOUR.",

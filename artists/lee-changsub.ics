@@ -1,0 +1,50 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//KShowGo//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Lee Changsub in Korea (KShowGo)
+X-WR-TIMEZONE:Asia/Seoul
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:Asia/Seoul
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0900
+TZOFFSETTO:+0900
+TZNAME:KST
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:lee-changsub-onknown-seoul-2027-sale@kshowgo.github.io
+DTSTAMP:20261211T225121Z
+DTSTART:20261215T110000Z
+DTEND:20261215T113000Z
+SUMMARY:Tickets open: Lee Changsub
+DESCRIPTION:General sale Dec 15\, 20:00 KST. https://world.nol.com/en/ticket/products/26017268 https://kshowgo.github.io/shows/lee-changsub-onknown-seoul-2027.html
+LOCATION:Jangchung Arena\, 241 Dongho-ro\, Jung-gu\, Seoul
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Tickets open: Lee Changsub
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:lee-changsub-onknown-seoul-2027-2027-01-30@kshowgo.github.io
+DTSTAMP:20261211T225121Z
+DTSTART:20270130T090000Z
+DTEND:20270130T120000Z
+SUMMARY:Lee Changsub concert in Seoul
+DESCRIPTION:2027 LEECHANGSUB SOLO CONCERT 〈Onknown〉 at Jangchung Arena (서울 중구 동호로 241 장충체육관) https://kshowgo.github.io/shows/lee-changsub-onknown-seoul-2027.html
+LOCATION:Jangchung Arena\, 241 Dongho-ro\, Jung-gu\, Seoul
+END:VEVENT
+BEGIN:VEVENT
+UID:lee-changsub-onknown-seoul-2027-2027-01-31@kshowgo.github.io
+DTSTAMP:20261211T225121Z
+DTSTART:20270131T080000Z
+DTEND:20270131T110000Z
+SUMMARY:Lee Changsub concert in Seoul
+DESCRIPTION:2027 LEECHANGSUB SOLO CONCERT 〈Onknown〉 at Jangchung Arena (서울 중구 동호로 241 장충체육관) https://kshowgo.github.io/shows/lee-changsub-onknown-seoul-2027.html
+LOCATION:Jangchung Arena\, 241 Dongho-ro\, Jung-gu\, Seoul
+END:VEVENT
+END:VCALENDAR
