@@ -1,5 +1,12 @@
 # Update log
 
+## 2026-12-13 (daily run)
+- Feedback: no new form rows. Issue #1 (daily link check): replaced the dead gstar.or.kr BEXCO directions source on JEONGHAN X JOSHUA with Busan City's BEXCO page (same directions: Centum City Station exit 1). Melon Global 403 and make2t 429 are bot blocks, links work.
+- Re-checked with no changes: Lee Changsub (presale Dec 14, general sale Dec 15), EVAN (sale Dec 15/16/17), IVE (sale Dec 17/18), Stray Kids, SUPER JUNIOR-D&E (sale dates still not on the booking page), XLOV. Others were checked within 3 days.
+- Pop-ups: Torriden x CORTIS re-checked, no changes. HOLIDAY HOUSE and PPULBATU end today. No new idol pop-ups found.
+- Not added: ONF CITY OF ONF (Ticketlink booking page still not found), EXO-KASE SILENT CITY (Weverse notice can't be read here, no booking page), ZEROBASEONE Seoul Feb 5–7 (no venue or ticket site yet).
+- Added: none. Removed: none.
+
 ## 2026-12-12 (daily run)
 - Feedback: no new form rows. No open issues.
 - Added: JEONGHAN X JOSHUA JOURNEY INTO [DREAMING] - BUSAN, BEXCO, Jan 30–31 2027 (NOL Ticket / NOL World). Global CARAT presale Dec 21, general sale Dec 23, 20:00 KST.
