@@ -1,5 +1,12 @@
 # Update log
 
+## 2026-12-14 (daily run)
+- Feedback: no new form rows. No open issues.
+- Updated: TAEYEON F.L.Y. in Seoul, extra seats released (global fan club presale Dec 15 20:00 KST, general sale Dec 17 20:00 KST; booking paused Dec 14 14:00–19:59 KST). New sale alert, Melon page added as source.
+- Re-checked with no changes: KBS Song Festival, Jaurim, SBS Gayo Daejeon (Dec 24 packages still available, Dec 25 sold out), J.Y. Park, Sung Si-kyung, Simon Dominic, iKON, Epik High, Hanteo (tickets still not announced), IVE, EVAN, Lee Changsub (presale tonight, general sale Dec 15), JEONGHAN X JOSHUA.
+- Not added: ONF CITY OF ONF (Ticketlink booking page still not found), EXO-KASE SILENT CITY (Weverse notice can't be read here), ZEROBASEONE Seoul Feb 5–7 (no venue or ticket site yet), RESCENE Feb 19–21 (Coupang Play only, no sale date yet), Mumyeongjeonseol trot encore (not K-pop).
+- Pop-ups: no new idol pop-ups found. Added: none. Removed: none.
+
 ## 2026-12-13 (daily run)
 - Feedback: no new form rows. Issue #1 (daily link check): replaced the dead gstar.or.kr BEXCO directions source on JEONGHAN X JOSHUA with Busan City's BEXCO page (same directions: Centum City Station exit 1). Melon Global 403 and make2t 429 are bot blocks, links work.
 - Re-checked with no changes: Lee Changsub (presale Dec 14, general sale Dec 15), EVAN (sale Dec 15/16/17), IVE (sale Dec 17/18), Stray Kids, SUPER JUNIOR-D&E (sale dates still not on the booking page), XLOV. Others were checked within 3 days.

@@ -468,7 +468,7 @@
       "sources": [
         "https://www.topstarnews.net/news/articleView.html?idxno=16290513"
       ],
-      "checked": "2026-12-11",
+      "checked": "2026-12-14",
       "tr": {
         "vi": {
           "lineup": "Đã công bố Kim Jae-joong, CL, MAMAMOO, Soyeon, TXT, NMIXX, A2O MAY và nhiều nghệ sĩ khác.",
@@ -584,7 +584,7 @@
         "https://nol.yanolja.com/ticket/products/26015207",
         "https://world.nol.com/en/ticket/products/26015207"
       ],
-      "checked": "2026-12-11",
+      "checked": "2026-12-14",
       "tr": {
         "vi": {
           "lineup": "Ban nhạc rock huyền thoại của Hàn Quốc, ba đêm ở Seoul. Khoảng 120 phút, từ 8 tuổi.",
@@ -703,7 +703,7 @@
         "https://foxcg.com/2026-sbs-gayo-daejeon/",
         "https://www.trazy.com/experience/detail/2026-sbs-gayo-daejeon-music-award"
       ],
-      "checked": "2026-12-11",
+      "checked": "2026-12-14",
       "tr": {
         "vi": {
           "lineup": "44 nghệ sĩ trong hai ngày. Ngày 1 có BoA, Yunho, NCT 127, TXT, ENHYPEN và IVE. Ngày 2 có SHINee, Stray Kids, ATEEZ và TREASURE.",
@@ -830,7 +830,7 @@
       "sources": [
         "https://world.nol.com/en/ticket/products/26014222"
       ],
-      "checked": "2026-12-11",
+      "checked": "2026-12-14",
       "tr": {
         "vi": {
           "lineup": "Nhà sáng lập JYP Entertainment trình diễn dịp Giáng sinh. Từ 7 tuổi.",
@@ -978,7 +978,7 @@
         "https://nol.yanolja.com/ticket/products/26015783",
         "https://world.nol.com/en/ticket/products/26015783"
       ],
-      "checked": "2026-12-11",
+      "checked": "2026-12-14",
       "tr": {
         "vi": {
           "lineup": "Đêm diễn cuối năm nổi tiếng của 'ông hoàng ballad'. Đêm 31/12 đếm ngược sang năm mới. Hơn 120 phút.",
@@ -1417,7 +1417,7 @@
         "https://nol.yanolja.com/ticket/places/25000247/products/26015319",
         "https://world.nol.com/en/ticket/products/26015319"
       ],
-      "checked": "2026-12-11",
+      "checked": "2026-12-14",
       "tr": {
         "vi": {
           "lineup": "Concert solo đầu tiên của rapper. Khoảng 120 phút, từ 7 tuổi.",
@@ -1541,7 +1541,7 @@
         "https://nol.yanolja.com/ticket/products/26017099",
         "https://world.nol.com/en/ticket/products/26017099"
       ],
-      "checked": "2026-12-11",
+      "checked": "2026-12-14",
       "tr": {
         "vi": {
           "lineup": "iKON tổ chức fan concert tại Seoul dành cho fan iKONIC. Khoảng 120 phút.",
@@ -1922,16 +1922,26 @@
         [
           "General sale",
           "Dec 3, 2026 20:00 KST"
+        ],
+        [
+          "Extra seats: global fan club presale",
+          "Dec 15, 2026 20:00–23:59 KST"
+        ],
+        [
+          "Extra seats: general sale",
+          "Dec 17, 2026 20:00 KST"
         ]
       ],
       "tips": [
-        "General sale has opened. Check the page for cancelled seats, often released just after midnight KST.",
+        "Extra seats are being released (some 1st-floor row 13 and 2nd-floor row 1 seats, plus limited-view seats). Fan club presale is 1 ticket per show, general sale 2 per show.",
+        "Booking is paused on Dec 14 from 14:00 to 19:59 KST while the extra seats are added.",
         "Global bookings need passport verification on Melon Ticket Global."
       ],
       "sources": [
+        "https://ticket.melon.com/performance/index.htm?prodId=214353",
         "https://www.make2t.kr/2026/11/2027-taeyeon-fly-seoul-tickets.html"
       ],
-      "checked": "2026-12-11",
+      "checked": "2026-12-14",
       "tr": {
         "vi": {
           "lineup": "Giọng ca chính của Girls' Generation mở màn tour châu Á mới tại Seoul.",
@@ -1954,12 +1964,22 @@
             [
               "Mở bán chung",
               "3/12/2026 20:00 KST"
+            ],
+            [
+              "Ghế thêm: mua trước fan club (global)",
+              "15/12/2026 20:00–23:59 KST"
+            ],
+            [
+              "Ghế thêm: mở bán chung",
+              "17/12/2026 20:00 KST"
             ]
           ],
           "tips": [
-            "Đã mở bán chung. Hãy canh vé hủy, thường được nhả ngay sau nửa đêm giờ Hàn.",
+            "Đang mở thêm ghế (một số ghế hàng 13 tầng 1, hàng 1 tầng 2 và ghế tầm nhìn hạn chế). Mua trước fan club tối đa 1 vé/suất, mở bán chung 2 vé/suất.",
+            "Ngày 14/12 tạm dừng đặt vé từ 14:00 đến 19:59 KST để thêm ghế.",
             "Đặt vé global cần xác minh hộ chiếu trên Melon Ticket Global."
-          ]
+          ],
+          "alert": "Ghế thêm: mua trước fan club (global) 15/12, 20:00 KST. Mở bán chung 17/12, 20:00 KST."
         },
         "id": {
           "lineup": "Main vocal Girls' Generation membuka tur Asia barunya di Seoul.",
@@ -1982,15 +2002,29 @@
             [
               "Penjualan umum",
               "3 Des 2026 20:00 KST"
+            ],
+            [
+              "Kursi tambahan: presale fan club global",
+              "15 Des 2026 20:00–23:59 KST"
+            ],
+            [
+              "Kursi tambahan: penjualan umum",
+              "17 Des 2026 20:00 KST"
             ]
           ],
           "tips": [
-            "Penjualan umum sudah dibuka. Pantau tiket batal, biasanya dilepas tepat setelah tengah malam KST.",
+            "Ada kursi tambahan yang dibuka (sebagian kursi baris 13 lantai 1, baris 1 lantai 2, dan kursi pandangan terbatas). Presale fan club maks 1 tiket per show, penjualan umum 2 per show.",
+            "Tanggal 14 Des pemesanan dihentikan sementara pukul 14:00–19:59 KST untuk menambah kursi.",
             "Pemesanan global perlu verifikasi paspor di Melon Ticket Global."
-          ]
+          ],
+          "alert": "Kursi tambahan: presale fan club global 15 Des, 20:00 KST. Penjualan umum 17 Des, 20:00 KST."
         }
       },
-      "access": "yes"
+      "access": "yes",
+      "alert": {
+        "text": "Extra seats: global fan club presale Dec 15, 20:00 KST. General sale Dec 17, 20:00 KST.",
+        "until": "2026-12-17T20:00:00+09:00"
+      }
     },
     {
       "slug": "epik-high-concert-2027",
@@ -2054,7 +2088,7 @@
       "sources": [
         "https://ticket.melon.com/performance/index.htm?prodId=213943"
       ],
-      "checked": "2026-12-11",
+      "checked": "2026-12-14",
       "tr": {
         "vi": {
           "lineup": "Lần đầu Epik High diễn ở KSPO DOME. Khoảng 120 phút, từ 12 tuổi.",
@@ -2304,7 +2338,7 @@
       "sources": [
         "https://www.xportsnews.com/article/2224528"
       ],
-      "checked": "2026-12-11",
+      "checked": "2026-12-14",
       "tr": {
         "vi": {
           "lineup": "Lễ trao giải mở màn H-CON 2027, lễ hội âm nhạc ba ngày tại KINTEX (29–31/1). Chưa công bố nghệ sĩ biểu diễn.",
@@ -2412,7 +2446,7 @@
       "sources": [
         "https://ticket.melon.com/csoon/detail.htm?csoonId=13340"
       ],
-      "checked": "2026-12-13",
+      "checked": "2026-12-14",
       "tr": {
         "vi": {
           "lineup": "IVE khép lại world tour tại quê nhà Seoul. Khoảng 120 phút.",
@@ -2563,7 +2597,7 @@
         "https://world.nol.com/en/ticket/products/26016904",
         "https://sports.khan.co.kr/en/article/202612020222007"
       ],
-      "checked": "2026-12-13",
+      "checked": "2026-12-14",
       "tr": {
         "vi": {
           "lineup": "EVAN, ca sĩ solo của BELIFT LAB, mang tour fan live đầu tiên EVERLASTING đến Hàn Quốc với hai buổi diễn tại NAVER ARENA at INSPIRE ở Incheon.",
@@ -2711,7 +2745,7 @@
         "https://world.nol.com/en/ticket/products/26017268",
         "https://sisul.or.kr/global/main/en/sub/gymnasium.jsp"
       ],
-      "checked": "2026-12-13",
+      "checked": "2026-12-14",
       "tr": {
         "vi": {
           "lineup": "Lee Changsub của BTOB tổ chức hai đêm concert solo tại Jangchung Arena, Seoul.",
@@ -2845,7 +2879,7 @@
         "https://topstarnews.net/news/articleView.html?idxno=16265780",
         "https://www.busan.go.kr/eng/bsfacility01/795652"
       ],
-      "checked": "2026-12-12",
+      "checked": "2026-12-14",
       "tr": {
         "vi": {
           "lineup": "Jeonghan và Joshua của SEVENTEEN mang tour JOURNEY INTO [DREAMING] đến Busan với hai đêm diễn tại BEXCO.",
