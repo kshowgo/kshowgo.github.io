@@ -190,6 +190,7 @@
   },
   "artists": {
     "ateez": "ATEEZ",
+    "cnblue": "CNBLUE",
     "epik-high": "Epik High",
     "evan": "EVAN",
     "ikon": "iKON",
@@ -199,6 +200,7 @@
     "jeonghan-x-joshua": "JEONGHAN X JOSHUA",
     "katseye": "KATSEYE",
     "lee-changsub": "Lee Changsub",
+    "nct-wish": "NCT WISH",
     "seo-eunkwang": "Seo Eunkwang",
     "simon-dominic": "Simon Dominic",
     "stray-kids": "Stray Kids",
@@ -1293,7 +1295,7 @@
         "https://nol.yanolja.com/ticket/products/26017443",
         "https://world.nol.com/en/ticket/products/26017443"
       ],
-      "checked": "2026-12-12",
+      "checked": "2026-12-15",
       "tr": {
         "vi": {
           "lineup": "Trưởng nhóm BTOB Seo Eunkwang mở đầu năm 2027 với hai đêm concert solo tại Olympic Hall.",
@@ -1661,7 +1663,7 @@
         "https://world.nol.com/en/ticket/products/26016656",
         "https://www.soompi.com/article/1880039wpp/2027-k-pop-tour-masterlist-concerts-fan-meetings-and-more"
       ],
-      "checked": "2026-12-13",
+      "checked": "2026-12-15",
       "tr": {
         "vi": {
           "lineup": "Donghae và Eunhyuk của SUPER JUNIOR mở màn tour D&ESTIVAL 2027 bằng hai đêm diễn tại NAVER ARENA at INSPIRE ở Incheon.",
@@ -1877,6 +1879,150 @@
       "access": "yes"
     },
     {
+      "slug": "nct-wish-face-our-wish-seoul-2027",
+      "who": "NCT WISH",
+      "title": "NCT WISH 2nd CONCERT TOUR ‘INTO THE WISH : Face Our WISH’ IN SEOUL",
+      "type": "Concert",
+      "venue": "gocheok",
+      "times": [
+        [
+          "2027-01-14",
+          "19:00"
+        ],
+        [
+          "2027-01-15",
+          "18:00"
+        ],
+        [
+          "2027-01-16",
+          "17:00"
+        ]
+      ],
+      "lineup": "NCT WISH bring their second concert tour to Seoul for three nights at the dome, including an added Thursday show.",
+      "prices": [
+        [
+          "VIP (includes sound check)",
+          "₩220,000"
+        ],
+        [
+          "General",
+          "₩165,000"
+        ]
+      ],
+      "buy": "Sold on Melon Ticket. Foreign fans use Melon Ticket Global. All three shows are sold out.",
+      "links": [
+        [
+          "Buy on Melon Ticket Global (English)",
+          "https://tkglobal.melon.com/performance/index.htm?langCd=EN&prodId=214071"
+        ],
+        [
+          "Melon Ticket (Korean)",
+          "https://ticket.melon.com/performance/index.htm?prodId=214071"
+        ]
+      ],
+      "sale": [
+        [
+          "Global fan club presale",
+          "Nov 3, 2026 20:00 KST (closed)"
+        ],
+        [
+          "General sale",
+          "Nov 4, 2026 20:00 KST (sold out)"
+        ],
+        [
+          "Extra seats: global presale / general sale",
+          "Nov 12 / Nov 13, 2026 20:00 KST (sold out)"
+        ]
+      ],
+      "tips": [
+        "All three shows sold out. Only cancelled tickets may come back on Melon Ticket Global, so check the page now and then.",
+        "Mobile tickets only, shown in the Melon Ticket app. If you book 2, send one to your friend: each person needs their own ticket to get in.",
+        "Card payment only. Ages 7 and up."
+      ],
+      "sources": [
+        "https://ticket.melon.com/performance/index.htm?prodId=214071",
+        "https://www.specialtimes.co.kr/news/articleView.html?idxno=497630"
+      ],
+      "checked": "2026-12-15",
+      "access": "yes",
+      "tr": {
+        "vi": {
+          "lineup": "NCT WISH mang tour concert thứ hai đến Seoul với ba đêm tại sân vận động mái vòm, gồm cả suất thêm vào thứ Năm.",
+          "buy": "Bán trên Melon Ticket. Fan nước ngoài dùng Melon Ticket Global. Cả ba suất đã cháy vé.",
+          "links": [
+            "Mua trên Melon Ticket Global (tiếng Anh)",
+            "Melon Ticket (tiếng Hàn)"
+          ],
+          "prices": [
+            [
+              "VIP (gồm sound check)",
+              "₩220,000"
+            ],
+            [
+              "Ghế thường",
+              "₩165,000"
+            ]
+          ],
+          "sale": [
+            [
+              "Mua trước fan club (global)",
+              "3/11/2026 20:00 KST (đã đóng)"
+            ],
+            [
+              "Mở bán chung",
+              "4/11/2026 20:00 KST (cháy vé)"
+            ],
+            [
+              "Ghế thêm: mua trước global / mở bán chung",
+              "12/11 / 13/11/2026 20:00 KST (cháy vé)"
+            ]
+          ],
+          "tips": [
+            "Cả ba suất đã cháy vé. Chỉ có vé bị hủy mới có thể xuất hiện lại trên Melon Ticket Global, nên thỉnh thoảng hãy vào xem.",
+            "Chỉ có vé điện tử trong app Melon Ticket. Nếu mua 2 vé, hãy gửi 1 vé cho bạn đi cùng: mỗi người cần vé riêng để vào.",
+            "Chỉ thanh toán bằng thẻ. Từ 7 tuổi trở lên."
+          ]
+        },
+        "id": {
+          "lineup": "NCT WISH membawa tur konser kedua mereka ke Seoul selama tiga malam di dome, termasuk show tambahan hari Kamis.",
+          "buy": "Dijual di Melon Ticket. Fans luar negeri pakai Melon Ticket Global. Ketiga show sudah sold out.",
+          "links": [
+            "Beli di Melon Ticket Global (bahasa Inggris)",
+            "Melon Ticket (bahasa Korea)"
+          ],
+          "prices": [
+            [
+              "VIP (termasuk sound check)",
+              "₩220,000"
+            ],
+            [
+              "Reguler",
+              "₩165,000"
+            ]
+          ],
+          "sale": [
+            [
+              "Presale fan club global",
+              "3 Nov 2026 20:00 KST (ditutup)"
+            ],
+            [
+              "Penjualan umum",
+              "4 Nov 2026 20:00 KST (sold out)"
+            ],
+            [
+              "Kursi tambahan: presale global / penjualan umum",
+              "12 Nov / 13 Nov 2026 20:00 KST (sold out)"
+            ]
+          ],
+          "tips": [
+            "Ketiga show sudah sold out. Hanya tiket batal yang mungkin muncul lagi di Melon Ticket Global, jadi cek halamannya sesekali.",
+            "Hanya tiket mobile di aplikasi Melon Ticket. Kalau beli 2, kirim satu ke temanmu: tiap orang perlu tiket sendiri untuk masuk.",
+            "Bayar hanya dengan kartu. Usia 7 tahun ke atas."
+          ]
+        }
+      }
+    },
+    {
       "slug": "taeyeon-fly-in-seoul",
       "who": "TAEYEON",
       "title": "TAEYEON CONCERT – F.L.Y. in Seoul",
@@ -1941,7 +2087,7 @@
         "https://ticket.melon.com/performance/index.htm?prodId=214353",
         "https://www.make2t.kr/2026/11/2027-taeyeon-fly-seoul-tickets.html"
       ],
-      "checked": "2026-12-14",
+      "checked": "2026-12-15",
       "tr": {
         "vi": {
           "lineup": "Giọng ca chính của Girls' Generation mở màn tour châu Á mới tại Seoul.",
@@ -2230,7 +2376,7 @@
         "https://blog.trazy.com/guide-to-inspire-entertainment-resort-in-incheon/",
         "https://sports.khan.co.kr/en/article/202612090820007"
       ],
-      "checked": "2026-12-12",
+      "checked": "2026-12-15",
       "tr": {
         "vi": {
           "lineup": "ATEEZ mở màn world tour ZERO TO ALL 2027 bằng ba đêm diễn tại NAVER ARENA at INSPIRE, ngay cạnh sân bay Incheon.",
@@ -2446,7 +2592,7 @@
       "sources": [
         "https://ticket.melon.com/csoon/detail.htm?csoonId=13340"
       ],
-      "checked": "2026-12-14",
+      "checked": "2026-12-15",
       "tr": {
         "vi": {
           "lineup": "IVE khép lại world tour tại quê nhà Seoul. Khoảng 120 phút.",
@@ -2597,7 +2743,7 @@
         "https://world.nol.com/en/ticket/products/26016904",
         "https://sports.khan.co.kr/en/article/202612020222007"
       ],
-      "checked": "2026-12-14",
+      "checked": "2026-12-15",
       "tr": {
         "vi": {
           "lineup": "EVAN, ca sĩ solo của BELIFT LAB, mang tour fan live đầu tiên EVERLASTING đến Hàn Quốc với hai buổi diễn tại NAVER ARENA at INSPIRE ở Incheon.",
@@ -2724,7 +2870,7 @@
       "sale": [
         [
           "Fan club presale",
-          "Dec 14, 2026 20:00 KST"
+          "Dec 14, 2026 20:00 – Dec 15 16:59 KST"
         ],
         [
           "General sale",
@@ -2745,7 +2891,7 @@
         "https://world.nol.com/en/ticket/products/26017268",
         "https://sisul.or.kr/global/main/en/sub/gymnasium.jsp"
       ],
-      "checked": "2026-12-14",
+      "checked": "2026-12-15",
       "tr": {
         "vi": {
           "lineup": "Lee Changsub của BTOB tổ chức hai đêm concert solo tại Jangchung Arena, Seoul.",
@@ -2767,7 +2913,7 @@
           "sale": [
             [
               "Mua trước fan club",
-              "14/12/2026 20:00 KST"
+              "14/12/2026 20:00 – 15/12 16:59 KST"
             ],
             [
               "Mở bán chung",
@@ -2800,7 +2946,7 @@
           "sale": [
             [
               "Presale fan club",
-              "14 Des 2026 20:00 KST"
+              "14 Des 2026 20:00 – 15 Des 16:59 KST"
             ],
             [
               "Penjualan umum",
@@ -2879,7 +3025,7 @@
         "https://topstarnews.net/news/articleView.html?idxno=16265780",
         "https://www.busan.go.kr/eng/bsfacility01/795652"
       ],
-      "checked": "2026-12-14",
+      "checked": "2026-12-15",
       "tr": {
         "vi": {
           "lineup": "Jeonghan và Joshua của SEVENTEEN mang tour JOURNEY INTO [DREAMING] đến Busan với hai đêm diễn tại BEXCO.",
@@ -3015,7 +3161,7 @@
         "https://world.nol.com/en/ticket/products/26015604",
         "https://sports.khan.co.kr/en/article/202610291233007"
       ],
-      "checked": "2026-12-12",
+      "checked": "2026-12-15",
       "tr": {
         "vi": {
           "lineup": "KATSEYE, nhóm nhạc nữ toàn cầu của HYBE và Geffen Records, tổ chức concert solo đầu tiên tại Hàn Quốc trong THE WILDWORLD TOUR.",
@@ -3105,6 +3251,147 @@
         }
       },
       "access": "yes"
+    },
+    {
+      "slug": "cnblue-keep-dreamin-keep-runnin-seoul-2027",
+      "who": "CNBLUE",
+      "title": "2027 CNBLUE LIVE ‘에바뛰콘 – KEEP DREAMIN’, KEEP RUNNIN’’",
+      "type": "Concert",
+      "venue": "kspo",
+      "times": [
+        [
+          "2027-02-20",
+          "18:00"
+        ],
+        [
+          "2027-02-21",
+          "17:00"
+        ]
+      ],
+      "lineup": "The rock band CNBLUE play two nights at KSPO DOME.",
+      "prices": [
+        [
+          "R seat",
+          "₩165,000"
+        ],
+        [
+          "S seat",
+          "₩143,000"
+        ],
+        [
+          "A seat",
+          "₩121,000"
+        ]
+      ],
+      "buy": "Sold only on Ticketlink. Foreign fans can book on the English Ticketlink Global page.",
+      "links": [
+        [
+          "Buy on Ticketlink Global (English)",
+          "https://www.ticketlink.co.kr/global/en/product/66731"
+        ],
+        [
+          "Ticketlink (Korean)",
+          "https://www.ticketlink.co.kr/product/66731"
+        ]
+      ],
+      "sale": [
+        [
+          "BOICE membership presale",
+          "Nov 20–22, 2026 (closed)"
+        ],
+        [
+          "General sale",
+          "Nov 23, 2026 20:00 KST (opened)"
+        ]
+      ],
+      "tips": [
+        "General sale is up to 4 tickets per person per show, counting any presale tickets. Only seats left after the presale are sold.",
+        "Ages 8 and up.",
+        "Pay by bank transfer before 23:59 KST the same day, or the booking is cancelled."
+      ],
+      "sources": [
+        "https://www.ticketlink.co.kr/help/notice/66365",
+        "https://www.ticketlink.co.kr/global/en/product/66731",
+        "https://www.topstarnews.net/news/articleView.html?idxno=16281648"
+      ],
+      "checked": "2026-12-15",
+      "access": "yes",
+      "tr": {
+        "vi": {
+          "lineup": "Ban nhạc rock CNBLUE biểu diễn hai đêm tại KSPO DOME.",
+          "buy": "Chỉ bán trên Ticketlink. Fan nước ngoài có thể đặt trên trang Ticketlink Global tiếng Anh.",
+          "links": [
+            "Mua trên Ticketlink Global (tiếng Anh)",
+            "Ticketlink (tiếng Hàn)"
+          ],
+          "prices": [
+            [
+              "Ghế R",
+              "₩165,000"
+            ],
+            [
+              "Ghế S",
+              "₩143,000"
+            ],
+            [
+              "Ghế A",
+              "₩121,000"
+            ]
+          ],
+          "sale": [
+            [
+              "Mua trước BOICE membership",
+              "20–22/11/2026 (đã đóng)"
+            ],
+            [
+              "Mở bán chung",
+              "23/11/2026 20:00 KST (đã mở)"
+            ]
+          ],
+          "tips": [
+            "Mở bán chung tối đa 4 vé/người/suất, tính cả vé mua trước. Chỉ bán những ghế còn lại sau đợt mua trước.",
+            "Từ 8 tuổi trở lên.",
+            "Nếu chuyển khoản, hãy trả trước 23:59 KST cùng ngày, nếu không đơn sẽ bị hủy."
+          ]
+        },
+        "id": {
+          "lineup": "Band rock CNBLUE tampil dua malam di KSPO DOME.",
+          "buy": "Hanya dijual di Ticketlink. Fans luar negeri bisa pesan di halaman Ticketlink Global berbahasa Inggris.",
+          "links": [
+            "Beli di Ticketlink Global (bahasa Inggris)",
+            "Ticketlink (bahasa Korea)"
+          ],
+          "prices": [
+            [
+              "Kursi R",
+              "₩165,000"
+            ],
+            [
+              "Kursi S",
+              "₩143,000"
+            ],
+            [
+              "Kursi A",
+              "₩121,000"
+            ]
+          ],
+          "sale": [
+            [
+              "Presale BOICE membership",
+              "20–22 Nov 2026 (ditutup)"
+            ],
+            [
+              "Penjualan umum",
+              "23 Nov 2026 20:00 KST (sudah dibuka)"
+            ]
+          ],
+          "tips": [
+            "Penjualan umum maks 4 tiket per orang per show, termasuk tiket presale. Yang dijual hanya kursi sisa setelah presale.",
+            "Usia 8 tahun ke atas.",
+            "Kalau bayar transfer bank, lunasi sebelum 23:59 KST di hari yang sama, atau pesanan dibatalkan."
+          ]
+        }
+      }
     }
   ]
 }

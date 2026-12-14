@@ -1,5 +1,15 @@
 # Update log
 
+## 2026-12-15 (daily run)
+- Feedback: no new form rows. No open issues.
+- Added: NCT WISH 2nd CONCERT TOUR 'INTO THE WISH : Face Our WISH' IN SEOUL, Gocheok Sky Dome, Jan 14–16 2027 (Melon Ticket / Melon Global). All three shows sold out (Special Times, Dec 12).
+- Added: 2027 CNBLUE LIVE '에바뛰콘 – KEEP DREAMIN', KEEP RUNNIN'', KSPO DOME, Feb 20–21 2027 (Ticketlink / Ticketlink Global). General sale open since Nov 23.
+- Added artists: NCT WISH, CNBLUE.
+- Updated: Lee Changsub, fan club presale end time added (Dec 15 16:59 KST). General sale tonight 20:00 KST.
+- Re-checked with no changes: TAEYEON (extra seats), EVAN, IVE, JEONGHAN X JOSHUA, Seo Eunkwang, ATEEZ (sections 202/214/314 still held back), KATSEYE, SUPER JUNIOR-D&E (sale dates still not on the booking page).
+- Not added: NouerA (XSCALA, Feb 21, no ticket site yet), can't be blue (indie band), ZEROBASEONE Seoul (no venue yet).
+- Pop-ups: no new idol pop-ups found. Removed: none.
+
 ## 2026-12-14 (daily run)
 - Feedback: no new form rows. No open issues.
 - Updated: TAEYEON F.L.Y. in Seoul, extra seats released (global fan club presale Dec 15 20:00 KST, general sale Dec 17 20:00 KST; booking paused Dec 14 14:00–19:59 KST). New sale alert, Melon page added as source.
