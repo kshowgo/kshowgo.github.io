@@ -4,11 +4,11 @@ PRODID:-//KShowGo//EN
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:taeyeon-fly-in-seoul-sale@kshowgo.github.io
-DTSTAMP:20261214T225037Z
+DTSTAMP:20261215T224947Z
 DTSTART:20261217T110000Z
 DTEND:20261217T113000Z
 SUMMARY:Tickets open: TAEYEON
-DESCRIPTION:Extra seats: global fan club presale Dec 15\, 20:00 KST. General sale Dec 17\, 20:00 KST. https://tkglobal.melon.com/performance/index.htm?langCd=EN&prodId=214353 https://kshowgo.github.io/shows/taeyeon-fly-in-seoul.html
+DESCRIPTION:Extra seats: general sale Dec 17\, 20:00 KST. https://tkglobal.melon.com/performance/index.htm?langCd=EN&prodId=214353 https://kshowgo.github.io/shows/taeyeon-fly-in-seoul.html
 LOCATION:KSPO DOME\, 424 Olympic-ro\, Songpa-gu\, Seoul
 BEGIN:VALARM
 TRIGGER:-PT30M
@@ -18,7 +18,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:taeyeon-fly-in-seoul-2027-01-15@kshowgo.github.io
-DTSTAMP:20261214T225037Z
+DTSTAMP:20261215T224947Z
 DTSTART:20270115T100000Z
 DTEND:20270115T130000Z
 SUMMARY:TAEYEON concert in Seoul
@@ -27,7 +27,7 @@ LOCATION:KSPO DOME\, 424 Olympic-ro\, Songpa-gu\, Seoul
 END:VEVENT
 BEGIN:VEVENT
 UID:taeyeon-fly-in-seoul-2027-01-16@kshowgo.github.io
-DTSTAMP:20261214T225037Z
+DTSTAMP:20261215T224947Z
 DTSTART:20270116T080000Z
 DTEND:20270116T110000Z
 SUMMARY:TAEYEON concert in Seoul
@@ -36,7 +36,7 @@ LOCATION:KSPO DOME\, 424 Olympic-ro\, Songpa-gu\, Seoul
 END:VEVENT
 BEGIN:VEVENT
 UID:taeyeon-fly-in-seoul-2027-01-17@kshowgo.github.io
-DTSTAMP:20261214T225037Z
+DTSTAMP:20261215T224947Z
 DTSTART:20270117T080000Z
 DTEND:20270117T110000Z
 SUMMARY:TAEYEON concert in Seoul

@@ -1,5 +1,15 @@
 # Update log
 
+## 2026-12-16 (daily run)
+- Feedback: no new form rows. No open issues.
+- Updated: Lee Changsub, general sale opened Dec 15. Alert removed, sale rows marked closed/opened.
+- Updated: TAEYEON, extra-seat global fan club presale (Dec 15) closed. Alert now shows only the Dec 17 general sale. Removed the past Dec 14 booking-pause tip.
+- Updated: EVAN, Korea presale (Dec 15) marked closed. Global presale tonight, general sale Dec 17.
+- Updated: XLOV, extra VVIP 1:1 photo applications Dec 15 18:00 – Dec 17 18:00 KST (from the NOL page).
+- Re-checked with no changes: Stray Kids, IVE (global presale Dec 17, general sale Dec 18), JEONGHAN X JOSHUA (global presale Dec 21, general sale Dec 23).
+- Not added: KickFlip KICK OFF THE WALL (KBS Arena, Jan 29–31) and Kim Sungkyu LV5 (Olympic Hall, Jan 29–31), dates and venues confirmed by news but no ticket site yet. ZEROBASEONE, EXO-KASE, NouerA still unchanged.
+- Pop-ups: Torriden x CORTIS re-checked, no changes. No new idol pop-ups found. Removed: none.
+
 ## 2026-12-15 (daily run)
 - Feedback: no new form rows. No open issues.
 - Added: NCT WISH 2nd CONCERT TOUR 'INTO THE WISH : Face Our WISH' IN SEOUL, Gocheok Sky Dome, Jan 14–16 2027 (Melon Ticket / Melon Global). All three shows sold out (Special Times, Dec 12).
