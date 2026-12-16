@@ -1,5 +1,14 @@
 # Update log
 
+## 2026-12-17 (daily run)
+- Feedback: no new form rows. No open issues.
+- Added: JX 2027 TOUR ENCORE CONCERT <CORE> in BUSAN (Kim Jaejoong & Kim Junsu), BEXCO, Jan 1–3 2027 (NOL Ticket / NOL World). On sale since Nov 30.
+- Added artist: JX.
+- Updated: EVAN, global presale (Dec 16) closed. Alert now shows only tonight's general sale.
+- Re-checked with no changes: TAEYEON (extra-seat general sale tonight), IVE (global presale tonight, general sale Dec 18; booking page still not linked from the notice), JEONGHAN X JOSHUA, KBS Song Festival, Jaurim, SBS Gayo Daejeon, J.Y. Park, Sung Si-kyung, Simon Dominic, iKON, Epik High, Hanteo (tickets still not announced).
+- Not added: Kim Jaejoong J-Party RE:AL (KBS Arena, Jan 23–24, Ticketlink) because the booking page could not be found. KAI B-day PARTY 2 and EXO-KASE (Weverse notices can't be read here).
+- Pop-ups: no new idol pop-ups found. Removed: none.
+
 ## 2026-12-16 (daily run)
 - Feedback: no new form rows. No open issues.
 - Updated: Lee Changsub, general sale opened Dec 15. Alert removed, sale rows marked closed/opened.

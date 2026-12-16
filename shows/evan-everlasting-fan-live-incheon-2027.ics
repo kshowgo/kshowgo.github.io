@@ -4,11 +4,11 @@ PRODID:-//KShowGo//EN
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:evan-everlasting-fan-live-incheon-2027-sale@kshowgo.github.io
-DTSTAMP:20261215T224947Z
+DTSTAMP:20261216T225024Z
 DTSTART:20261217T110000Z
 DTEND:20261217T113000Z
 SUMMARY:Tickets open: EVAN
-DESCRIPTION:Global EVER Membership presale Dec 16\, 20:00 KST. General sale Dec 17\, 20:00 KST. https://world.nol.com/en/ticket/products/26016904 https://kshowgo.github.io/shows/evan-everlasting-fan-live-incheon-2027.html
+DESCRIPTION:General sale Dec 17\, 20:00 KST. https://world.nol.com/en/ticket/products/26016904 https://kshowgo.github.io/shows/evan-everlasting-fan-live-incheon-2027.html
 LOCATION:NAVER ARENA at INSPIRE\, 127 Gonghangmunhwa-ro\, Jung-gu\, Incheon (next to Incheon Airport\, 1.5–2 hours from central Seoul)
 BEGIN:VALARM
 TRIGGER:-PT30M
@@ -18,7 +18,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:evan-everlasting-fan-live-incheon-2027-2027-01-30@kshowgo.github.io
-DTSTAMP:20261215T224947Z
+DTSTAMP:20261216T225024Z
 DTSTART:20270130T090000Z
 DTEND:20270130T120000Z
 SUMMARY:EVAN FAN LIVE 'EVERLASTING' IN KOREA
@@ -27,7 +27,7 @@ LOCATION:NAVER ARENA at INSPIRE\, 127 Gonghangmunhwa-ro\, Jung-gu\, Incheon (nex
 END:VEVENT
 BEGIN:VEVENT
 UID:evan-everlasting-fan-live-incheon-2027-2027-01-31@kshowgo.github.io
-DTSTAMP:20261215T224947Z
+DTSTAMP:20261216T225024Z
 DTSTART:20270131T080000Z
 DTEND:20270131T110000Z
 SUMMARY:EVAN FAN LIVE 'EVERLASTING' IN KOREA
