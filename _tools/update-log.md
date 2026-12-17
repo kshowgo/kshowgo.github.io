@@ -1,5 +1,14 @@
 # Update log
 
+## 2026-12-18 (daily run)
+- Feedback: no new form rows. No open issues.
+- Updated: TAEYEON, extra-seat general sale opened Dec 17. Alert removed.
+- Updated: EVAN, general sale opened Dec 17. Alert removed.
+- Updated: IVE, DIVE check and global presale closed. Alert now shows only tonight's general sale (Dec 18 20:00 KST). Melon notice still has no booking page link.
+- Re-checked with no changes: JEONGHAN X JOSHUA (Korea presale tonight, global presale Dec 21, general sale Dec 23), Seo Eunkwang, SUPER JUNIOR-D&E (sale dates still not on the booking page), NCT WISH, ATEEZ (sections 202/214/314 still held back), KATSEYE, CNBLUE.
+- Not added: Byeon Woo-seok fan meeting encore (Dec 30, actor, sold out, Melon booking page not found), Kim Jaejoong J-Party RE:AL (Ticketlink booking page still not found), Mumyeongjeonseol trot encore (not K-pop).
+- Pop-ups: no new idol pop-ups found. Removed: none.
+
 ## 2026-12-17 (daily run)
 - Feedback: no new form rows. No open issues.
 - Added: JX 2027 TOUR ENCORE CONCERT <CORE> in BUSAN (Kim Jaejoong & Kim Junsu), BEXCO, Jan 1–3 2027 (NOL Ticket / NOL World). On sale since Nov 30.
