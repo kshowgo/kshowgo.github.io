@@ -282,7 +282,7 @@
           "https://world.nol.com/en/content/festas/01a2344b-c8de-7c9a-b08a-fa515e7684e2",
           "https://letter.wepick.kr/post/26916"
         ],
-        "checked": "2026-12-16",
+        "checked": "2026-12-19",
         "tr": {
           "vi": {
             "hours": "10:00–22:00, mỗi ngày",
@@ -293,6 +293,34 @@
             "hours": "10:00–22:00, setiap hari",
             "getting": "Stasiun Seongsu (Line 2), Exit 2, 1 menit jalan kaki",
             "note": "Pop-up brand skincare. CORTIS adalah model brand ini, dan ada photo zone CORTIS."
+          }
+        }
+      },
+      {
+        "name": "SKZ X SKZOO Pop-up Store: RUN IT & STAY in Winter Village",
+        "who": "Stray Kids",
+        "start": "2026-12-17",
+        "end": "2027-01-03",
+        "place": "Hannam-dong, Yongsan-gu",
+        "addr_ko": "서울 용산구 이태원로49길 37",
+        "hours": "Not stated in the news yet. Check the official FANS SHOP and Stray Kids accounts.",
+        "getting": "",
+        "note": "A Stray Kids and SKZOO winter village pop-up for the new year. Visitors who booked in advance get one random photocard (8 kinds).",
+        "sources": [
+          "https://sports.khan.co.kr/en/article/202612180647007/",
+          "https://www.etoday.co.kr/news/view/2662309"
+        ],
+        "checked": "2026-12-19",
+        "tr": {
+          "vi": {
+            "hours": "Báo chí chưa nêu giờ mở cửa. Hãy xem tài khoản chính thức của FANS SHOP và Stray Kids.",
+            "getting": "",
+            "note": "Pop-up làng mùa đông của Stray Kids và SKZOO dịp năm mới. Ai đặt chỗ trước sẽ nhận một photocard ngẫu nhiên (8 loại)."
+          },
+          "id": {
+            "hours": "Jam buka belum disebut di berita. Cek akun resmi FANS SHOP dan Stray Kids.",
+            "getting": "",
+            "note": "Pop-up desa musim dingin Stray Kids dan SKZOO untuk tahun baru. Pengunjung yang reservasi duluan dapat satu photocard acak (8 jenis)."
           }
         }
       }
@@ -1144,7 +1172,7 @@
         "https://world.nol.com/en/ticket/products/26016788",
         "https://sports.khan.co.kr/en/article/202611250900007"
       ],
-      "checked": "2026-12-16",
+      "checked": "2026-12-19",
       "tr": {
         "vi": {
           "lineup": "Stray Kids đưa world tour RUN IT trở lại Seoul với hai đêm diễn đầu năm mới tại Gocheok Sky Dome.",
@@ -1917,7 +1945,6 @@
       ],
       "tips": [
         "VVIP tickets come with a chance at a 1:1 photo with one member. Places are first come, first served (20 per member), and you apply with your NOL booking number.",
-        "Extra VVIP photo applications are open Dec 15, 18:00 – Dec 17, 18:00 KST, first come, first served. You pick one member.",
         "Booking closes at 17:00 KST the day before the Saturday show and at 11:00 KST the day before the Sunday show.",
         "The show runs about 2 hours. Ages 8 and up."
       ],
@@ -1927,7 +1954,7 @@
         "https://www.koreadaily.com/article/20261110171833666",
         "https://www.sungshin.ac.kr/main_eng/15054/subview.do"
       ],
-      "checked": "2026-12-16",
+      "checked": "2026-12-19",
       "tr": {
         "vi": {
           "lineup": "XLOV trở về Seoul với hai đêm diễn trong tour 2027, ngay sau chặng Bắc Mỹ.",
@@ -1966,7 +1993,6 @@
           ],
           "tips": [
             "Vé VVIP có cơ hội chụp ảnh 1:1 với một thành viên. Ai đăng ký trước được trước (20 suất mỗi thành viên), đăng ký bằng mã đặt vé NOL.",
-            "Đợt đăng ký bổ sung chụp ảnh VVIP mở từ 18:00 15/12 đến 18:00 17/12 KST, ai nhanh được trước. Mỗi người chọn một thành viên.",
             "Hạn đặt vé là 17:00 KST ngày trước đêm thứ Bảy và 11:00 KST ngày trước đêm Chủ nhật.",
             "Buổi diễn dài khoảng 2 tiếng. Từ 8 tuổi trở lên."
           ]
@@ -2008,7 +2034,6 @@
           ],
           "tips": [
             "Tiket VVIP dapat kesempatan foto 1:1 dengan satu member. Siapa cepat dia dapat (20 slot per member), daftar pakai nomor booking NOL.",
-            "Pendaftaran tambahan foto VVIP dibuka 15 Des 18:00 – 17 Des 18:00 KST, siapa cepat dia dapat. Pilih satu member saja.",
             "Pemesanan ditutup 17:00 KST sehari sebelum show Sabtu dan 11:00 KST sehari sebelum show Minggu.",
             "Konser berlangsung sekitar 2 jam. Usia 8 tahun ke atas."
           ]
@@ -2687,7 +2712,7 @@
           "₩154,000"
         ]
       ],
-      "buy": "Sold on Melon Ticket. Foreign fans use Melon Ticket Global. Tickets are NOT on sale yet.",
+      "buy": "Sold on Melon Ticket. Foreign fans use Melon Ticket Global. General sale opened Dec 18, for seats left after the presale.",
       "links": [
         [
           "IVE ticket notice on Melon Ticket",
@@ -2705,27 +2730,23 @@
         ],
         [
           "General sale",
-          "Dec 18, 2026 20:00 KST"
+          "Dec 18, 2026 20:00 KST (opened)"
         ]
       ],
       "tips": [
         "You need a DIVE (official fan club) membership number for the presale.",
         "Verify on the global page if you want to buy on the global page. A check on one page only works there.",
         "Presale is 1 ticket per person. General sale is 2 per person, including presale tickets.",
-        "The booking page opens on Melon Ticket Global when sales start. Until then, the notice above has all the details."
+        "The Melon notice above still has no booking page link. Look for IVE on Melon Ticket Global to book."
       ],
-      "alert": {
-        "text": "General sale Dec 18, 20:00 KST.",
-        "until": "2026-12-18T20:00:00+09:00"
-      },
       "sources": [
         "https://ticket.melon.com/csoon/detail.htm?csoonId=13340"
       ],
-      "checked": "2026-12-18",
+      "checked": "2026-12-19",
       "tr": {
         "vi": {
           "lineup": "IVE khép lại world tour tại quê nhà Seoul. Khoảng 120 phút.",
-          "buy": "Bán trên Melon Ticket. Fan nước ngoài dùng Melon Ticket Global. Vé CHƯA mở bán.",
+          "buy": "Bán trên Melon Ticket. Fan nước ngoài dùng Melon Ticket Global. Mở bán chung từ 18/12, chỉ bán số ghế còn lại sau đợt mua trước.",
           "links": [
             "Thông báo vé IVE trên Melon Ticket"
           ],
@@ -2750,20 +2771,19 @@
             ],
             [
               "Mở bán chung",
-              "18/12/2026 20:00 KST"
+              "18/12/2026 20:00 KST (đã mở)"
             ]
           ],
           "tips": [
             "Cần mã thành viên DIVE (fan club chính thức) để mua trước.",
             "Muốn mua trên trang global thì xác minh trên trang global. Xác minh ở trang nào chỉ dùng được ở trang đó.",
             "Mua trước: 1 vé mỗi người. Mở bán chung: 2 vé mỗi người, tính cả vé mua trước.",
-            "Trang đặt vé sẽ mở trên Melon Ticket Global khi bắt đầu bán. Trước đó, thông báo ở trên có đủ thông tin."
-          ],
-          "alert": "Mở bán chung 18/12, 20:00 KST."
+            "Thông báo Melon ở trên vẫn chưa có link trang đặt vé. Hãy tìm IVE trên Melon Ticket Global để đặt."
+          ]
         },
         "id": {
           "lineup": "IVE menutup world tour di kampung halaman, Seoul. Sekitar 120 menit.",
-          "buy": "Dijual di Melon Ticket. Fans luar negeri pakai Melon Ticket Global. Tiket BELUM dijual.",
+          "buy": "Dijual di Melon Ticket. Fans luar negeri pakai Melon Ticket Global. Penjualan umum dibuka 18 Des, untuk kursi sisa setelah presale.",
           "links": [
             "Pengumuman tiket IVE di Melon Ticket"
           ],
@@ -2788,16 +2808,15 @@
             ],
             [
               "Penjualan umum",
-              "18 Des 2026 20:00 KST"
+              "18 Des 2026 20:00 KST (sudah dibuka)"
             ]
           ],
           "tips": [
             "Perlu nomor membership DIVE (fan club resmi) untuk presale.",
             "Kalau mau beli di halaman global, verifikasi di halaman global. Verifikasi di satu halaman hanya berlaku di halaman itu.",
             "Presale 1 tiket per orang. Penjualan umum 2 tiket per orang, termasuk tiket presale.",
-            "Halaman pemesanan dibuka di Melon Ticket Global saat penjualan dimulai. Sebelum itu, pengumuman di atas berisi semua detail."
-          ],
-          "alert": "Penjualan umum 18 Des, 20:00 KST."
+            "Pengumuman Melon di atas belum ada link halaman booking. Cari IVE di Melon Ticket Global untuk pesan."
+          ]
         }
       },
       "access": "yes"
@@ -3010,7 +3029,7 @@
         "https://world.nol.com/en/ticket/products/26017268",
         "https://sisul.or.kr/global/main/en/sub/gymnasium.jsp"
       ],
-      "checked": "2026-12-16",
+      "checked": "2026-12-19",
       "tr": {
         "vi": {
           "lineup": "Lee Changsub của BTOB tổ chức hai đêm concert solo tại Jangchung Arena, Seoul.",
@@ -3115,7 +3134,7 @@
       "sale": [
         [
           "CARAT Membership presale (Korea)",
-          "Dec 18, 2026 20:00 KST"
+          "Dec 18, 2026 20:00 KST (opened)"
         ],
         [
           "CARAT Membership presale (global)",
@@ -3142,7 +3161,7 @@
         "https://topstarnews.net/news/articleView.html?idxno=16265780",
         "https://www.busan.go.kr/eng/bsfacility01/795652"
       ],
-      "checked": "2026-12-18",
+      "checked": "2026-12-19",
       "tr": {
         "vi": {
           "lineup": "Jeonghan và Joshua của SEVENTEEN mang tour JOURNEY INTO [DREAMING] đến Busan với hai đêm diễn tại BEXCO.",
@@ -3160,7 +3179,7 @@
           "sale": [
             [
               "Mua trước CARAT Membership (Hàn Quốc)",
-              "18/12/2026 20:00 KST"
+              "18/12/2026 20:00 KST (đã mở)"
             ],
             [
               "Mua trước CARAT Membership (global)",
@@ -3194,7 +3213,7 @@
           "sale": [
             [
               "Presale CARAT Membership (Korea)",
-              "18 Des 2026 20:00 KST"
+              "18 Des 2026 20:00 KST (sudah dibuka)"
             ],
             [
               "Presale CARAT Membership (global)",

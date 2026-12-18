@@ -1,5 +1,14 @@
 # Update log
 
+## 2026-12-19 (daily run)
+- Feedback: no new form rows. No open issues.
+- Updated: IVE, general sale opened Dec 18. Alert removed. Melon notice still has no booking page link.
+- Updated: JEONGHAN X JOSHUA, Korea CARAT presale opened Dec 18. Global presale Dec 21, general sale Dec 23.
+- Updated: XLOV, removed the past extra VVIP photo application tip (Dec 15–17).
+- Re-checked with no changes: Stray Kids, Lee Changsub.
+- Not added: TAEYONG TY TRACK II - PA:JANG (Ticketlink Live Arena, Feb 20–21; presale Dec 21/22, general sale Dec 23) because the Ticketlink booking page and Weverse notice could not be found. YOUNGHOON fan meeting (Blue Square, Jan 16, NOL) because the NOL booking page could not be found. Ahn Hyo-seop fan meeting (actor).
+- Pop-ups: added SKZ X SKZOO RUN IT & STAY in Winter Village (Hannam-dong, Dec 17 – Jan 3, two news articles). Torriden x CORTIS re-checked, no changes. Removed: none.
+
 ## 2026-12-18 (daily run)
 - Feedback: no new form rows. No open issues.
 - Updated: TAEYEON, extra-seat general sale opened Dec 17. Alert removed.
