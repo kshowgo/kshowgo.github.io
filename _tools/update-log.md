@@ -1,5 +1,16 @@
 # Update log
 
+## 2026-12-20 (daily run)
+- Feedback: no new form rows. No open issues.
+- Added: 2026 THE BOYZ CONCERT : ZENERATION III, KSPO DOME, Dec 24–27 (Melon Ticket / Melon Global). All four shows sold out.
+- Added: EXO-KASE Fancon Tour - SILENT CITY in SEOUL (KAI & SEHUN), Korea University Hwajeong Gymnasium, Jan 8–10 2027 (Melon Ticket / Melon Global). All shows sold out.
+- Added venue: Korea University Hwajeong Gymnasium. Added artists: THE BOYZ, EXO-KASE.
+- Updated: IVE, general sale opened Dec 18. Alert removed. Melon notice still has no booking page link.
+- Updated: XLOV, removed the past extra VVIP photo application tip.
+- Re-checked with no changes: Stray Kids, Lee Changsub, JEONGHAN X JOSHUA (global presale Dec 21, general sale Dec 23).
+- Not added: RESCENE NOTES : BLOOMING (Olympic Hall, Feb 19–21, sold out, sold only in the Coupang Play app, no booking page found). ZEROBASEONE Seoul Feb 5–7 (still no venue or ticket site).
+- Pop-ups: Torriden x CORTIS re-checked, no changes. No new idol pop-ups found. Removed: none.
+
 ## 2026-12-18 (daily run)
 - Feedback: no new form rows. No open issues.
 - Updated: TAEYEON, extra-seat general sale opened Dec 17. Alert removed.

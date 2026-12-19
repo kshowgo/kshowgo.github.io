@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//KShowGo//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:exo-kase-silent-city-seoul-2027-2027-01-08@kshowgo.github.io
+DTSTAMP:20261219T225058Z
+DTSTART:20270108T100000Z
+DTEND:20270108T130000Z
+SUMMARY:EXO-KASE Fancon Tour - SILENT CITY in SEOUL
+DESCRIPTION:EXO-KASE Fancon Tour - SILENT CITY in SEOUL at Korea University Hwajeong Gymnasium (서울 성북구 안암로 145 고려대학교 화정체육관) https://kshowgo.github.io/shows/exo-kase-silent-city-seoul-2027.html
+LOCATION:Korea University Hwajeong Gymnasium\, 145 Anam-ro\, Seongbuk-gu\, Seoul (Korea University campus)
+END:VEVENT
+BEGIN:VEVENT
+UID:exo-kase-silent-city-seoul-2027-2027-01-09@kshowgo.github.io
+DTSTAMP:20261219T225058Z
+DTSTART:20270109T090000Z
+DTEND:20270109T120000Z
+SUMMARY:EXO-KASE Fancon Tour - SILENT CITY in SEOUL
+DESCRIPTION:EXO-KASE Fancon Tour - SILENT CITY in SEOUL at Korea University Hwajeong Gymnasium (서울 성북구 안암로 145 고려대학교 화정체육관) https://kshowgo.github.io/shows/exo-kase-silent-city-seoul-2027.html
+LOCATION:Korea University Hwajeong Gymnasium\, 145 Anam-ro\, Seongbuk-gu\, Seoul (Korea University campus)
+END:VEVENT
+BEGIN:VEVENT
+UID:exo-kase-silent-city-seoul-2027-2027-01-10@kshowgo.github.io
+DTSTAMP:20261219T225058Z
+DTSTART:20270110T080000Z
+DTEND:20270110T110000Z
+SUMMARY:EXO-KASE Fancon Tour - SILENT CITY in SEOUL
+DESCRIPTION:EXO-KASE Fancon Tour - SILENT CITY in SEOUL at Korea University Hwajeong Gymnasium (서울 성북구 안암로 145 고려대학교 화정체육관) https://kshowgo.github.io/shows/exo-kase-silent-city-seoul-2027.html
+LOCATION:Korea University Hwajeong Gymnasium\, 145 Anam-ro\, Seongbuk-gu\, Seoul (Korea University campus)
+END:VEVENT
+END:VCALENDAR

@@ -186,6 +186,21 @@
           "subway": "Stasiun Dongguk Univ. (jalur 3), pintu keluar 5. Arena ada tepat di depan pintu keluar."
         }
       }
+    },
+    "hwajeong": {
+      "name": "Korea University Hwajeong Gymnasium",
+      "ko": "고려대학교 화정체육관",
+      "addr": "145 Anam-ro, Seongbuk-gu, Seoul (Korea University campus)",
+      "addr_ko": "서울 성북구 안암로 145 고려대학교 화정체육관",
+      "subway": "Anam Station (Line 6), exit 1, then about an 18-minute walk through the campus.",
+      "tr": {
+        "vi": {
+          "subway": "Ga Anam (tuyến 6), lối ra 1, rồi đi bộ khoảng 18 phút qua khuôn viên trường."
+        },
+        "id": {
+          "subway": "Stasiun Anam (jalur 6), pintu keluar 1, lalu jalan kaki sekitar 18 menit melewati kampus."
+        }
+      }
     }
   },
   "artists": {
@@ -193,6 +208,7 @@
     "cnblue": "CNBLUE",
     "epik-high": "Epik High",
     "evan": "EVAN",
+    "exo-kase": "EXO-KASE",
     "ikon": "iKON",
     "ive": "IVE",
     "j-y-park": "J.Y. Park",
@@ -208,6 +224,7 @@
     "sung-si-kyung": "Sung Si-kyung",
     "super-junior-d-e": "SUPER JUNIOR-D&E",
     "taeyeon": "TAEYEON",
+    "the-boyz": "THE BOYZ",
     "xlov": "XLOV"
   },
   "spots": {
@@ -282,7 +299,7 @@
           "https://world.nol.com/en/content/festas/01a2344b-c8de-7c9a-b08a-fa515e7684e2",
           "https://letter.wepick.kr/post/26916"
         ],
-        "checked": "2026-12-16",
+        "checked": "2026-12-20",
         "tr": {
           "vi": {
             "hours": "10:00–22:00, mỗi ngày",
@@ -905,6 +922,142 @@
       "access": "yes"
     },
     {
+      "slug": "the-boyz-zeneration-3-seoul-2026",
+      "who": "THE BOYZ",
+      "title": "2026 THE BOYZ CONCERT : ZENERATION III",
+      "type": "Concert",
+      "venue": "kspo",
+      "times": [
+        [
+          "2026-12-24",
+          "19:30"
+        ],
+        [
+          "2026-12-25",
+          "18:00"
+        ],
+        [
+          "2026-12-26",
+          "17:00"
+        ],
+        [
+          "2026-12-27",
+          "16:00"
+        ]
+      ],
+      "lineup": "All nine members of THE BOYZ return to KSPO DOME for four Christmas-week shows, the third chapter of their ZENERATION concert series.",
+      "prices": [
+        [
+          "All seats",
+          "₩198,000"
+        ],
+        [
+          "Fan club presale price (THE B membership)",
+          "₩168,300"
+        ]
+      ],
+      "buy": "Sold on Melon Ticket. Foreign fans use Melon Ticket Global. All four shows are sold out.",
+      "links": [
+        [
+          "Buy on Melon Ticket Global (English)",
+          "https://tkglobal.melon.com/performance/index.htm?langCd=EN&prodId=214321"
+        ],
+        [
+          "Melon Ticket (Korean)",
+          "https://ticket.melon.com/performance/index.htm?prodId=214321"
+        ]
+      ],
+      "sale": [
+        [
+          "Global fan club presale",
+          "Nov 24, 2026 20:00–23:59 KST (closed)"
+        ],
+        [
+          "General sale",
+          "Nov 25, 2026 20:00 KST (sold out)"
+        ]
+      ],
+      "tips": [
+        "All four shows sold out. Only cancelled tickets may come back on Melon Ticket Global, so check the page now and then.",
+        "Booking now means picking up paper tickets at the venue. Bring the booker's own passport: the name must match the booking.",
+        "No refunds or cancellations on the show day. Preschool children can't enter."
+      ],
+      "sources": [
+        "https://ticket.melon.com/performance/index.htm?prodId=214321",
+        "https://www.specialtimes.co.kr/news/articleView.html?idxno=490394"
+      ],
+      "checked": "2026-12-20",
+      "access": "yes",
+      "tr": {
+        "vi": {
+          "lineup": "Đủ 9 thành viên THE BOYZ trở lại KSPO DOME với bốn đêm diễn tuần Giáng sinh, chương thứ ba của chuỗi concert ZENERATION.",
+          "buy": "Bán trên Melon Ticket. Fan nước ngoài dùng Melon Ticket Global. Cả bốn suất đã cháy vé.",
+          "links": [
+            "Mua trên Melon Ticket Global (tiếng Anh)",
+            "Melon Ticket (tiếng Hàn)"
+          ],
+          "prices": [
+            [
+              "Tất cả ghế",
+              "₩198,000"
+            ],
+            [
+              "Giá mua trước fan club (thành viên THE B)",
+              "₩168,300"
+            ]
+          ],
+          "sale": [
+            [
+              "Mua trước fan club (global)",
+              "24/11/2026 20:00–23:59 KST (đã đóng)"
+            ],
+            [
+              "Mở bán chung",
+              "25/11/2026 20:00 KST (cháy vé)"
+            ]
+          ],
+          "tips": [
+            "Cả bốn suất đã cháy vé. Chỉ có vé bị hủy mới có thể xuất hiện lại trên Melon Ticket Global, nên thỉnh thoảng hãy vào xem.",
+            "Đặt vé bây giờ thì phải nhận vé giấy tại địa điểm. Mang hộ chiếu của chính người đặt: tên phải trùng với tên đặt vé.",
+            "Không hoàn hay hủy vé vào ngày diễn. Trẻ dưới tuổi đi học không được vào."
+          ]
+        },
+        "id": {
+          "lineup": "Kesembilan member THE BOYZ kembali ke KSPO DOME untuk empat show di minggu Natal, babak ketiga seri konser ZENERATION.",
+          "buy": "Dijual di Melon Ticket. Fans luar negeri pakai Melon Ticket Global. Keempat show sudah sold out.",
+          "links": [
+            "Beli di Melon Ticket Global (bahasa Inggris)",
+            "Melon Ticket (bahasa Korea)"
+          ],
+          "prices": [
+            [
+              "Semua kursi",
+              "₩198,000"
+            ],
+            [
+              "Harga presale fan club (member THE B)",
+              "₩168,300"
+            ]
+          ],
+          "sale": [
+            [
+              "Presale fan club global",
+              "24 Nov 2026 20:00–23:59 KST (ditutup)"
+            ],
+            [
+              "Penjualan umum",
+              "25 Nov 2026 20:00 KST (sold out)"
+            ]
+          ],
+          "tips": [
+            "Keempat show sudah sold out. Hanya tiket batal yang mungkin muncul lagi di Melon Ticket Global, jadi cek halamannya sesekali.",
+            "Kalau pesan sekarang, tiket kertas diambil di venue. Bawa paspor si pemesan sendiri: namanya harus sama dengan nama pemesan.",
+            "Tidak bisa refund atau batal di hari show. Anak usia prasekolah tidak boleh masuk."
+          ]
+        }
+      }
+    },
+    {
       "slug": "sung-si-kyung-year-end-concert-2026",
       "who": "Sung Si-kyung",
       "title": "2026 Sung Si-kyung Year-End Concert",
@@ -1144,7 +1297,7 @@
         "https://world.nol.com/en/ticket/products/26016788",
         "https://sports.khan.co.kr/en/article/202611250900007"
       ],
-      "checked": "2026-12-16",
+      "checked": "2026-12-20",
       "tr": {
         "vi": {
           "lineup": "Stray Kids đưa world tour RUN IT trở lại Seoul với hai đêm diễn đầu năm mới tại Gocheok Sky Dome.",
@@ -1494,6 +1647,155 @@
           "tips": [
             "Maksimal 4 tiket per orang per show.",
             "Konser berlangsung sekitar 2 jam. Usia 8 tahun ke atas."
+          ]
+        }
+      }
+    },
+    {
+      "slug": "exo-kase-silent-city-seoul-2027",
+      "who": "EXO-KASE",
+      "title": "EXO-KASE Fancon Tour - SILENT CITY in SEOUL",
+      "type": "Fan meeting",
+      "venue": "hwajeong",
+      "times": [
+        [
+          "2027-01-08",
+          "19:00"
+        ],
+        [
+          "2027-01-09",
+          "18:00"
+        ],
+        [
+          "2027-01-10",
+          "17:00"
+        ]
+      ],
+      "lineup": "EXO's KAI and SEHUN open their first fan concert tour as the unit EXO-KASE in Seoul, including an added Friday show.",
+      "prices": [
+        [
+          "VIP",
+          "₩165,000"
+        ],
+        [
+          "General",
+          "₩143,000"
+        ],
+        [
+          "General (restricted view)",
+          "₩143,000"
+        ]
+      ],
+      "buy": "Sold on Melon Ticket. Foreign fans use Melon Ticket Global. All shows sold out, including the added Jan 8 show.",
+      "links": [
+        [
+          "Buy on Melon Ticket Global (English)",
+          "https://tkglobal.melon.com/performance/index.htm?langCd=EN&prodId=214310"
+        ],
+        [
+          "Melon Ticket (Korean)",
+          "https://ticket.melon.com/performance/index.htm?prodId=214310"
+        ]
+      ],
+      "sale": [
+        [
+          "Global fan club presale (added Jan 8 show)",
+          "Dec 2, 2026 19:00–23:59 KST (closed)"
+        ],
+        [
+          "General sale (added Jan 8 show)",
+          "Dec 3, 2026 19:00 KST (sold out)"
+        ]
+      ],
+      "tips": [
+        "All shows sold out. Only cancelled tickets may come back on Melon Ticket Global, so check the page now and then.",
+        "Book in the name of the person who attends. At pickup you need your own passport and the booking confirmation.",
+        "Seats in zones E, F, I and J may have a blocked view. Those can't be refunded or swapped on the day.",
+        "The gym is inside Korea University, a long walk from the subway. Give yourself extra time. Ages 8 and up."
+      ],
+      "sources": [
+        "https://ticket.melon.com/performance/index.htm?prodId=214310",
+        "https://www.joynews24.com/view/2030917",
+        "https://www.heraldmuse.com/article/10950432",
+        "https://world.nol.com/en/content/pois/38d1f853-cc9f-4155-93a6-655df852635a"
+      ],
+      "checked": "2026-12-20",
+      "access": "yes",
+      "tr": {
+        "vi": {
+          "lineup": "KAI và SEHUN của EXO mở màn tour fan concert đầu tiên với tư cách unit EXO-KASE tại Seoul, gồm cả suất thêm vào thứ Sáu.",
+          "buy": "Bán trên Melon Ticket. Fan nước ngoài dùng Melon Ticket Global. Tất cả các suất đã cháy vé, kể cả suất thêm ngày 8/1.",
+          "links": [
+            "Mua trên Melon Ticket Global (tiếng Anh)",
+            "Melon Ticket (tiếng Hàn)"
+          ],
+          "prices": [
+            [
+              "VIP",
+              "₩165,000"
+            ],
+            [
+              "Ghế thường",
+              "₩143,000"
+            ],
+            [
+              "Ghế thường (tầm nhìn hạn chế)",
+              "₩143,000"
+            ]
+          ],
+          "sale": [
+            [
+              "Mua trước fan club global (suất thêm 8/1)",
+              "2/12/2026 19:00–23:59 KST (đã đóng)"
+            ],
+            [
+              "Mở bán chung (suất thêm 8/1)",
+              "3/12/2026 19:00 KST (cháy vé)"
+            ]
+          ],
+          "tips": [
+            "Tất cả các suất đã cháy vé. Chỉ có vé bị hủy mới có thể xuất hiện lại trên Melon Ticket Global, nên thỉnh thoảng hãy vào xem.",
+            "Đặt vé đúng tên người đi xem. Khi nhận vé cần hộ chiếu của chính bạn và xác nhận đặt vé.",
+            "Ghế ở khu E, F, I và J có thể bị che tầm nhìn. Không được hoàn hay đổi vào ngày diễn.",
+            "Nhà thi đấu nằm trong khuôn viên Đại học Korea, đi bộ khá xa từ ga tàu điện. Hãy đi sớm. Từ 8 tuổi trở lên."
+          ]
+        },
+        "id": {
+          "lineup": "KAI dan SEHUN dari EXO membuka tur fan concert pertama mereka sebagai unit EXO-KASE di Seoul, termasuk show tambahan hari Jumat.",
+          "buy": "Dijual di Melon Ticket. Fans luar negeri pakai Melon Ticket Global. Semua show sudah sold out, termasuk show tambahan 8 Jan.",
+          "links": [
+            "Beli di Melon Ticket Global (bahasa Inggris)",
+            "Melon Ticket (bahasa Korea)"
+          ],
+          "prices": [
+            [
+              "VIP",
+              "₩165,000"
+            ],
+            [
+              "Reguler",
+              "₩143,000"
+            ],
+            [
+              "Reguler (pandangan terbatas)",
+              "₩143,000"
+            ]
+          ],
+          "sale": [
+            [
+              "Presale fan club global (show tambahan 8 Jan)",
+              "2 Des 2026 19:00–23:59 KST (ditutup)"
+            ],
+            [
+              "Penjualan umum (show tambahan 8 Jan)",
+              "3 Des 2026 19:00 KST (sold out)"
+            ]
+          ],
+          "tips": [
+            "Semua show sudah sold out. Hanya tiket batal yang mungkin muncul lagi di Melon Ticket Global, jadi cek halamannya sesekali.",
+            "Pesan atas nama orang yang menonton. Saat ambil tiket, bawa paspormu sendiri dan bukti pemesanan.",
+            "Kursi di zona E, F, I dan J bisa terhalang pandangannya. Tidak bisa refund atau tukar di hari show.",
+            "Gedungnya ada di dalam kampus Korea University, cukup jauh jalan kaki dari stasiun. Datang lebih awal. Usia 8 tahun ke atas."
           ]
         }
       }
@@ -1917,7 +2219,6 @@
       ],
       "tips": [
         "VVIP tickets come with a chance at a 1:1 photo with one member. Places are first come, first served (20 per member), and you apply with your NOL booking number.",
-        "Extra VVIP photo applications are open Dec 15, 18:00 – Dec 17, 18:00 KST, first come, first served. You pick one member.",
         "Booking closes at 17:00 KST the day before the Saturday show and at 11:00 KST the day before the Sunday show.",
         "The show runs about 2 hours. Ages 8 and up."
       ],
@@ -1927,7 +2228,7 @@
         "https://www.koreadaily.com/article/20261110171833666",
         "https://www.sungshin.ac.kr/main_eng/15054/subview.do"
       ],
-      "checked": "2026-12-16",
+      "checked": "2026-12-20",
       "tr": {
         "vi": {
           "lineup": "XLOV trở về Seoul với hai đêm diễn trong tour 2027, ngay sau chặng Bắc Mỹ.",
@@ -1966,7 +2267,6 @@
           ],
           "tips": [
             "Vé VVIP có cơ hội chụp ảnh 1:1 với một thành viên. Ai đăng ký trước được trước (20 suất mỗi thành viên), đăng ký bằng mã đặt vé NOL.",
-            "Đợt đăng ký bổ sung chụp ảnh VVIP mở từ 18:00 15/12 đến 18:00 17/12 KST, ai nhanh được trước. Mỗi người chọn một thành viên.",
             "Hạn đặt vé là 17:00 KST ngày trước đêm thứ Bảy và 11:00 KST ngày trước đêm Chủ nhật.",
             "Buổi diễn dài khoảng 2 tiếng. Từ 8 tuổi trở lên."
           ]
@@ -2008,7 +2308,6 @@
           ],
           "tips": [
             "Tiket VVIP dapat kesempatan foto 1:1 dengan satu member. Siapa cepat dia dapat (20 slot per member), daftar pakai nomor booking NOL.",
-            "Pendaftaran tambahan foto VVIP dibuka 15 Des 18:00 – 17 Des 18:00 KST, siapa cepat dia dapat. Pilih satu member saja.",
             "Pemesanan ditutup 17:00 KST sehari sebelum show Sabtu dan 11:00 KST sehari sebelum show Minggu.",
             "Konser berlangsung sekitar 2 jam. Usia 8 tahun ke atas."
           ]
@@ -2705,7 +3004,7 @@
         ],
         [
           "General sale",
-          "Dec 18, 2026 20:00 KST"
+          "Dec 18, 2026 20:00 KST (opened)"
         ]
       ],
       "tips": [
@@ -2714,14 +3013,10 @@
         "Presale is 1 ticket per person. General sale is 2 per person, including presale tickets.",
         "The booking page opens on Melon Ticket Global when sales start. Until then, the notice above has all the details."
       ],
-      "alert": {
-        "text": "General sale Dec 18, 20:00 KST.",
-        "until": "2026-12-18T20:00:00+09:00"
-      },
       "sources": [
         "https://ticket.melon.com/csoon/detail.htm?csoonId=13340"
       ],
-      "checked": "2026-12-18",
+      "checked": "2026-12-20",
       "tr": {
         "vi": {
           "lineup": "IVE khép lại world tour tại quê nhà Seoul. Khoảng 120 phút.",
@@ -2750,7 +3045,7 @@
             ],
             [
               "Mở bán chung",
-              "18/12/2026 20:00 KST"
+              "18/12/2026 20:00 KST (đã mở)"
             ]
           ],
           "tips": [
@@ -2758,8 +3053,7 @@
             "Muốn mua trên trang global thì xác minh trên trang global. Xác minh ở trang nào chỉ dùng được ở trang đó.",
             "Mua trước: 1 vé mỗi người. Mở bán chung: 2 vé mỗi người, tính cả vé mua trước.",
             "Trang đặt vé sẽ mở trên Melon Ticket Global khi bắt đầu bán. Trước đó, thông báo ở trên có đủ thông tin."
-          ],
-          "alert": "Mở bán chung 18/12, 20:00 KST."
+          ]
         },
         "id": {
           "lineup": "IVE menutup world tour di kampung halaman, Seoul. Sekitar 120 menit.",
@@ -2788,7 +3082,7 @@
             ],
             [
               "Penjualan umum",
-              "18 Des 2026 20:00 KST"
+              "18 Des 2026 20:00 KST (sudah dibuka)"
             ]
           ],
           "tips": [
@@ -2796,8 +3090,7 @@
             "Kalau mau beli di halaman global, verifikasi di halaman global. Verifikasi di satu halaman hanya berlaku di halaman itu.",
             "Presale 1 tiket per orang. Penjualan umum 2 tiket per orang, termasuk tiket presale.",
             "Halaman pemesanan dibuka di Melon Ticket Global saat penjualan dimulai. Sebelum itu, pengumuman di atas berisi semua detail."
-          ],
-          "alert": "Penjualan umum 18 Des, 20:00 KST."
+          ]
         }
       },
       "access": "yes"
@@ -3010,7 +3303,7 @@
         "https://world.nol.com/en/ticket/products/26017268",
         "https://sisul.or.kr/global/main/en/sub/gymnasium.jsp"
       ],
-      "checked": "2026-12-16",
+      "checked": "2026-12-20",
       "tr": {
         "vi": {
           "lineup": "Lee Changsub của BTOB tổ chức hai đêm concert solo tại Jangchung Arena, Seoul.",
@@ -3142,7 +3435,7 @@
         "https://topstarnews.net/news/articleView.html?idxno=16265780",
         "https://www.busan.go.kr/eng/bsfacility01/795652"
       ],
-      "checked": "2026-12-18",
+      "checked": "2026-12-20",
       "tr": {
         "vi": {
           "lineup": "Jeonghan và Joshua của SEVENTEEN mang tour JOURNEY INTO [DREAMING] đến Busan với hai đêm diễn tại BEXCO.",
